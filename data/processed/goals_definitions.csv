@@ -1,0 +1,46 @@
+count_id,block,rule_timing,found_after_looking,definition
+goals,goals,count_only,False,"Goals, penalties and own goals included, shoot-outs excluded."
+own_goals,goals,count_only,False,"Own goals counted for the side, shoot-outs excluded."
+goals_when_losing,goals,found_after_looking,True,"Goals scored when the scoring team was behind, penalties included."
+goals_when_drawing,goals,found_after_looking,True,"Goals scored when the score was level, penalties included."
+goals_when_winning,goals,found_after_looking,True,"Goals scored when the scoring team was ahead, penalties included."
+goals_from_minute_72,goals,found_after_looking,True,"Goals scored from match minute 72, extra time and penalties included."
+non_penalty_shots,shots,count_only,False,"Shots that are not penalties, extra time included, shoot-outs excluded."
+non_penalty_shots_regular_time,shots,count_only,False,"Shots that are not penalties, periods 1 and 2."
+non_penalty_shots_extra_time,shots,count_only,False,"Shots that are not penalties, periods 3 and 4."
+penalties,shots,count_only,False,"Penalties, shoot-outs excluded."
+box_ball_wide_right,trait,fixed_after_reading_goals_before_team_results,False,"Last pass (complete or not, restarts included) or carry from outside to inside the box, in the possession of the shot, before the shot, starts in the right wide lane. Non-penalty shots only."
+box_ball_wide_left,trait,fixed_after_reading_goals_before_team_results,False,"Last pass (complete or not, restarts included) or carry from outside to inside the box, in the possession of the shot, before the shot, starts in the left wide lane. Non-penalty shots only."
+box_ball_half_or_centre,trait,fixed_after_reading_goals_before_team_results,False,"Last pass (complete or not, restarts included) or carry from outside to inside the box, in the possession of the shot, before the shot, starts in a half space or the centre. Non-penalty shots only."
+no_box_ball,trait,fixed_after_reading_goals_before_team_results,False,"No pass or carry into the box in the possession of the shot, before the shot. Non-penalty shots only."
+loose_or_regain,trait,fixed_after_reading_goals_before_team_results,False,"The shooting team won the ball before the shot (or before the assist, if there is one) with a Ball Recovery, a won interception, duel or 50/50, or a pass of type Recovery or Interception, and nobody received a pass in between. Non-penalty shots only."
+set_piece_14s,trait,fixed_after_reading_goals_before_team_results,False,"Shot in the phase of a corner, free kick or throw-in, at most 14 s after it. Non-penalty shots only."
+from_counter,trait,fixed_after_reading_goals_before_team_results,False,play_pattern is From Counter. Non-penalty shots only.
+long_possession,trait,fixed_after_reading_goals_before_team_results,False,"The shooting team attempted 10 passes or more in the possession, before the shot. Non-penalty shots only."
+outside_box,trait,fixed_after_reading_goals_before_team_results,False,Shot taken outside the box. Non-penalty shots only.
+first_time,trait,fixed_after_reading_goals_before_team_results,False,Shot flagged first_time by StatsBomb. Non-penalty shots only.
+header,trait,fixed_after_reading_goals_before_team_results,False,Shot with the head. Non-penalty shots only.
+clear_shot,trait,fixed_after_reading_goals_before_team_results,False,No outfield defender inside the triangle between the ball and the posts in the shot freeze frame. The goalkeeper is not counted. Non-penalty shots only.
+cross_assist,trait,fixed_after_reading_goals_before_team_results,False,The key pass is a cross and not a cut-back. Non-penalty shots only.
+cut_back_assist,trait,fixed_after_reading_goals_before_team_results,False,The key pass is a cut-back. Non-penalty shots only.
+through_ball_assist,trait,fixed_after_reading_goals_before_team_results,False,The key pass is a through ball. Non-penalty shots only.
+last_wide_right,trait,found_after_looking,True,"Last pass, carry, dribble or shot made from a wide lane at x >= 60 in the possession of the shot, before the shot, is on the right. Non-penalty shots only."
+last_wide_left,trait,found_after_looking,True,"Last pass, carry, dribble or shot made from a wide lane at x >= 60 in the possession of the shot, before the shot, is on the left. Non-penalty shots only."
+last_wide_none,trait,found_after_looking,True,"No pass, carry, dribble or shot from a wide lane at x >= 60 in the possession of the shot, before the shot. Non-penalty shots only."
+loss_near_own_goal,trait,written_for_this_module_after_looking,True,"The shooting team won the ball before the shot (or before the assist, if there is one) with a Ball Recovery, a won interception, duel or 50/50, or a pass of type Recovery or Interception, and nobody received a pass in between; the ball was won at x >= 80 (own third of the team that lost it), and that team made the last action on the ball before it (Pass, Carry, Dribble, Dispossessed, Miscontrol or a received pass; clearances, blocks and saves do not count). Non-penalty shots only."
+origin_open_play,origin,fixed_after_reading_goals_before_team_results,False,None of the other origins.
+origin_counter,origin,fixed_after_reading_goals_before_team_results,False,play_pattern is From Counter and the shot is not within the set-piece window.
+origin_corner_14s,origin,fixed_after_reading_goals_before_team_results,False,"Shot in the phase of a corner, at most 14 s after it."
+origin_free_kick_14s,origin,fixed_after_reading_goals_before_team_results,False,"Shot in the phase of a free kick, at most 14 s after it."
+origin_throw_in_14s,origin,fixed_after_reading_goals_before_team_results,False,"Shot in the phase of a throw-in, at most 14 s after it."
+origin_penalty,origin,count_only,False,Shot of type Penalty.
+column_scope,column,,,"England's 7 matches, periods 1 to 4. Other teams: all their matches, periods 1 to 4, not adjusted for opponent."
+column_coordinates,column,,,"StatsBomb pitch, 120 x 80 yards. The team that shoots always attacks towards x = 120, also in the shots and goals against England."
+column_lane,column,,,"Lanes split at y = 18 / 30 / 50 / 62, from the left to the right of the team that shoots: wide_left, half_space_left, centre, half_space_right, wide_right."
+column_passes_attempted,column,,,Passes attempted by the shooting team in the possession before the shot. Empty for penalties in goals_list.csv.
+column_others_mean,column,,,"Mean of the values of the other 23 teams. For side = against, the values of the shots each team faced."
+column_rank_high,column,,,"Rank among the 24 teams, 1 = highest value."
+column_matches_above_others_mean,column,,,England matches with a share above others_mean.
+column_chance_of_goals_from_own_shots,column,,,"Probability of this many goals or more with the trait if the goals fell at random among the side's own non-penalty shots (hypergeometric). Not corrected for the number of traits, and the goals were read before the traits were written."
+column_from_last_two_passes,column,,,In goals_sequences.csv: events from the last 2 passes of the possession to the goal.
+column_lost_by,column,,,Player of the other team who made the last action on the ball before the gain. Empty if there was no controlled loss.

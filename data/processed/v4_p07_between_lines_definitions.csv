@@ -1,0 +1,6 @@
+item,definition
+between_lines_receipt_share,"Completed open-play receipts with 50 <= x < 102 whose 360 frame shows 2 or more opponents ahead and 2 or more behind within 20 yards, out of the receipts of that zone with a usable frame. Rule of central_circulation_360."
+scope,"Euro 2024, periods 1 and 2 (normal time). The other 23 teams are counted without their matches against England."
+"median, q1, q3",Quartiles of the values of the other 23 teams.
+rank,1 is the highest value of the 24 teams.
+label and gates,"Rule of src/labels.py, the same as report_labels.csv."

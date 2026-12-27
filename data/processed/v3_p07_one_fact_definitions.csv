@@ -1,0 +1,18 @@
+item,definition
+choice,"For each of the eleven with most minutes: the measure with the lowest p_any of v3_p07_chance.csv after the skips. Ties: the larger denominator, then the larger score."
+skipped,"Measures with a lower p_any that were not used, with the reason."
+skip foot,which foot a player passes with is not used as a fact on the page
+skip shots,shots and shots created are on page 6
+skip without_ball,defending is on page 8
+skip few,fewer than 15 cases
+skip position,"two of the seven matches were at centre-back, so only the full-back measure is used"
+passes,"p_any < 0.05: the player passes the chance test on this measure. Draws, seed and correction: see v3_p07_chance_definitions.csv."
+"rank, peers",As in v3_p07_definitions.csv. 1 is the highest value.
+"passes_forward, passes_long, passes_progressive",See v3_p07_definitions.csv.
+carry_mean_length,"Mean straight-line length of the carries, in yards. The numerator is the sum of yards."
+receipts_final_third,"Receipts from x = 80, out of all the player's receipts in open play."
+"receipts_centre_lane, receipts_centre_full_back","Receipts in the central third of the pitch width. The second, only at full-back."
+own_third_pass_share,Share of the team's open-play passes from its own third while the player is on the pitch.
+dribble_share,"Share of the team's open-play dribbles, won or lost, while the player is on the pitch."
+box_entry_share,Share of the team's open-play box entries while the player is on the pitch: completed passes and carries that start outside the box and end inside it.
+between_lines_receipt_rate,"Receipts between the lines, out of the receipts of that zone with a usable 360 frame."

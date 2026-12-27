@@ -1,0 +1,494 @@
+england_player,metric,group,team,player,minutes_regular,numerator,denominator,value
+Rice,between_lines_receipt_rate,midfielder,Albania,Kristjan Asllani,293.8530166666667,14,70,0.2
+Rice,between_lines_receipt_rate,midfielder,Albania,Qazim Laçi,171.4144333333333,8,19,0.42105263157894735
+Rice,between_lines_receipt_rate,midfielder,Albania,Ylber Ramadani,279.94118333333336,8,36,0.2222222222222222
+Rice,between_lines_receipt_rate,midfielder,Austria,Florian Grillitsch,202.61736666666667,14,88,0.1590909090909091
+Rice,between_lines_receipt_rate,midfielder,Austria,Konrad Laimer,286.44616666666667,31,63,0.49206349206349204
+Rice,between_lines_receipt_rate,midfielder,Austria,Nicolas Seiwald,390.99473333333333,19,119,0.15966386554621848
+Rice,between_lines_receipt_rate,midfielder,Belgium,Amadou Onana,386.25775,24,109,0.22018348623853212
+Rice,between_lines_receipt_rate,midfielder,Belgium,Youri Tielemans,159.51461666666665,12,57,0.21052631578947367
+Rice,between_lines_receipt_rate,midfielder,Croatia,Luka Modrić,248.23558333333332,8,123,0.06504065040650407
+Rice,between_lines_receipt_rate,midfielder,Croatia,Marcelo Brozović,244.73228333333333,16,92,0.17391304347826086
+Rice,between_lines_receipt_rate,midfielder,Croatia,Mateo Kovačić,238.47776666666667,15,117,0.1282051282051282
+Rice,between_lines_receipt_rate,midfielder,Czech Republic,Lukáš Provod,243.46743333333336,14,33,0.42424242424242425
+Rice,between_lines_receipt_rate,midfielder,Czech Republic,Tomáš Souček,297.65543333333335,14,37,0.3783783783783784
+Rice,between_lines_receipt_rate,midfielder,Denmark,Morten Hjulmand,167.23015,47,104,0.4519230769230769
+Rice,between_lines_receipt_rate,midfielder,Denmark,Pierre-Emile Højbjerg,282.3410666666667,34,126,0.2698412698412698
+Rice,between_lines_receipt_rate,midfielder,France,Adrien Rabiot,388.0043333333333,41,141,0.2907801418439716
+Rice,between_lines_receipt_rate,midfielder,France,Aurélien Djani Tchouaméni,464.6889,11,205,0.05365853658536585
+Rice,between_lines_receipt_rate,midfielder,France,Eduardo Camavinga,191.82941666666667,13,49,0.2653061224489796
+Rice,between_lines_receipt_rate,midfielder,France,N'Golo Kanté,510.5533833333333,67,180,0.37222222222222223
+Rice,between_lines_receipt_rate,midfielder,Georgia,Anzor Mekvabishvili,204.28665,14,41,0.34146341463414637
+Rice,between_lines_receipt_rate,midfielder,Georgia,Giorgi Chakvetadze,255.6072,21,47,0.44680851063829785
+Rice,between_lines_receipt_rate,midfielder,Georgia,Giorgi Kochorashvili,391.22583333333336,14,62,0.22580645161290322
+Rice,between_lines_receipt_rate,midfielder,Germany,Robert Andrich,308.07711666666665,34,128,0.265625
+Rice,between_lines_receipt_rate,midfielder,Germany,Toni Kroos,473.7192166666667,22,268,0.08208955223880597
+Rice,between_lines_receipt_rate,midfielder,Hungary,András Schäfer,297.5092333333333,25,49,0.5102040816326531
+Rice,between_lines_receipt_rate,midfielder,Hungary,Ádám Nagy,175.56838333333332,7,29,0.2413793103448276
+Rice,between_lines_receipt_rate,midfielder,Italy,Bryan Cristante,147.21345,13,65,0.2
+Rice,between_lines_receipt_rate,midfielder,Italy,Davide Frattesi,205.7232,31,40,0.775
+Rice,between_lines_receipt_rate,midfielder,Italy,Jorge Luiz Frello Filho,227.35431666666668,31,138,0.2246376811594203
+Rice,between_lines_receipt_rate,midfielder,Italy,Nicolò Barella,358.9312,29,163,0.17791411042944785
+Rice,between_lines_receipt_rate,midfielder,Netherlands,Jerdy Schouten,438.8579833333333,38,142,0.2676056338028169
+Rice,between_lines_receipt_rate,midfielder,Netherlands,Joey Veerman,169.4788,12,55,0.21818181818181817
+Rice,between_lines_receipt_rate,midfielder,Netherlands,Tijjani Reijnders,432.32436666666666,42,146,0.2876712328767123
+Rice,between_lines_receipt_rate,midfielder,Poland,Jakub Moder,196.88951666666668,13,41,0.3170731707317073
+Rice,between_lines_receipt_rate,midfielder,Poland,Piotr Zieliński,263.61378333333334,19,61,0.3114754098360656
+Rice,between_lines_receipt_rate,midfielder,Portugal,João Maria Lobo Alves Palhinha Gonçalves,280.99915,12,75,0.16
+Rice,between_lines_receipt_rate,midfielder,Portugal,Vitor Machado Ferreira,339.49635,32,178,0.1797752808988764
+Rice,between_lines_receipt_rate,midfielder,Romania,Marius Mihai Marin,317.24398333333335,7,32,0.21875
+Rice,between_lines_receipt_rate,midfielder,Romania,Nicolae Claudiu Stanciu,372.2501,21,52,0.40384615384615385
+Rice,between_lines_receipt_rate,midfielder,Romania,Răzvan Gabriel Marin,377.97965,25,50,0.5
+Rice,between_lines_receipt_rate,midfielder,Scotland,Billy Gilmour,192.75251666666668,13,46,0.2826086956521739
+Rice,between_lines_receipt_rate,midfielder,Scotland,Callum McGregor,269.09818333333334,17,55,0.3090909090909091
+Rice,between_lines_receipt_rate,midfielder,Scotland,Scott McTominay,296.96496666666667,19,29,0.6551724137931034
+Rice,between_lines_receipt_rate,midfielder,Serbia,Ivan Ilić,165.44208333333333,6,40,0.15
+Rice,between_lines_receipt_rate,midfielder,Serbia,Saša Lukić,152.46056666666667,9,47,0.19148936170212766
+Rice,between_lines_receipt_rate,midfielder,Slovakia,Juraj Kucka,294.55463333333336,29,59,0.4915254237288136
+Rice,between_lines_receipt_rate,midfielder,Slovakia,Ondrej Duda,251.66433333333333,34,71,0.4788732394366197
+Rice,between_lines_receipt_rate,midfielder,Slovakia,Stanislav Lobotka,294.55463333333336,24,92,0.2608695652173913
+Rice,between_lines_receipt_rate,midfielder,Slovenia,Adam Gnezda Čerin,289.6179,12,53,0.22641509433962265
+Rice,between_lines_receipt_rate,midfielder,Slovenia,Timi Elšnik,264.36338333333333,4,31,0.12903225806451613
+Rice,between_lines_receipt_rate,midfielder,Spain,Fabián Ruiz Peña,471.42668333333336,68,218,0.3119266055045872
+Rice,between_lines_receipt_rate,midfielder,Spain,Mikel Merino Zazón,173.77881666666667,30,57,0.5263157894736842
+Rice,between_lines_receipt_rate,midfielder,Spain,Rodrigo Hernández Cascante,476.21776666666665,48,199,0.24120603015075376
+Rice,between_lines_receipt_rate,midfielder,Switzerland,Granit Xhaka,387.3176,41,123,0.3333333333333333
+Rice,between_lines_receipt_rate,midfielder,Switzerland,Remo Freuler,355.18955,27,89,0.30337078651685395
+Rice,between_lines_receipt_rate,midfielder,Turkey,Hakan Çalhanoğlu,375.89228333333335,22,134,0.16417910447761194
+Rice,between_lines_receipt_rate,midfielder,Turkey,Kaan Ayhan,378.0065333333333,13,83,0.1566265060240964
+Rice,between_lines_receipt_rate,midfielder,Turkey,Salih Özcan,171.79928333333334,9,36,0.25
+Rice,between_lines_receipt_rate,midfielder,Turkey,İsmail Yüksek,161.58798333333334,3,35,0.08571428571428572
+Rice,between_lines_receipt_rate,midfielder,Ukraine,Mykola Shaparenko,228.38746666666668,18,72,0.25
+Rice,between_lines_receipt_rate,midfielder,Ukraine,Volodymyr Brazhko,189.64183333333335,5,33,0.15151515151515152
+Rice,between_lines_receipt_rate,midfielder,England,Declan Rice,673.2919166666667,31,251,0.12350597609561753
+Stones,passes_forward,centre_back,Albania,Arlind Afrim Ajeti,293.8530166666667,32,99,0.32323232323232326
+Stones,passes_forward,centre_back,Albania,Berat Djimsiti,293.8530166666667,48,138,0.34782608695652173
+Stones,passes_forward,centre_back,Austria,Kevin Danso,232.16694999999999,50,161,0.3105590062111801
+Stones,passes_forward,centre_back,Austria,Maximilian Wöber,189.98151666666666,42,119,0.35294117647058826
+Stones,passes_forward,centre_back,Austria,Philipp Lienhart,224.04113333333333,33,119,0.2773109243697479
+Stones,passes_forward,centre_back,Belgium,Jan Vertonghen,285.57031666666666,49,205,0.23902439024390243
+Stones,passes_forward,centre_back,Belgium,Wout Faes,386.25775,91,275,0.33090909090909093
+Stones,passes_forward,centre_back,Croatia,Josip Šutalo,297.39593333333335,55,194,0.28350515463917525
+Stones,passes_forward,centre_back,Croatia,Marin Pongracic,198.09188333333333,36,116,0.3103448275862069
+Stones,passes_forward,centre_back,Czech Republic,Ladislav Krejčí,297.65543333333335,47,126,0.373015873015873
+Stones,passes_forward,centre_back,Czech Republic,Robin Hranáč,297.65543333333335,28,86,0.32558139534883723
+Stones,passes_forward,centre_back,Czech Republic,Tomáš Holeš,295.33888333333334,48,110,0.43636363636363634
+Stones,passes_forward,centre_back,Denmark,Andreas Christensen,278.11086666666665,65,184,0.3532608695652174
+Stones,passes_forward,centre_back,Denmark,Jannik Vestergaard,293.4506,74,184,0.40217391304347827
+Stones,passes_forward,centre_back,Denmark,Joachim Andersen,293.4506,74,208,0.3557692307692308
+Stones,passes_forward,centre_back,France,Dayotchanculle Upamecano,579.9892166666666,97,333,0.2912912912912913
+Stones,passes_forward,centre_back,France,William Saliba,579.9892166666666,96,330,0.2909090909090909
+Stones,passes_forward,centre_back,Georgia,Giorgi Gvelesiani,173.34715,18,40,0.45
+Stones,passes_forward,centre_back,Georgia,Guram Kashia,391.57285,46,114,0.40350877192982454
+Stones,passes_forward,centre_back,Georgia,Lasha Dvali,391.57285,58,137,0.4233576642335766
+Stones,passes_forward,centre_back,Georgia,Solomon Kverkvelia,190.73028333333335,18,58,0.3103448275862069
+Stones,passes_forward,centre_back,Germany,Antonio Rüdiger,486.8894666666667,127,395,0.32151898734177214
+Stones,passes_forward,centre_back,Germany,Jonathan Tah,337.57235000000003,71,272,0.2610294117647059
+Stones,passes_forward,centre_back,Hungary,Attila Fiola,194.93253333333334,28,65,0.4307692307692308
+Stones,passes_forward,centre_back,Hungary,Márton Dárdai,188.83803333333333,39,81,0.48148148148148145
+Stones,passes_forward,centre_back,Hungary,Willi Orban,297.5092333333333,38,127,0.2992125984251969
+Stones,passes_forward,centre_back,Italy,Alessandro Bastoni,391.3730166666667,99,316,0.31329113924050633
+Stones,passes_forward,centre_back,Italy,Riccardo Calafiori,296.74626666666666,65,235,0.2765957446808511
+Stones,passes_forward,centre_back,Netherlands,Stefan de Vrij,488.1024,129,350,0.36857142857142855
+Stones,passes_forward,centre_back,Netherlands,Virgil van Dijk,488.1024,110,298,0.3691275167785235
+Stones,passes_forward,centre_back,Poland,Jakub Piotr Kiwior,289.2947833333333,55,122,0.45081967213114754
+Stones,passes_forward,centre_back,Poland,Jan Bednarek,289.2947833333333,34,87,0.39080459770114945
+Stones,passes_forward,centre_back,Poland,Paweł Dawidowicz,193.10673333333332,24,70,0.34285714285714286
+Stones,passes_forward,centre_back,Portugal,Kléper Laveran Lima Ferreira,368.99348333333336,87,331,0.2628398791540785
+Stones,passes_forward,centre_back,Portugal,Rúben Santos Gato Alves Dias,381.96206666666666,110,343,0.3206997084548105
+Stones,passes_forward,centre_back,Romania,Andrei Burcă Andonie,386.77410000000003,59,140,0.42142857142857143
+Stones,passes_forward,centre_back,Romania,Radu Drăgușin,386.7741,35,101,0.3465346534653465
+Stones,passes_forward,centre_back,Scotland,Grant Campbell Hanley,248.01408333333333,51,136,0.375
+Stones,passes_forward,centre_back,Scotland,Jack Hendry,296.96496666666667,38,113,0.336283185840708
+Stones,passes_forward,centre_back,Scotland,Scott McKenna,153.11905000000002,27,81,0.3333333333333333
+Stones,passes_forward,centre_back,Serbia,Milos Veljkovic,193.51768333333334,60,159,0.37735849056603776
+Stones,passes_forward,centre_back,Serbia,Nikola Milenković,193.51768333333334,40,147,0.272108843537415
+Stones,passes_forward,centre_back,Serbia,Strahinja Pavlović,193.51768333333334,50,126,0.3968253968253968
+Stones,passes_forward,centre_back,Slovakia,Denis Vavro,294.55463333333336,73,200,0.365
+Stones,passes_forward,centre_back,Slovakia,Milan Škriniar,294.55463333333336,85,209,0.40669856459330145
+Stones,passes_forward,centre_back,Slovenia,Jaka Bijol,289.6179,34,93,0.3655913978494624
+Stones,passes_forward,centre_back,Slovenia,Vanja Drkušić,289.6179,28,76,0.3684210526315789
+Stones,passes_forward,centre_back,Spain,Aymeric Laporte,433.88795,136,366,0.37158469945355194
+Stones,passes_forward,centre_back,Spain,José Ignacio Fernández Iglesias,245.23001666666667,43,104,0.41346153846153844
+Stones,passes_forward,centre_back,Spain,Robin Aime Robert Le Normand,388.7538333333333,74,266,0.2781954887218045
+Stones,passes_forward,centre_back,Switzerland,Fabian Lukas Schär,386.0629666666667,77,171,0.4502923976608187
+Stones,passes_forward,centre_back,Switzerland,Manuel Obafemi Akanji,387.3176,62,199,0.31155778894472363
+Stones,passes_forward,centre_back,Switzerland,Ricardo Iván Rodríguez Araya,387.3176,57,172,0.3313953488372093
+Stones,passes_forward,centre_back,Turkey,Abdülkerim Bardakcı,389.3998,85,205,0.4146341463414634
+Stones,passes_forward,centre_back,Turkey,Merih Demiral,236.42783333333333,25,91,0.27472527472527475
+Stones,passes_forward,centre_back,Turkey,Samet Akaydin,358.19241666666665,79,199,0.3969849246231156
+Stones,passes_forward,centre_back,Ukraine,Illia Zabarnyi,288.6492666666667,66,194,0.3402061855670103
+Stones,passes_forward,centre_back,Ukraine,Mykola Matvienko,288.6492666666667,76,219,0.3470319634703196
+Stones,passes_forward,centre_back,England,John Stones,673.2919166666667,109,512,0.212890625
+Pickford,own_third_pass_share,goalkeeper,Albania,Thomas Strakosha,293.8530166666667,57,377,0.15119363395225463
+Pickford,own_third_pass_share,goalkeeper,Austria,Patrick Pentz,390.99473333333333,121,441,0.2743764172335601
+Pickford,own_third_pass_share,goalkeeper,Belgium,Koen Casteels,386.25775,105,638,0.164576802507837
+Pickford,own_third_pass_share,goalkeeper,Croatia,Dominik Livaković,297.8274833333333,69,364,0.18956043956043955
+Pickford,own_third_pass_share,goalkeeper,Czech Republic,Jindřich Staněk,254.46315,42,218,0.1926605504587156
+Pickford,own_third_pass_share,goalkeeper,Denmark,Kasper Schmeichel,293.4506,63,347,0.18155619596541786
+Pickford,own_third_pass_share,goalkeeper,France,Mike Maignan,579.9892166666666,122,632,0.1930379746835443
+Pickford,own_third_pass_share,goalkeeper,Georgia,Giorgi Mamardashvili,391.57285,60,491,0.12219959266802444
+Pickford,own_third_pass_share,goalkeeper,Germany,Manuel Neuer,487.34111666666666,105,581,0.18072289156626506
+Pickford,own_third_pass_share,goalkeeper,Hungary,Péter Gulácsi,297.5092333333333,65,388,0.16752577319587628
+Pickford,own_third_pass_share,goalkeeper,Italy,Gianluigi Donnarumma,391.81126666666665,79,526,0.15019011406844107
+Pickford,own_third_pass_share,goalkeeper,Netherlands,Bart Verbruggen,488.1024,147,601,0.24459234608985025
+Pickford,own_third_pass_share,goalkeeper,Poland,Wojciech Szczęsny,191.45388333333332,49,225,0.21777777777777776
+Pickford,own_third_pass_share,goalkeeper,Portugal,Diogo Meireles Costa,478.30435,107,644,0.16614906832298137
+Pickford,own_third_pass_share,goalkeeper,Romania,Florin Constantin Niţă,386.7741,83,385,0.21558441558441557
+Pickford,own_third_pass_share,goalkeeper,Scotland,Angus Gunn,296.96496666666667,78,356,0.21910112359550563
+Pickford,own_third_pass_share,goalkeeper,Serbia,Predrag Rajković,193.51768333333334,56,309,0.18122977346278318
+Pickford,own_third_pass_share,goalkeeper,Slovakia,Martin Dúbravka,294.55463333333336,91,406,0.22413793103448276
+Pickford,own_third_pass_share,goalkeeper,Slovenia,Jan Oblak,289.6179,48,261,0.1839080459770115
+Pickford,own_third_pass_share,goalkeeper,Spain,Unai Simón Mendibil,486.245,156,571,0.2732049036777583
+Pickford,own_third_pass_share,goalkeeper,Switzerland,Yann Sommer,387.3176,104,466,0.22317596566523606
+Pickford,own_third_pass_share,goalkeeper,Turkey,Fehmi Mert Günok,394.17448333333334,80,454,0.1762114537444934
+Pickford,own_third_pass_share,goalkeeper,Ukraine,Anatolii Trubin,192.53674999999998,52,311,0.16720257234726688
+Pickford,own_third_pass_share,goalkeeper,England,Jordan Pickford,673.2919166666667,216,891,0.24242424242424243
+Walker,receipts_centre_full_back,full_back,Albania,Elseid Hysaj,198.23591666666667,1,35,0.02857142857142857
+Walker,receipts_centre_full_back,full_back,Albania,Mario Mitaj,293.8530166666667,1,95,0.010526315789473684
+Walker,receipts_centre_full_back,full_back,Austria,Alexander Prass,192.33615,6,60,0.1
+Walker,receipts_centre_full_back,full_back,Austria,Philipp Mwene,198.65858333333333,7,78,0.08974358974358974
+Walker,receipts_centre_full_back,full_back,Austria,Stefan Posch,390.99473333333333,10,155,0.06451612903225806
+Walker,receipts_centre_full_back,full_back,Belgium,Arthur Theate,267.45626666666664,6,140,0.04285714285714286
+Walker,receipts_centre_full_back,full_back,Belgium,Timothy Castagne,380.62783333333334,5,150,0.03333333333333333
+Walker,receipts_centre_full_back,full_back,Croatia,Ivan Perišić,154.24351666666666,1,41,0.024390243902439025
+Walker,receipts_centre_full_back,full_back,Croatia,Josip Stanišić,198.09188333333333,0,109,0.0
+Walker,receipts_centre_full_back,full_back,Croatia,Joško Gvardiol,297.8274833333333,9,73,0.1232876712328767
+Walker,receipts_centre_full_back,full_back,Czech Republic,David Jurásek,169.66308333333333,1,52,0.019230769230769232
+Walker,receipts_centre_full_back,full_back,Czech Republic,Vladimír Coufal,297.2866,2,85,0.023529411764705882
+Walker,receipts_centre_full_back,full_back,Denmark,Alexander Hartmann Bah,259.4871,5,107,0.04672897196261682
+Walker,receipts_centre_full_back,full_back,Denmark,Joakim Mæhle,215.38546666666667,0,76,0.0
+Walker,receipts_centre_full_back,full_back,France,Jules Koundé,579.9892166666666,7,263,0.026615969581749048
+Walker,receipts_centre_full_back,full_back,France,Theo Bernard François Hernández,579.9892166666666,16,312,0.05128205128205128
+Walker,receipts_centre_full_back,full_back,Georgia,Heorhii Tsitaishvili,203.11495,1,59,0.01694915254237288
+Walker,receipts_centre_full_back,full_back,Georgia,Luka Lochoshvili,188.3053,1,31,0.03225806451612903
+Walker,receipts_centre_full_back,full_back,Georgia,Otar Kakabadze,391.30063333333334,3,99,0.030303030303030304
+Walker,receipts_centre_full_back,full_back,Germany,David Raum,177.82056666666665,1,63,0.015873015873015872
+Walker,receipts_centre_full_back,full_back,Germany,Joshua Kimmich,487.34111666666666,25,320,0.078125
+Walker,receipts_centre_full_back,full_back,Germany,Maximilian Mittelstädt,293.7169,5,158,0.03164556962025317
+Walker,receipts_centre_full_back,full_back,Hungary,Bendegúz Bolla,216.21703333333335,1,48,0.020833333333333332
+Walker,receipts_centre_full_back,full_back,Hungary,Milos Kerkez,244.531,2,59,0.03389830508474576
+Walker,receipts_centre_full_back,full_back,Italy,Federico Dimarco,241.13903333333334,4,97,0.041237113402061855
+Walker,receipts_centre_full_back,full_back,Italy,Giovanni Di Lorenzo,391.3845166666667,20,220,0.09090909090909091
+Walker,receipts_centre_full_back,full_back,Italy,Matteo Darmian,172.24866666666668,10,54,0.18518518518518517
+Walker,receipts_centre_full_back,full_back,Netherlands,Denzel Dumfries,388.7443166666667,10,170,0.058823529411764705
+Walker,receipts_centre_full_back,full_back,Netherlands,Nathan Aké,398.2286833333333,19,167,0.11377245508982035
+Walker,receipts_centre_full_back,full_back,Poland,Nicola Zalewski,260.9930333333333,4,76,0.05263157894736842
+Walker,receipts_centre_full_back,full_back,Poland,Przemysław Frankowski,289.2947833333333,3,96,0.03125
+Walker,receipts_centre_full_back,full_back,Portugal,José Diogo Dalot Teixeira,160.24531666666667,4,51,0.0784313725490196
+Walker,receipts_centre_full_back,full_back,Portugal,João Pedro Cavaco Cancelo,330.0069833333333,17,192,0.08854166666666667
+Walker,receipts_centre_full_back,full_back,Portugal,Nuno Mendes,376.2762333333333,8,208,0.038461538461538464
+Walker,receipts_centre_full_back,full_back,Romania,Andrei Florin Ratiu,381.5345,10,66,0.15151515151515152
+Walker,receipts_centre_full_back,full_back,Romania,Nicușor Silviu Bancu,288.7155333333333,3,72,0.041666666666666664
+Walker,receipts_centre_full_back,full_back,Scotland,Andrew Robertson,283.6256833333333,3,75,0.04
+Walker,receipts_centre_full_back,full_back,Scotland,Anthony Ralston,277.68805,1,70,0.014285714285714285
+Walker,receipts_centre_full_back,full_back,Serbia,Andrija Živković,178.17851666666667,2,73,0.0273972602739726
+Walker,receipts_centre_full_back,full_back,Slovakia,Dávid Hancko,262.99963333333335,2,96,0.020833333333333332
+Walker,receipts_centre_full_back,full_back,Slovakia,Peter Pekarík,291.1041333333333,1,62,0.016129032258064516
+Walker,receipts_centre_full_back,full_back,Slovenia,Erik Janža,192.27351666666667,5,55,0.09090909090909091
+Walker,receipts_centre_full_back,full_back,Slovenia,Žan Karničnik,289.6179,6,94,0.06382978723404255
+Walker,receipts_centre_full_back,full_back,Spain,Daniel Carvajal Ramos,375.56218333333334,13,186,0.06989247311827956
+Walker,receipts_centre_full_back,full_back,Spain,Jesús Navas González,167.64088333333333,5,59,0.0847457627118644
+Walker,receipts_centre_full_back,full_back,Spain,Marc Cucurella Saseta,458.93701666666664,11,226,0.048672566371681415
+Walker,receipts_centre_full_back,full_back,Switzerland,Michel Aebischer,386.62548333333336,24,153,0.1568627450980392
+Walker,receipts_centre_full_back,full_back,Switzerland,Silvan Widmer,254.40101666666666,2,58,0.034482758620689655
+Walker,receipts_centre_full_back,full_back,Turkey,Ferdi Erenay Kadıoğlu,490.2225833333333,12,215,0.05581395348837209
+Walker,receipts_centre_full_back,full_back,Turkey,Mert Müldür,366.08105,7,124,0.056451612903225805
+Walker,receipts_centre_full_back,full_back,Ukraine,Oleksandr Tymchyk,215.01745,0,41,0.0
+Walker,receipts_centre_full_back,full_back,Ukraine,Oleksandr Zinchenko,228.66668333333334,9,115,0.0782608695652174
+Walker,receipts_centre_full_back,full_back,England,Kyle Walker,672.5350333333333,38,299,0.12709030100334448
+Bellingham,dribble_share,attacking_mid,Austria,Christoph Baumgartner,311.2785666666667,13,34,0.38235294117647056
+Bellingham,dribble_share,attacking_mid,Belgium,Kevin De Bruyne,386.25775,7,54,0.12962962962962962
+Bellingham,dribble_share,attacking_mid,France,Antoine Griezmann,416.28298333333333,0,38,0.0
+Bellingham,dribble_share,attacking_mid,Germany,İlkay Gündoğan,407.9909,0,35,0.0
+Bellingham,dribble_share,attacking_mid,Netherlands,Xavi Simons,387.9193333333333,9,48,0.1875
+Bellingham,dribble_share,attacking_mid,Portugal,Bruno Miguel Borges Fernandes,362.50218333333333,3,60,0.05
+Bellingham,dribble_share,attacking_mid,Spain,Daniel Olmo Carvajal,328.44025,11,49,0.22448979591836735
+Bellingham,dribble_share,attacking_mid,Spain,Pedro González López,196.25231666666667,4,32,0.125
+Bellingham,dribble_share,attacking_mid,Turkey,Orkun Kökçü,239.234,3,31,0.0967741935483871
+Bellingham,dribble_share,attacking_mid,Ukraine,Georgiy Sudakov,276.9034,5,22,0.22727272727272727
+Bellingham,dribble_share,attacking_mid,England,Jude Bellingham,663.4563333333333,17,68,0.25
+Foden,box_entry_share,wide,Albania,Jasir Asani,217.44251666666668,2,8,0.25
+Foden,box_entry_share,wide,Albania,Nedim Bajrami,259.68065,2,10,0.2
+Foden,box_entry_share,wide,Austria,Marcel Sabitzer,390.99473333333333,5,53,0.09433962264150944
+Foden,box_entry_share,wide,Austria,Patrick Wimmer,153.39956666666666,2,18,0.1111111111111111
+Foden,box_entry_share,wide,Austria,Romano Schmid,162.00581666666665,2,14,0.14285714285714285
+Foden,box_entry_share,wide,Belgium,Jeremy Doku,331.46458333333334,20,51,0.39215686274509803
+Foden,box_entry_share,wide,Belgium,Leandro Trossard,178.75303333333335,3,26,0.11538461538461539
+Foden,box_entry_share,wide,Belgium,Yannick Ferreira Carrasco,229.49823333333333,8,31,0.25806451612903225
+Foden,box_entry_share,wide,Croatia,Andrej Kramarić,249.82080000000002,8,28,0.2857142857142857
+Foden,box_entry_share,wide,Croatia,Lovro Majer,163.73025,1,13,0.07692307692307693
+Foden,box_entry_share,wide,Croatia,Luka Sučić,153.84506666666667,1,20,0.05
+Foden,box_entry_share,wide,Denmark,Christian Dannemann Eriksen,285.6684666666667,1,19,0.05263157894736842
+Foden,box_entry_share,wide,France,Ousmane Dembélé,341.12565,17,58,0.29310344827586204
+Foden,box_entry_share,wide,Germany,Florian Wirtz,267.94895,9,44,0.20454545454545456
+Foden,box_entry_share,wide,Germany,Jamal Musiala,410.47223333333335,17,60,0.2833333333333333
+Foden,box_entry_share,wide,Germany,Leroy Sané,226.3760166666667,8,28,0.2857142857142857
+Foden,box_entry_share,wide,Hungary,Dominik Szoboszlai,297.5092333333333,5,22,0.22727272727272727
+Foden,box_entry_share,wide,Hungary,Roland Sallai,289.91645,7,22,0.3181818181818182
+Foden,box_entry_share,wide,Italy,Federico Chiesa,281.69525,11,33,0.3333333333333333
+Foden,box_entry_share,wide,Italy,Lorenzo Pellegrini,226.45698333333334,2,22,0.09090909090909091
+Foden,box_entry_share,wide,Netherlands,Cody Mathès Gakpo,462.3005166666667,15,62,0.24193548387096775
+Foden,box_entry_share,wide,Netherlands,Donyell Malen,155.39043333333333,9,22,0.4090909090909091
+Foden,box_entry_share,wide,Portugal,Bernardo Mota Veiga de Carvalho e Silva,381.96206666666666,6,65,0.09230769230769231
+Foden,box_entry_share,wide,Portugal,Rafael Alexandre Conceição Leão,280.8534666666667,15,46,0.32608695652173914
+Foden,box_entry_share,wide,Romania,Dennis Man,285.02925,6,17,0.35294117647058826
+Foden,box_entry_share,wide,Romania,Ianis Hagi,201.80310000000003,3,14,0.21428571428571427
+Foden,box_entry_share,wide,Scotland,John McGinn,239.68303333333333,1,6,0.16666666666666666
+Foden,box_entry_share,wide,Slovakia,Ivan Schranz,249.7863,2,21,0.09523809523809523
+Foden,box_entry_share,wide,Slovakia,Lukáš Haraslín,212.58438333333334,6,17,0.35294117647058826
+Foden,box_entry_share,wide,Slovenia,Jan Mlakar,215.17376666666667,4,12,0.3333333333333333
+Foden,box_entry_share,wide,Slovenia,Petar Stojanović,232.61781666666667,3,14,0.21428571428571427
+Foden,box_entry_share,wide,Spain,Lamine Yamal Nasraoui Ebana,440.2506833333333,17,65,0.26153846153846155
+Foden,box_entry_share,wide,Spain,Nicholas Williams Arthuer,421.2352666666667,17,63,0.2698412698412698
+Foden,box_entry_share,wide,Switzerland,Dan Ndoye,321.88943333333333,8,41,0.1951219512195122
+Foden,box_entry_share,wide,Switzerland,Fabian Rieder,172.36096666666668,6,24,0.25
+Foden,box_entry_share,wide,Switzerland,Ruben Vargas,255.54876666666667,8,35,0.22857142857142856
+Foden,box_entry_share,wide,Turkey,Barış Alper Yılmaz,490.2225833333333,8,50,0.16
+Foden,box_entry_share,wide,Turkey,Kenan Yildiz,359.5605166666667,8,37,0.21621621621621623
+Foden,box_entry_share,wide,Ukraine,Mykhailo Mudryk,181.28018333333335,5,20,0.25
+Foden,box_entry_share,wide,England,Phil Foden,619.5154833333333,2,60,0.03333333333333333
+Saka,receipts_centre_lane,wide,Albania,Jasir Asani,217.44251666666668,1,41,0.024390243902439025
+Saka,receipts_centre_lane,wide,Albania,Nedim Bajrami,259.68065,7,75,0.09333333333333334
+Saka,receipts_centre_lane,wide,Austria,Marcel Sabitzer,390.99473333333333,42,135,0.3111111111111111
+Saka,receipts_centre_lane,wide,Austria,Patrick Wimmer,153.39956666666666,14,43,0.32558139534883723
+Saka,receipts_centre_lane,wide,Austria,Romano Schmid,162.00581666666665,15,54,0.2777777777777778
+Saka,receipts_centre_lane,wide,Belgium,Jeremy Doku,331.46458333333334,5,133,0.03759398496240601
+Saka,receipts_centre_lane,wide,Belgium,Leandro Trossard,178.75303333333335,9,69,0.13043478260869565
+Saka,receipts_centre_lane,wide,Belgium,Yannick Ferreira Carrasco,229.49823333333333,4,81,0.04938271604938271
+Saka,receipts_centre_lane,wide,Croatia,Andrej Kramarić,249.82080000000002,35,88,0.3977272727272727
+Saka,receipts_centre_lane,wide,Croatia,Lovro Majer,163.73025,23,87,0.26436781609195403
+Saka,receipts_centre_lane,wide,Croatia,Luka Sučić,153.84506666666667,25,75,0.3333333333333333
+Saka,receipts_centre_lane,wide,Denmark,Christian Dannemann Eriksen,285.6684666666667,51,139,0.3669064748201439
+Saka,receipts_centre_lane,wide,France,Ousmane Dembélé,341.12565,13,145,0.0896551724137931
+Saka,receipts_centre_lane,wide,Germany,Florian Wirtz,267.94895,47,159,0.29559748427672955
+Saka,receipts_centre_lane,wide,Germany,Jamal Musiala,410.47223333333335,54,181,0.2983425414364641
+Saka,receipts_centre_lane,wide,Germany,Leroy Sané,226.3760166666667,11,80,0.1375
+Saka,receipts_centre_lane,wide,Hungary,Dominik Szoboszlai,297.5092333333333,15,92,0.16304347826086957
+Saka,receipts_centre_lane,wide,Hungary,Roland Sallai,289.91645,17,77,0.22077922077922077
+Saka,receipts_centre_lane,wide,Italy,Federico Chiesa,281.69525,7,100,0.07
+Saka,receipts_centre_lane,wide,Italy,Lorenzo Pellegrini,226.45698333333334,27,89,0.30337078651685395
+Saka,receipts_centre_lane,wide,Netherlands,Cody Mathès Gakpo,462.3005166666667,12,122,0.09836065573770492
+Saka,receipts_centre_lane,wide,Netherlands,Donyell Malen,155.39043333333333,7,58,0.1206896551724138
+Saka,receipts_centre_lane,wide,Portugal,Bernardo Mota Veiga de Carvalho e Silva,381.96206666666666,28,186,0.15053763440860216
+Saka,receipts_centre_lane,wide,Portugal,Rafael Alexandre Conceição Leão,280.8534666666667,2,120,0.016666666666666666
+Saka,receipts_centre_lane,wide,Romania,Dennis Man,285.02925,6,65,0.09230769230769231
+Saka,receipts_centre_lane,wide,Romania,Ianis Hagi,201.80310000000003,5,56,0.08928571428571429
+Saka,receipts_centre_lane,wide,Scotland,John McGinn,239.68303333333333,7,44,0.1590909090909091
+Saka,receipts_centre_lane,wide,Slovakia,Ivan Schranz,249.7863,7,60,0.11666666666666667
+Saka,receipts_centre_lane,wide,Slovakia,Lukáš Haraslín,212.58438333333334,5,51,0.09803921568627451
+Saka,receipts_centre_lane,wide,Slovenia,Jan Mlakar,215.17376666666667,10,38,0.2631578947368421
+Saka,receipts_centre_lane,wide,Slovenia,Petar Stojanović,232.61781666666667,12,60,0.2
+Saka,receipts_centre_lane,wide,Spain,Lamine Yamal Nasraoui Ebana,440.2506833333333,12,170,0.07058823529411765
+Saka,receipts_centre_lane,wide,Spain,Nicholas Williams Arthuer,421.2352666666667,14,172,0.08139534883720931
+Saka,receipts_centre_lane,wide,Switzerland,Dan Ndoye,321.88943333333333,18,95,0.18947368421052632
+Saka,receipts_centre_lane,wide,Switzerland,Fabian Rieder,172.36096666666668,13,48,0.2708333333333333
+Saka,receipts_centre_lane,wide,Switzerland,Ruben Vargas,255.54876666666667,6,90,0.06666666666666667
+Saka,receipts_centre_lane,wide,Turkey,Barış Alper Yılmaz,490.2225833333333,16,107,0.14953271028037382
+Saka,receipts_centre_lane,wide,Turkey,Kenan Yildiz,359.5605166666667,16,116,0.13793103448275862
+Saka,receipts_centre_lane,wide,Ukraine,Mykhailo Mudryk,181.28018333333335,11,43,0.2558139534883721
+Saka,receipts_centre_lane,wide,England,Bukayo Saka,603.3609,11,236,0.046610169491525424
+Kane,passes_long,striker,Albania,Rey Manaj,164.79416666666665,1,24,0.041666666666666664
+Kane,passes_long,striker,Austria,Marko Arnautović,297.95546666666667,2,53,0.03773584905660377
+Kane,passes_long,striker,Belgium,Romelu Lukaku Menama,381.5110833333333,3,55,0.05454545454545454
+Kane,passes_long,striker,Denmark,Rasmus Winther Højlund,229.06118333333333,1,35,0.02857142857142857
+Kane,passes_long,striker,France,Kylian Mbappé Lottin,472.8616,11,172,0.06395348837209303
+Kane,passes_long,striker,France,Marcus Thuram,246.23298333333332,0,44,0.0
+Kane,passes_long,striker,France,Randal Kolo Muani,220.68376666666666,2,39,0.05128205128205128
+Kane,passes_long,striker,Georgia,Georges Mikautadze,369.09796666666665,10,64,0.15625
+Kane,passes_long,striker,Georgia,Khvicha Kvaratskhelia,361.97086666666667,3,71,0.04225352112676056
+Kane,passes_long,striker,Germany,Kai Havertz,419.80038333333334,1,107,0.009345794392523364
+Kane,passes_long,striker,Germany,Niclas Füllkrug,154.96385,1,31,0.03225806451612903
+Kane,passes_long,striker,Hungary,Barnabás Varga,263.01515,3,50,0.06
+Kane,passes_long,striker,Italy,Gianluca Scamacca,270.12491666666665,2,47,0.0425531914893617
+Kane,passes_long,striker,Italy,Mateo Retegui,174.97934999999998,0,16,0.0
+Kane,passes_long,striker,Netherlands,Memphis Depay,443.6392333333333,3,119,0.025210084033613446
+Kane,passes_long,striker,Poland,Adam Buksa,156.7411,1,11,0.09090909090909091
+Kane,passes_long,striker,Poland,Kacper Urbanski,160.71065,1,49,0.02040816326530612
+Kane,passes_long,striker,Portugal,Cristiano Ronaldo dos Santos Aveiro,449.1218166666667,3,80,0.0375
+Kane,passes_long,striker,Romania,Denis Mihai Drăguş,302.51713333333333,0,53,0.0
+Kane,passes_long,striker,Scotland,Che Adams,218.29954999999998,4,29,0.13793103448275862
+Kane,passes_long,striker,Serbia,Aleksandar Mitrović,192.9166833333333,2,29,0.06896551724137931
+Kane,passes_long,striker,Slovakia,Róbert Boženík,156.94468333333333,1,21,0.047619047619047616
+Kane,passes_long,striker,Slovenia,Andraž Šporar,268.58273333333335,2,47,0.0425531914893617
+Kane,passes_long,striker,Slovenia,Benjamin Šeško,268.15755,1,52,0.019230769230769232
+Kane,passes_long,striker,Spain,Mikel Oyarzabal Ugarte,171.29976666666667,2,48,0.041666666666666664
+Kane,passes_long,striker,Spain,Álvaro Borja Morata Martín,400.98196666666666,4,84,0.047619047619047616
+Kane,passes_long,striker,Switzerland,Breel-Donald Embolo,206.36628333333334,1,32,0.03125
+Kane,passes_long,striker,Turkey,Arda Güler,360.83583333333337,13,169,0.07692307692307693
+Kane,passes_long,striker,Ukraine,Artem Dovbyk,259.49448333333333,0,30,0.0
+Kane,passes_long,striker,England,Harry Kane,599.9492166666666,19,96,0.19791666666666666
+Guehi,passes_forward,centre_back,Albania,Arlind Afrim Ajeti,293.8530166666667,32,99,0.32323232323232326
+Guehi,passes_forward,centre_back,Albania,Berat Djimsiti,293.8530166666667,48,138,0.34782608695652173
+Guehi,passes_forward,centre_back,Austria,Kevin Danso,232.16694999999999,50,161,0.3105590062111801
+Guehi,passes_forward,centre_back,Austria,Maximilian Wöber,189.98151666666666,42,119,0.35294117647058826
+Guehi,passes_forward,centre_back,Austria,Philipp Lienhart,224.04113333333333,33,119,0.2773109243697479
+Guehi,passes_forward,centre_back,Belgium,Jan Vertonghen,285.57031666666666,49,205,0.23902439024390243
+Guehi,passes_forward,centre_back,Belgium,Wout Faes,386.25775,91,275,0.33090909090909093
+Guehi,passes_forward,centre_back,Croatia,Josip Šutalo,297.39593333333335,55,194,0.28350515463917525
+Guehi,passes_forward,centre_back,Croatia,Marin Pongracic,198.09188333333333,36,116,0.3103448275862069
+Guehi,passes_forward,centre_back,Czech Republic,Ladislav Krejčí,297.65543333333335,47,126,0.373015873015873
+Guehi,passes_forward,centre_back,Czech Republic,Robin Hranáč,297.65543333333335,28,86,0.32558139534883723
+Guehi,passes_forward,centre_back,Czech Republic,Tomáš Holeš,295.33888333333334,48,110,0.43636363636363634
+Guehi,passes_forward,centre_back,Denmark,Andreas Christensen,278.11086666666665,65,184,0.3532608695652174
+Guehi,passes_forward,centre_back,Denmark,Jannik Vestergaard,293.4506,74,184,0.40217391304347827
+Guehi,passes_forward,centre_back,Denmark,Joachim Andersen,293.4506,74,208,0.3557692307692308
+Guehi,passes_forward,centre_back,France,Dayotchanculle Upamecano,579.9892166666666,97,333,0.2912912912912913
+Guehi,passes_forward,centre_back,France,William Saliba,579.9892166666666,96,330,0.2909090909090909
+Guehi,passes_forward,centre_back,Georgia,Giorgi Gvelesiani,173.34715,18,40,0.45
+Guehi,passes_forward,centre_back,Georgia,Guram Kashia,391.57285,46,114,0.40350877192982454
+Guehi,passes_forward,centre_back,Georgia,Lasha Dvali,391.57285,58,137,0.4233576642335766
+Guehi,passes_forward,centre_back,Georgia,Solomon Kverkvelia,190.73028333333335,18,58,0.3103448275862069
+Guehi,passes_forward,centre_back,Germany,Antonio Rüdiger,486.8894666666667,127,395,0.32151898734177214
+Guehi,passes_forward,centre_back,Germany,Jonathan Tah,337.57235000000003,71,272,0.2610294117647059
+Guehi,passes_forward,centre_back,Hungary,Attila Fiola,194.93253333333334,28,65,0.4307692307692308
+Guehi,passes_forward,centre_back,Hungary,Márton Dárdai,188.83803333333333,39,81,0.48148148148148145
+Guehi,passes_forward,centre_back,Hungary,Willi Orban,297.5092333333333,38,127,0.2992125984251969
+Guehi,passes_forward,centre_back,Italy,Alessandro Bastoni,391.3730166666667,99,316,0.31329113924050633
+Guehi,passes_forward,centre_back,Italy,Riccardo Calafiori,296.74626666666666,65,235,0.2765957446808511
+Guehi,passes_forward,centre_back,Netherlands,Stefan de Vrij,488.1024,129,350,0.36857142857142855
+Guehi,passes_forward,centre_back,Netherlands,Virgil van Dijk,488.1024,110,298,0.3691275167785235
+Guehi,passes_forward,centre_back,Poland,Jakub Piotr Kiwior,289.2947833333333,55,122,0.45081967213114754
+Guehi,passes_forward,centre_back,Poland,Jan Bednarek,289.2947833333333,34,87,0.39080459770114945
+Guehi,passes_forward,centre_back,Poland,Paweł Dawidowicz,193.10673333333332,24,70,0.34285714285714286
+Guehi,passes_forward,centre_back,Portugal,Kléper Laveran Lima Ferreira,368.99348333333336,87,331,0.2628398791540785
+Guehi,passes_forward,centre_back,Portugal,Rúben Santos Gato Alves Dias,381.96206666666666,110,343,0.3206997084548105
+Guehi,passes_forward,centre_back,Romania,Andrei Burcă Andonie,386.77410000000003,59,140,0.42142857142857143
+Guehi,passes_forward,centre_back,Romania,Radu Drăgușin,386.7741,35,101,0.3465346534653465
+Guehi,passes_forward,centre_back,Scotland,Grant Campbell Hanley,248.01408333333333,51,136,0.375
+Guehi,passes_forward,centre_back,Scotland,Jack Hendry,296.96496666666667,38,113,0.336283185840708
+Guehi,passes_forward,centre_back,Scotland,Scott McKenna,153.11905000000002,27,81,0.3333333333333333
+Guehi,passes_forward,centre_back,Serbia,Milos Veljkovic,193.51768333333334,60,159,0.37735849056603776
+Guehi,passes_forward,centre_back,Serbia,Nikola Milenković,193.51768333333334,40,147,0.272108843537415
+Guehi,passes_forward,centre_back,Serbia,Strahinja Pavlović,193.51768333333334,50,126,0.3968253968253968
+Guehi,passes_forward,centre_back,Slovakia,Denis Vavro,294.55463333333336,73,200,0.365
+Guehi,passes_forward,centre_back,Slovakia,Milan Škriniar,294.55463333333336,85,209,0.40669856459330145
+Guehi,passes_forward,centre_back,Slovenia,Jaka Bijol,289.6179,34,93,0.3655913978494624
+Guehi,passes_forward,centre_back,Slovenia,Vanja Drkušić,289.6179,28,76,0.3684210526315789
+Guehi,passes_forward,centre_back,Spain,Aymeric Laporte,433.88795,136,366,0.37158469945355194
+Guehi,passes_forward,centre_back,Spain,José Ignacio Fernández Iglesias,245.23001666666667,43,104,0.41346153846153844
+Guehi,passes_forward,centre_back,Spain,Robin Aime Robert Le Normand,388.7538333333333,74,266,0.2781954887218045
+Guehi,passes_forward,centre_back,Switzerland,Fabian Lukas Schär,386.0629666666667,77,171,0.4502923976608187
+Guehi,passes_forward,centre_back,Switzerland,Manuel Obafemi Akanji,387.3176,62,199,0.31155778894472363
+Guehi,passes_forward,centre_back,Switzerland,Ricardo Iván Rodríguez Araya,387.3176,57,172,0.3313953488372093
+Guehi,passes_forward,centre_back,Turkey,Abdülkerim Bardakcı,389.3998,85,205,0.4146341463414634
+Guehi,passes_forward,centre_back,Turkey,Merih Demiral,236.42783333333333,25,91,0.27472527472527475
+Guehi,passes_forward,centre_back,Turkey,Samet Akaydin,358.19241666666665,79,199,0.3969849246231156
+Guehi,passes_forward,centre_back,Ukraine,Illia Zabarnyi,288.6492666666667,66,194,0.3402061855670103
+Guehi,passes_forward,centre_back,Ukraine,Mykola Matvienko,288.6492666666667,76,219,0.3470319634703196
+Guehi,passes_forward,centre_back,England,Marc Guehi,579.8653333333333,113,429,0.2634032634032634
+Trippier,carry_mean_length,full_back,Albania,Elseid Hysaj,198.23591666666667,187.830074431455,36,5.2175020675404165
+Trippier,carry_mean_length,full_back,Albania,Mario Mitaj,293.8530166666667,536.8074017258339,110,4.880067288416671
+Trippier,carry_mean_length,full_back,Austria,Alexander Prass,192.33615,327.0593444735505,62,5.275150717315331
+Trippier,carry_mean_length,full_back,Austria,Philipp Mwene,198.65858333333333,438.31670686200096,86,5.096705893744197
+Trippier,carry_mean_length,full_back,Austria,Stefan Posch,390.99473333333333,953.7541559359106,163,5.8512524904043595
+Trippier,carry_mean_length,full_back,Belgium,Arthur Theate,267.45626666666664,643.072825672632,146,4.404608395018028
+Trippier,carry_mean_length,full_back,Belgium,Timothy Castagne,380.62783333333334,631.0850462738595,160,3.9442815392116217
+Trippier,carry_mean_length,full_back,Croatia,Ivan Perišić,154.24351666666666,298.879421991926,53,5.639234377206151
+Trippier,carry_mean_length,full_back,Croatia,Josip Stanišić,198.09188333333333,562.5475636230863,108,5.208773737250799
+Trippier,carry_mean_length,full_back,Croatia,Joško Gvardiol,297.8274833333333,841.7344097883201,133,6.328830148784362
+Trippier,carry_mean_length,full_back,Czech Republic,David Jurásek,169.66308333333333,314.78223390869914,60,5.246370565144986
+Trippier,carry_mean_length,full_back,Czech Republic,Vladimír Coufal,297.2866,598.0067300050064,96,6.229236770885483
+Trippier,carry_mean_length,full_back,Denmark,Alexander Hartmann Bah,259.4871,339.4996095372344,100,3.3949960953723437
+Trippier,carry_mean_length,full_back,Denmark,Joakim Mæhle,215.38546666666667,572.1912772239741,85,6.7316620849879305
+Trippier,carry_mean_length,full_back,France,Jules Koundé,579.9892166666666,1122.8013951974071,274,4.097815310939442
+Trippier,carry_mean_length,full_back,France,Theo Bernard François Hernández,579.9892166666666,1595.1381891201056,327,4.878098437676164
+Trippier,carry_mean_length,full_back,Georgia,Heorhii Tsitaishvili,203.11495,398.4209882957104,65,6.129553666087852
+Trippier,carry_mean_length,full_back,Georgia,Luka Lochoshvili,188.3053,201.81110594575702,31,6.510035675669581
+Trippier,carry_mean_length,full_back,Georgia,Otar Kakabadze,391.30063333333334,610.8079985420486,123,4.965918687333729
+Trippier,carry_mean_length,full_back,Germany,David Raum,177.82056666666665,452.82904261314843,77,5.880896657313616
+Trippier,carry_mean_length,full_back,Germany,Joshua Kimmich,487.34111666666666,1735.3433554805035,334,5.195638788863783
+Trippier,carry_mean_length,full_back,Germany,Maximilian Mittelstädt,293.7169,774.7332872034405,174,4.452490156341612
+Trippier,carry_mean_length,full_back,Hungary,Bendegúz Bolla,216.21703333333335,266.97575122983625,47,5.680335132549708
+Trippier,carry_mean_length,full_back,Hungary,Milos Kerkez,244.531,530.44900736474,66,8.037106172193031
+Trippier,carry_mean_length,full_back,Italy,Federico Dimarco,241.13903333333334,424.9307484787774,95,4.472955247145025
+Trippier,carry_mean_length,full_back,Italy,Giovanni Di Lorenzo,391.3845166666667,867.5861874375806,253,3.4291944167493305
+Trippier,carry_mean_length,full_back,Italy,Matteo Darmian,172.24866666666668,314.82535378989496,82,3.8393335828035973
+Trippier,carry_mean_length,full_back,Netherlands,Denzel Dumfries,388.7443166666667,614.2136892007908,174,3.5299637310390275
+Trippier,carry_mean_length,full_back,Netherlands,Nathan Aké,398.2286833333333,953.2284076380748,173,5.509990795595808
+Trippier,carry_mean_length,full_back,Poland,Nicola Zalewski,260.9930333333333,956.2536477543151,103,9.28401599761471
+Trippier,carry_mean_length,full_back,Poland,Przemysław Frankowski,289.2947833333333,659.7135068416053,107,6.165546792912199
+Trippier,carry_mean_length,full_back,Portugal,José Diogo Dalot Teixeira,160.24531666666667,307.6008613093004,86,3.576754201270935
+Trippier,carry_mean_length,full_back,Portugal,João Pedro Cavaco Cancelo,330.0069833333333,1246.109816141141,204,6.10838145167226
+Trippier,carry_mean_length,full_back,Portugal,Nuno Mendes,376.2762333333333,1301.1789377862801,282,4.614109708461986
+Trippier,carry_mean_length,full_back,Romania,Andrei Florin Ratiu,381.5345,720.3953018253108,75,9.605270691004144
+Trippier,carry_mean_length,full_back,Romania,Nicușor Silviu Bancu,288.7155333333333,508.09435476286365,89,5.708925334414198
+Trippier,carry_mean_length,full_back,Scotland,Andrew Robertson,283.6256833333333,488.9546948018515,75,6.519395930691353
+Trippier,carry_mean_length,full_back,Scotland,Anthony Ralston,277.68805,335.1888523863251,68,4.929247829210663
+Trippier,carry_mean_length,full_back,Serbia,Andrija Živković,178.17851666666667,516.5017140419195,79,6.5379963802774625
+Trippier,carry_mean_length,full_back,Slovakia,Dávid Hancko,262.99963333333335,399.5263550181591,96,4.161732864772491
+Trippier,carry_mean_length,full_back,Slovakia,Peter Pekarík,291.1041333333333,366.468373249375,67,5.469677212677239
+Trippier,carry_mean_length,full_back,Slovenia,Erik Janža,192.27351666666667,335.314076100698,59,5.683289425435559
+Trippier,carry_mean_length,full_back,Slovenia,Žan Karničnik,289.6179,577.7111587802759,102,5.663834890002705
+Trippier,carry_mean_length,full_back,Spain,Daniel Carvajal Ramos,375.56218333333334,806.0013576681256,188,4.287241264192158
+Trippier,carry_mean_length,full_back,Spain,Jesús Navas González,167.64088333333333,402.99594550228096,61,6.606490909873458
+Trippier,carry_mean_length,full_back,Spain,Marc Cucurella Saseta,458.93701666666664,1065.5497279775402,229,4.6530555806879486
+Trippier,carry_mean_length,full_back,Switzerland,Michel Aebischer,386.62548333333336,654.2466621873131,161,4.063643864517473
+Trippier,carry_mean_length,full_back,Switzerland,Silvan Widmer,254.40101666666666,185.79663691578546,57,3.2595901213295693
+Trippier,carry_mean_length,full_back,Turkey,Ferdi Erenay Kadıoğlu,490.2225833333333,1791.8237246084573,228,7.858875985124812
+Trippier,carry_mean_length,full_back,Turkey,Mert Müldür,366.08105,878.8208445594576,139,6.322452119132788
+Trippier,carry_mean_length,full_back,Ukraine,Oleksandr Tymchyk,215.01745,335.6366040549932,45,7.458591201222071
+Trippier,carry_mean_length,full_back,Ukraine,Oleksandr Zinchenko,228.66668333333334,492.7428261962466,128,3.8495533296581765
+Trippier,carry_mean_length,full_back,England,Kieran Trippier,468.0081666666667,769.3656641193211,257,2.9936407164175916
+Mainoo,receipts_final_third,midfielder,Albania,Kristjan Asllani,293.8530166666667,16,148,0.10810810810810811
+Mainoo,receipts_final_third,midfielder,Albania,Qazim Laçi,171.4144333333333,10,39,0.2564102564102564
+Mainoo,receipts_final_third,midfielder,Albania,Ylber Ramadani,279.94118333333336,1,76,0.013157894736842105
+Mainoo,receipts_final_third,midfielder,Austria,Florian Grillitsch,202.61736666666667,30,127,0.23622047244094488
+Mainoo,receipts_final_third,midfielder,Austria,Konrad Laimer,286.44616666666667,33,103,0.32038834951456313
+Mainoo,receipts_final_third,midfielder,Austria,Nicolas Seiwald,390.99473333333333,30,171,0.17543859649122806
+Mainoo,receipts_final_third,midfielder,Belgium,Amadou Onana,386.25775,29,179,0.16201117318435754
+Mainoo,receipts_final_third,midfielder,Belgium,Youri Tielemans,159.51461666666665,23,85,0.27058823529411763
+Mainoo,receipts_final_third,midfielder,Croatia,Luka Modrić,248.23558333333332,53,173,0.3063583815028902
+Mainoo,receipts_final_third,midfielder,Croatia,Marcelo Brozović,244.73228333333333,27,161,0.16770186335403728
+Mainoo,receipts_final_third,midfielder,Croatia,Mateo Kovačić,238.47776666666667,38,155,0.24516129032258063
+Mainoo,receipts_final_third,midfielder,Czech Republic,Lukáš Provod,243.46743333333336,21,54,0.3888888888888889
+Mainoo,receipts_final_third,midfielder,Czech Republic,Tomáš Souček,297.65543333333335,23,58,0.39655172413793105
+Mainoo,receipts_final_third,midfielder,Denmark,Morten Hjulmand,167.23015,33,139,0.23741007194244604
+Mainoo,receipts_final_third,midfielder,Denmark,Pierre-Emile Højbjerg,282.3410666666667,27,169,0.15976331360946747
+Mainoo,receipts_final_third,midfielder,France,Adrien Rabiot,388.0043333333333,64,202,0.31683168316831684
+Mainoo,receipts_final_third,midfielder,France,Aurélien Djani Tchouaméni,464.6889,51,309,0.1650485436893204
+Mainoo,receipts_final_third,midfielder,France,Eduardo Camavinga,191.82941666666667,22,75,0.29333333333333333
+Mainoo,receipts_final_third,midfielder,France,N'Golo Kanté,510.5533833333333,79,263,0.30038022813688214
+Mainoo,receipts_final_third,midfielder,Georgia,Anzor Mekvabishvili,204.28665,10,80,0.125
+Mainoo,receipts_final_third,midfielder,Georgia,Giorgi Chakvetadze,255.6072,13,75,0.17333333333333334
+Mainoo,receipts_final_third,midfielder,Georgia,Giorgi Kochorashvili,391.22583333333336,13,133,0.09774436090225563
+Mainoo,receipts_final_third,midfielder,Germany,Robert Andrich,308.07711666666665,35,170,0.20588235294117646
+Mainoo,receipts_final_third,midfielder,Germany,Toni Kroos,473.7192166666667,45,417,0.1079136690647482
+Mainoo,receipts_final_third,midfielder,Hungary,András Schäfer,297.5092333333333,15,103,0.14563106796116504
+Mainoo,receipts_final_third,midfielder,Hungary,Ádám Nagy,175.56838333333332,6,53,0.11320754716981132
+Mainoo,receipts_final_third,midfielder,Italy,Bryan Cristante,147.21345,14,102,0.13725490196078433
+Mainoo,receipts_final_third,midfielder,Italy,Davide Frattesi,205.7232,27,63,0.42857142857142855
+Mainoo,receipts_final_third,midfielder,Italy,Jorge Luiz Frello Filho,227.35431666666668,41,204,0.20098039215686275
+Mainoo,receipts_final_third,midfielder,Italy,Nicolò Barella,358.9312,46,236,0.19491525423728814
+Mainoo,receipts_final_third,midfielder,Netherlands,Jerdy Schouten,438.8579833333333,46,209,0.22009569377990432
+Mainoo,receipts_final_third,midfielder,Netherlands,Joey Veerman,169.4788,21,98,0.21428571428571427
+Mainoo,receipts_final_third,midfielder,Netherlands,Tijjani Reijnders,432.32436666666666,55,208,0.2644230769230769
+Mainoo,receipts_final_third,midfielder,Poland,Jakub Moder,196.88951666666668,16,84,0.19047619047619047
+Mainoo,receipts_final_third,midfielder,Poland,Piotr Zieliński,263.61378333333334,21,115,0.1826086956521739
+Mainoo,receipts_final_third,midfielder,Portugal,João Maria Lobo Alves Palhinha Gonçalves,280.99915,24,145,0.16551724137931034
+Mainoo,receipts_final_third,midfielder,Portugal,Vitor Machado Ferreira,339.49635,53,246,0.21544715447154472
+Mainoo,receipts_final_third,midfielder,Romania,Marius Mihai Marin,317.24398333333335,5,59,0.0847457627118644
+Mainoo,receipts_final_third,midfielder,Romania,Nicolae Claudiu Stanciu,372.2501,23,78,0.2948717948717949
+Mainoo,receipts_final_third,midfielder,Romania,Răzvan Gabriel Marin,377.97965,18,87,0.20689655172413793
+Mainoo,receipts_final_third,midfielder,Scotland,Billy Gilmour,192.75251666666668,11,91,0.12087912087912088
+Mainoo,receipts_final_third,midfielder,Scotland,Callum McGregor,269.09818333333334,12,88,0.13636363636363635
+Mainoo,receipts_final_third,midfielder,Scotland,Scott McTominay,296.96496666666667,17,48,0.3541666666666667
+Mainoo,receipts_final_third,midfielder,Serbia,Ivan Ilić,165.44208333333333,11,81,0.13580246913580246
+Mainoo,receipts_final_third,midfielder,Serbia,Saša Lukić,152.46056666666667,8,74,0.10810810810810811
+Mainoo,receipts_final_third,midfielder,Slovakia,Juraj Kucka,294.55463333333336,28,83,0.3373493975903614
+Mainoo,receipts_final_third,midfielder,Slovakia,Ondrej Duda,251.66433333333333,15,109,0.13761467889908258
+Mainoo,receipts_final_third,midfielder,Slovakia,Stanislav Lobotka,294.55463333333336,10,150,0.06666666666666667
+Mainoo,receipts_final_third,midfielder,Slovenia,Adam Gnezda Čerin,289.6179,14,81,0.1728395061728395
+Mainoo,receipts_final_third,midfielder,Slovenia,Timi Elšnik,264.36338333333333,8,51,0.1568627450980392
+Mainoo,receipts_final_third,midfielder,Spain,Fabián Ruiz Peña,471.42668333333336,91,314,0.2898089171974522
+Mainoo,receipts_final_third,midfielder,Spain,Mikel Merino Zazón,173.77881666666667,28,94,0.2978723404255319
+Mainoo,receipts_final_third,midfielder,Spain,Rodrigo Hernández Cascante,476.21776666666665,58,306,0.1895424836601307
+Mainoo,receipts_final_third,midfielder,Switzerland,Granit Xhaka,387.3176,59,210,0.28095238095238095
+Mainoo,receipts_final_third,midfielder,Switzerland,Remo Freuler,355.18955,32,127,0.25196850393700787
+Mainoo,receipts_final_third,midfielder,Turkey,Hakan Çalhanoğlu,375.89228333333335,48,201,0.23880597014925373
+Mainoo,receipts_final_third,midfielder,Turkey,Kaan Ayhan,378.0065333333333,28,144,0.19444444444444445
+Mainoo,receipts_final_third,midfielder,Turkey,Salih Özcan,171.79928333333334,6,52,0.11538461538461539
+Mainoo,receipts_final_third,midfielder,Turkey,İsmail Yüksek,161.58798333333334,13,71,0.18309859154929578
+Mainoo,receipts_final_third,midfielder,Ukraine,Mykola Shaparenko,228.38746666666668,20,113,0.17699115044247787
+Mainoo,receipts_final_third,midfielder,Ukraine,Volodymyr Brazhko,189.64183333333335,9,66,0.13636363636363635
+Mainoo,receipts_final_third,midfielder,England,Kobbie Mainoo,389.65525,71,182,0.3901098901098901

@@ -1,0 +1,494 @@
+team,player,minutes,minutes_regular,minutes_extra_time,matches,starts,primary_position,tied_positions,group,share_in_group
+Albania,Arlind Afrim Ajeti,293.8530166666667,293.8530166666667,0.0,3,3,Right Center Back,,centre_back,1.0
+Albania,Berat Djimsiti,293.8530166666667,293.8530166666667,0.0,3,3,Left Center Back,,centre_back,1.0
+Albania,Kristjan Asllani,293.8530166666667,293.8530166666667,0.0,3,3,Left Defensive Midfield,,midfielder,1.0
+Albania,Mario Mitaj,293.8530166666667,293.8530166666667,0.0,3,3,Left Back,,full_back,1.0
+Albania,Thomas Strakosha,293.8530166666667,293.8530166666667,0.0,3,3,Goalkeeper,,goalkeeper,1.0
+Albania,Ylber Ramadani,279.94118333333336,279.94118333333336,0.0,3,3,Right Defensive Midfield,,midfielder,1.0
+Albania,Nedim Bajrami,259.68065,259.68065,0.0,3,3,Center Attacking Midfield,Center Attacking Midfield / Left Midfield / Left Wing,attacking_mid_wide,1.0
+Albania,Jasir Asani,217.44251666666668,217.44251666666668,0.0,3,3,Right Wing,,attacking_mid_wide,1.0
+Albania,Elseid Hysaj,198.23591666666667,198.23591666666667,0.0,2,2,Right Back,,full_back,1.0
+Albania,Qazim Laçi,171.4144333333333,171.4144333333333,0.0,3,2,Right Center Midfield,Center Attacking Midfield / Right Center Midfield,midfielder,0.4268326879514036
+Albania,Rey Manaj,164.79416666666665,164.79416666666665,0.0,3,2,Center Forward,,striker,1.0
+Albania,Armando Broja,115.10478333333333,115.10478333333333,0.0,2,1,Center Forward,,striker,1.0
+Albania,Taulant Sulejmanov,105.91720000000001,105.91720000000001,0.0,2,1,Left Wing,,attacking_mid_wide,1.0
+Albania,Iván Balliu Campeny,95.6171,95.6171,0.0,1,1,Right Back,,full_back,1.0
+Albania,Arbër Hoxha,66.4818,66.4818,0.0,3,0,,,,
+Albania,Klaus Gjasula,26.57031666666667,26.57031666666667,0.0,1,0,,,,
+Albania,Medon Berisha,24.898783333333334,24.898783333333334,0.0,1,0,,,,
+Albania,Ernest Muçi,23.065183333333337,23.065183333333337,0.0,2,0,,,,
+Albania,Mirlind Daku,13.95406666666667,13.95406666666667,0.0,1,0,,,,
+Austria,Marcel Sabitzer,390.99473333333333,390.99473333333333,0.0,4,4,Left Wing,,attacking_mid_wide,0.966185478031162
+Austria,Nicolas Seiwald,390.99473333333333,390.99473333333333,0.0,4,4,Right Defensive Midfield,,midfielder,1.0
+Austria,Patrick Pentz,390.99473333333333,390.99473333333333,0.0,4,4,Goalkeeper,,goalkeeper,1.0
+Austria,Stefan Posch,390.99473333333333,390.99473333333333,0.0,4,4,Right Back,,full_back,1.0
+Austria,Christoph Baumgartner,311.2785666666667,311.2785666666667,0.0,4,3,Center Attacking Midfield,,attacking_mid_wide,1.0
+Austria,Marko Arnautović,297.95546666666667,297.95546666666667,0.0,4,3,Center Forward,,striker,1.0
+Austria,Konrad Laimer,286.44616666666667,286.44616666666667,0.0,4,3,Left Defensive Midfield,Center Attacking Midfield / Left Defensive Midfield / Right Wing,midfielder,0.627527860092385
+Austria,Kevin Danso,232.16694999999999,232.16694999999999,0.0,3,2,Right Center Back,,centre_back,1.0
+Austria,Philipp Lienhart,224.04113333333333,224.04113333333333,0.0,3,3,Left Center Back,,centre_back,1.0
+Austria,Florian Grillitsch,202.61736666666667,202.61736666666667,0.0,4,3,Left Defensive Midfield,,midfielder,1.0
+Austria,Philipp Mwene,198.65858333333333,198.65858333333333,0.0,3,3,Left Back,,full_back,1.0
+Austria,Alexander Prass,192.33615,192.33615,0.0,4,1,Left Back,,full_back,1.0
+Austria,Maximilian Wöber,189.98151666666666,189.98151666666666,0.0,3,2,Left Center Back,,centre_back,1.0
+Austria,Romano Schmid,162.00581666666665,162.00581666666665,0.0,4,2,Right Wing,,attacking_mid_wide,0.9489635608762609
+Austria,Patrick Wimmer,153.39956666666666,153.39956666666666,0.0,3,1,Left Wing,,attacking_mid_wide,0.9999028680437386
+Austria,Michael Gregoritsch,143.06935,143.06935,0.0,4,1,Center Forward,,striker,1.0
+Austria,Gernot Trauner,100.18579999999999,100.18579999999999,0.0,2,1,Right Center Back,,centre_back,1.0
+Austria,Leopold Querfeld,35.401716666666665,35.401716666666665,0.0,1,0,,,,
+Austria,Andreas Weimann,5.920733333333335,5.920733333333335,0.0,1,0,,,,
+Belgium,Amadou Onana,386.25775,386.25775,0.0,4,4,Right Defensive Midfield,Left Defensive Midfield / Right Defensive Midfield,midfielder,1.0
+Belgium,Kevin De Bruyne,386.25775,386.25775,0.0,4,4,Center Attacking Midfield,,attacking_mid_wide,0.7239513856572026
+Belgium,Koen Casteels,386.25775,386.25775,0.0,4,4,Goalkeeper,,goalkeeper,1.0
+Belgium,Wout Faes,386.25775,386.25775,0.0,4,4,Right Center Back,,centre_back,1.0
+Belgium,Romelu Lukaku Menama,381.5110833333333,381.5110833333333,0.0,4,4,Center Forward,,striker,1.0
+Belgium,Timothy Castagne,380.62783333333334,380.62783333333334,0.0,4,4,Right Back,,full_back,0.9622464113020286
+Belgium,Jeremy Doku,331.46458333333334,331.46458333333334,0.0,4,4,Left Wing,,attacking_mid_wide,1.0
+Belgium,Jan Vertonghen,285.57031666666666,285.57031666666666,0.0,3,3,Left Center Back,,centre_back,1.0
+Belgium,Arthur Theate,267.45626666666664,267.45626666666664,0.0,3,3,Left Back,,full_back,1.0
+Belgium,Yannick Ferreira Carrasco,229.49823333333333,229.49823333333333,0.0,4,2,Right Midfield,Left Back / Right Midfield,attacking_mid_wide,0.6263101226487292
+Belgium,Leandro Trossard,178.75303333333335,178.75303333333335,0.0,3,2,Right Wing,Left Wing / Right Wing,attacking_mid_wide,1.0
+Belgium,Youri Tielemans,159.51461666666665,159.51461666666665,0.0,3,2,Right Defensive Midfield,Left Defensive Midfield / Right Defensive Midfield,midfielder,0.9966949737207991
+Belgium,Orel Mangala,145.42945,145.42945,0.0,4,1,Right Defensive Midfield,,midfielder,0.999736298253208
+Belgium,Zeno Debast,118.80148333333334,118.80148333333334,0.0,2,1,Left Center Back,,centre_back,0.8475267354265638
+Belgium,Ikoma Loïs Openda,83.41041666666666,83.41041666666666,0.0,3,1,Left Center Forward,,striker,0.9929661063516246
+Belgium,Dodi Lukebakio,76.86633333333333,76.86633333333333,0.0,3,1,Right Wing,,attacking_mid_wide,0.7396072836395646
+Belgium,Johan Bakayoko,59.083983333333336,59.083983333333336,0.0,2,0,,,,
+Belgium,Charles De Ketelaere,5.629916666666661,5.629916666666661,0.0,1,0,,,,
+Croatia,Dominik Livaković,297.8274833333333,297.8274833333333,0.0,3,3,Goalkeeper,,goalkeeper,1.0
+Croatia,Joško Gvardiol,297.8274833333333,297.8274833333333,0.0,3,3,Left Back,,full_back,0.6320942285995658
+Croatia,Josip Šutalo,297.39593333333335,297.39593333333335,0.0,3,3,Right Center Back,,centre_back,1.0
+Croatia,Andrej Kramarić,249.82080000000002,249.82080000000002,0.0,3,3,Left Wing,,attacking_mid_wide,0.751063162074575
+Croatia,Luka Modrić,248.23558333333332,248.23558333333332,0.0,3,3,Right Center Midfield,,midfielder,1.0
+Croatia,Marcelo Brozović,244.73228333333333,244.73228333333333,0.0,3,3,Center Defensive Midfield,,midfielder,1.0
+Croatia,Mateo Kovačić,238.47776666666667,238.47776666666667,0.0,3,3,Left Center Midfield,,midfielder,1.0
+Croatia,Josip Stanišić,198.09188333333333,198.09188333333333,0.0,2,2,Right Back,,full_back,1.0
+Croatia,Marin Pongracic,198.09188333333333,198.09188333333333,0.0,2,2,Left Center Back,,centre_back,1.0
+Croatia,Lovro Majer,163.73025,163.73025,0.0,3,2,Right Wing,,attacking_mid_wide,0.7623649264567787
+Croatia,Ivan Perišić,154.24351666666666,154.24351666666666,0.0,3,1,Left Back,,full_back,0.613687274375984
+Croatia,Luka Sučić,153.84506666666667,153.84506666666667,0.0,3,1,Right Wing,,attacking_mid_wide,0.8032419845766909
+Croatia,Ante Budimir,142.00038333333333,142.00038333333333,0.0,3,1,Center Forward,,striker,1.0
+Croatia,Mario Pašalić,129.66943333333333,129.66943333333333,0.0,3,1,Left Wing,,attacking_mid_wide,0.9934680056955082
+Croatia,Josip Juranović,109.63901666666666,109.63901666666666,0.0,2,1,Right Back,,full_back,0.9096725146963346
+Croatia,Bruno Petković,93.59094999999999,93.59094999999999,0.0,2,1,Center Forward,,striker,1.0
+Croatia,Luka Ivanušec,29.079466666666665,29.079466666666665,0.0,1,0,,,,
+Croatia,Borna Sosa,14.915166666666664,14.915166666666664,0.0,1,0,,,,
+Croatia,Martin Baturina,14.456416666666662,14.456416666666662,0.0,1,0,,,,
+Czech Republic,Ladislav Krejčí,297.65543333333335,297.65543333333335,0.0,3,3,Left Center Back,,centre_back,1.0
+Czech Republic,Robin Hranáč,297.65543333333335,297.65543333333335,0.0,3,3,Center Back,,centre_back,1.0
+Czech Republic,Tomáš Souček,297.65543333333335,297.65543333333335,0.0,3,3,Right Defensive Midfield,,midfielder,1.0
+Czech Republic,Vladimír Coufal,297.2866,297.2866,0.0,3,3,Right Wing Back,,full_back,1.0
+Czech Republic,Tomáš Holeš,295.33888333333334,295.33888333333334,0.0,3,3,Right Center Back,,centre_back,1.0
+Czech Republic,Jindřich Staněk,254.46315,254.46315,0.0,3,3,Goalkeeper,,goalkeeper,1.0
+Czech Republic,Lukáš Provod,243.46743333333336,243.46743333333336,0.0,3,3,Left Defensive Midfield,,midfielder,1.0
+Czech Republic,David Jurásek,169.66308333333333,169.66308333333333,0.0,2,2,Left Wing Back,,full_back,1.0
+Czech Republic,Patrik Schick,134.13346666666666,134.13346666666666,0.0,2,2,Center Forward,Center Forward / Right Center Forward,striker,1.0
+Czech Republic,Mojmír Chytil,120.65281666666667,120.65281666666667,0.0,3,1,Center Forward,,striker,1.0
+Czech Republic,Adam Hložek,118.06193333333333,118.06193333333333,0.0,2,2,Left Attacking Midfield,,attacking_mid_wide,0.6909966463929385
+Czech Republic,Jan Kuchta,103.80081666666666,103.80081666666666,0.0,2,1,Left Center Forward,,striker,0.44971161916035024
+Czech Republic,Ondřej Lingr,98.82456666666667,98.82456666666667,0.0,3,0,,,,
+Czech Republic,David Doudera,96.09258333333334,96.09258333333334,0.0,1,1,Left Wing Back,,full_back,1.0
+Czech Republic,Pavel Šulc,79.9204,79.9204,0.0,1,1,Left Center Midfield,,midfielder,0.5761282476063684
+Czech Republic,Václav Černý,59.96698333333334,59.96698333333334,0.0,1,1,Right Attacking Midfield,,attacking_mid_wide,1.0
+Czech Republic,Matěj Jurásek,57.84198333333333,57.84198333333333,0.0,2,0,,,,
+Czech Republic,Antonín Barák,49.91983333333333,49.91983333333333,0.0,3,1,Right Attacking Midfield,,attacking_mid_wide,0.645954346802707
+Czech Republic,Tomáš Chorý,45.337633333333336,45.337633333333336,0.0,2,0,,,,
+Czech Republic,Matěj Kovář,43.19228333333333,43.19228333333333,0.0,1,0,,,,
+Czech Republic,Petr Ševčík,30.749233333333336,30.749233333333336,0.0,2,0,,,,
+Denmark,Jannik Vestergaard,387.86425,387.86425,0.0,4,4,Center Back,,centre_back,1.0
+Denmark,Joachim Andersen,387.86424999999997,387.86424999999997,0.0,4,4,Right Center Back,,centre_back,1.0
+Denmark,Kasper Schmeichel,387.86424999999997,387.86424999999997,0.0,4,4,Goalkeeper,,goalkeeper,1.0
+Denmark,Pierre-Emile Højbjerg,376.7547166666667,376.7547166666667,0.0,4,4,Left Defensive Midfield,,midfielder,1.0
+Denmark,Andreas Christensen,372.52451666666667,372.52451666666667,0.0,4,4,Left Center Back,,centre_back,1.0
+Denmark,Christian Dannemann Eriksen,368.9096,368.9096,0.0,4,4,Left Attacking Midfield,,attacking_mid_wide,1.0
+Denmark,Joakim Mæhle,309.7991166666667,309.7991166666667,0.0,4,3,Left Wing Back,,full_back,1.0
+Denmark,Rasmus Winther Højlund,296.74946666666665,296.74946666666665,0.0,4,4,Center Forward,,striker,1.0
+Denmark,Alexander Hartmann Bah,296.3512,296.3512,0.0,4,3,Right Wing Back,,full_back,1.0
+Denmark,Morten Hjulmand,250.54331666666667,250.54331666666667,0.0,3,3,Right Defensive Midfield,,midfielder,1.0
+Denmark,Jonas Older Wind,202.83133333333333,202.83133333333333,0.0,4,3,Right Center Forward,Right Attacking Midfield / Right Center Forward / Right Wing,striker,0.41472463163153617
+Denmark,Victor Bernth Kristansen,169.57818333333333,169.57818333333333,0.0,4,2,Left Wing Back,,full_back,1.0
+Denmark,Andreas Skov Olsen,136.01248333333334,136.01248333333334,0.0,3,1,Right Attacking Midfield,,attacking_mid_wide,1.0
+Denmark,Thomas Delaney,99.03598333333335,99.03598333333335,0.0,3,1,Left Defensive Midfield,,midfielder,1.0
+Denmark,Yussuf Yurary Poulsen,73.4714,73.4714,0.0,4,0,,,,
+Denmark,Christian Nørgaard,49.39448333333333,49.39448333333333,0.0,3,0,,,,
+Denmark,Kasper Dolberg,48.82345,48.82345,0.0,2,0,,,,
+Denmark,Mikkel Damsgaard,36.79501666666667,36.79501666666667,0.0,1,0,,,,
+Denmark,Jacob Bruun Larsen,15.141349999999996,15.141349999999996,0.0,1,0,,,,
+England,Declan Rice,736.8517833333334,673.2919166666667,63.55986666666667,7,7,Left Defensive Midfield,,midfielder,1.0
+England,John Stones,736.8517833333333,673.2919166666667,63.55986666666667,7,7,Right Center Back,,centre_back,1.0
+England,Jordan Pickford,736.8517833333333,673.2919166666667,63.55986666666667,7,7,Goalkeeper,,goalkeeper,1.0
+England,Kyle Walker,736.0949,672.5350333333333,63.55986666666667,7,7,Right Back,,full_back,0.7154158412862854
+England,Jude Bellingham,710.7783666666667,663.4563333333333,47.32203333333334,7,7,Center Attacking Midfield,,attacking_mid_wide,0.9371996599625497
+England,Bukayo Saka,666.9207666666667,603.3609,63.559866666666665,7,7,Right Wing,,attacking_mid_wide,0.626929145281594
+England,Phil Foden,643.5340666666667,619.5154833333333,24.018583333333332,7,7,Left Wing,,attacking_mid_wide,0.9827743073088112
+England,Harry Kane,635.16035,599.9492166666666,35.211133333333336,7,7,Center Forward,,striker,1.0
+England,Marc Guehi,612.2851166666667,579.8653333333333,32.419783333333335,6,6,Left Center Back,,centre_back,1.0
+England,Kieran Trippier,468.0081666666667,468.0081666666667,0.0,6,6,Left Back,,full_back,1.0
+England,Kobbie Mainoo,389.65525,389.65525,0.0,6,4,Right Defensive Midfield,,midfielder,0.9993937375838428
+England,Luke Shaw,193.0173,161.87721666666667,31.140083333333333,3,1,Left Back,,full_back,0.9033940642048351
+England,Cole Palmer,173.7567,110.19683333333333,63.55986666666667,5,0,,,,
+England,Trent Alexander-Arnold,142.74361666666667,135.62211666666667,7.121500000000001,4,2,Right Defensive Midfield,,midfielder,0.924591207899105
+England,Conor Gallagher,129.56271666666666,113.32488333333332,16.237833333333334,5,1,Right Defensive Midfield,,midfielder,1.0
+England,Eberechi Eze,117.15888333333334,53.599016666666664,63.559866666666665,3,0,,,,
+England,Ezri Konsa Ngoyo,97.65463333333332,81.4168,16.237833333333334,3,1,Left Center Back,,centre_back,0.9647359840557068
+England,Ollie Watkins,73.3427,73.3427,0.0,3,0,,,,
+England,Ivan Toney,52.51976666666666,7.98908333333333,44.530683333333336,3,0,,,,
+England,Jarrod Bowen,43.883333333333326,43.883333333333326,0.0,2,0,,,,
+England,Anthony Gordon,5.153899999999998,5.153899999999998,0.0,1,0,,,,
+France,Dayotchanculle Upamecano,610.3756166666667,579.9892166666666,30.386400000000002,6,6,Right Center Back,,centre_back,1.0
+France,Jules Koundé,610.3756166666667,579.9892166666666,30.386400000000002,6,6,Right Back,,full_back,1.0
+France,Mike Maignan,610.3756166666667,579.9892166666666,30.386400000000002,6,6,Goalkeeper,,goalkeeper,1.0
+France,Theo Bernard François Hernández,610.3756166666667,579.9892166666666,30.386400000000002,6,6,Left Back,,full_back,1.0
+France,William Saliba,610.3756166666667,579.9892166666666,30.386400000000002,6,6,Left Center Back,,centre_back,1.0
+France,N'Golo Kanté,540.9397833333333,510.5533833333333,30.386400000000002,6,6,Right Center Midfield,,midfielder,1.0
+France,Aurélien Djani Tchouaméni,495.07529999999997,464.6889,30.386400000000002,5,5,Center Defensive Midfield,,midfielder,1.0
+France,Kylian Mbappé Lottin,487.93196666666665,472.8616,15.070366666666667,5,5,Left Wing,Center Forward / Left Wing,attacking_mid_wide,0.4664732767473611
+France,Antoine Griezmann,416.28298333333333,416.28298333333333,0.0,6,4,Center Attacking Midfield,,attacking_mid_wide,0.9136580929182828
+France,Adrien Rabiot,388.0043333333333,388.0043333333333,0.0,5,5,Left Center Midfield,,midfielder,0.7519325815089694
+France,Ousmane Dembélé,371.51205,341.12565,30.386400000000002,5,4,Right Wing,,attacking_mid_wide,1.0
+France,Marcus Thuram,276.6193833333333,246.23298333333332,30.386400000000002,4,3,Center Forward,,striker,0.5927229218343955
+France,Randal Kolo Muani,220.68376666666666,220.68376666666666,0.0,5,2,Center Forward,Center Forward / Right Center Forward,striker,0.8198617690200141
+France,Eduardo Camavinga,191.82941666666667,191.82941666666667,0.0,4,1,Left Center Midfield,,midfielder,1.0
+France,Bradley Barcola,112.00891666666666,96.69288333333334,15.316033333333333,3,1,Left Wing,,attacking_mid_wide,0.991558841024667
+France,Olivier Giroud,83.30838333333332,83.30838333333332,0.0,4,0,,,,
+France,Youssouf Fofana,54.54944999999999,24.16305,30.386400000000002,3,0,,,,
+France,Kingsley Coman,20.840566666666664,20.840566666666664,0.0,1,0,,,,
+Georgia,Giorgi Mamardashvili,391.57285,391.57285,0.0,4,4,Goalkeeper,,goalkeeper,1.0
+Georgia,Guram Kashia,391.57285,391.57285,0.0,4,4,Center Back,,centre_back,1.0
+Georgia,Lasha Dvali,391.57285,391.57285,0.0,4,4,Left Center Back,,centre_back,1.0
+Georgia,Otar Kakabadze,391.30063333333334,391.30063333333334,0.0,4,4,Right Wing Back,,full_back,0.9629519723922416
+Georgia,Giorgi Kochorashvili,391.22583333333336,391.22583333333336,0.0,4,4,Left Center Midfield,,midfielder,1.0
+Georgia,Georges Mikautadze,369.09796666666665,369.09796666666665,0.0,4,4,Right Center Forward,,striker,1.0
+Georgia,Khvicha Kvaratskhelia,361.97086666666667,361.97086666666667,0.0,4,4,Left Center Forward,,striker,0.6206372870155481
+Georgia,Giorgi Chakvetadze,255.6072,255.6072,0.0,4,3,Right Center Midfield,,midfielder,0.7598788297043276
+Georgia,Anzor Mekvabishvili,204.28665,204.28665,0.0,3,2,Right Defensive Midfield,Center Defensive Midfield / Right Defensive Midfield,midfielder,1.0
+Georgia,Heorhii Tsitaishvili,203.11495,203.11495,0.0,4,2,Left Wing Back,,full_back,1.0
+Georgia,Solomon Kverkvelia,190.73028333333335,190.73028333333335,0.0,3,2,Right Center Back,,centre_back,1.0
+Georgia,Luka Lochoshvili,188.3053,188.3053,0.0,4,2,Left Wing Back,,full_back,1.0
+Georgia,Giorgi Gvelesiani,173.34715,173.34715,0.0,3,2,Right Center Back,,centre_back,1.0
+Georgia,Otar Kiteishvili,136.92661666666666,136.92661666666666,0.0,2,2,Center Defensive Midfield,,midfielder,1.0
+Georgia,Zuriko Davitashvili,135.38161666666667,135.38161666666667,0.0,4,1,Right Wing,,attacking_mid_wide,0.680265427470027
+Georgia,Sandro Altunashvili,64.1174,64.1174,0.0,2,0,,,,
+Georgia,Budu Zivzivadze,27.223800000000008,27.223800000000008,0.0,2,0,,,,
+Georgia,Nika Kvekveskiri,14.808783333333334,14.808783333333334,0.0,1,0,,,,
+Georgia,Saba Lobzhanidze,14.506966666666669,14.506966666666669,0.0,1,0,,,,
+Georgia,Giorgi Kvilitaia,7.705349999999998,7.705349999999998,0.0,1,0,,,,
+Germany,Joshua Kimmich,524.49945,487.34111666666666,37.15833333333333,5,5,Right Back,,full_back,1.0
+Germany,Manuel Neuer,524.49945,487.34111666666666,37.15833333333333,5,5,Goalkeeper,,goalkeeper,1.0
+Germany,Antonio Rüdiger,524.0478,486.8894666666667,37.15833333333333,5,5,Right Center Back,,centre_back,1.0
+Germany,Toni Kroos,510.87755,473.7192166666667,37.15833333333333,5,5,Left Defensive Midfield,,midfielder,1.0
+Germany,Jamal Musiala,447.63056666666665,410.47223333333335,37.15833333333333,5,5,Right Wing,,attacking_mid_wide,0.9650155792105142
+Germany,Kai Havertz,419.80038333333334,419.80038333333334,0.0,5,5,Center Forward,,striker,0.8265925436069358
+Germany,İlkay Gündoğan,407.9909,407.9909,0.0,5,5,Center Attacking Midfield,,attacking_mid_wide,0.929476041418244
+Germany,Robert Andrich,345.23545,308.07711666666665,37.15833333333333,5,4,Right Defensive Midfield,,midfielder,0.953387861167012
+Germany,Jonathan Tah,337.57235000000003,337.57235000000003,0.0,4,4,Left Center Back,,centre_back,1.0
+Germany,Maximilian Mittelstädt,330.8752333333333,293.7169,37.15833333333333,4,3,Left Back,,full_back,1.0
+Germany,Florian Wirtz,305.1072833333333,267.94895,37.15833333333333,5,3,Left Wing,,attacking_mid_wide,0.9464072043076364
+Germany,Leroy Sané,226.3760166666667,226.3760166666667,0.0,5,2,Right Wing,,attacking_mid_wide,1.0
+Germany,Niclas Füllkrug,192.12218333333334,154.96385,37.15833333333333,5,0,,,,
+Germany,David Raum,177.82056666666665,177.82056666666665,0.0,3,2,Left Back,,full_back,1.0
+Germany,Nico Schlotterbeck,135.4054,135.4054,0.0,2,1,Left Center Back,,centre_back,1.0
+Germany,Emre Can,115.21690000000001,115.21690000000001,0.0,4,1,Right Defensive Midfield,,midfielder,1.0
+Germany,Thomas Müller,71.91443333333333,34.756099999999996,37.15833333333333,2,0,,,,
+Germany,Pascal Groß,48.66333333333334,48.66333333333334,0.0,1,0,,,,
+Germany,Waldemar Anton,46.0329,8.874566666666661,37.15833333333333,2,0,,,,
+Germany,Maximilian Beier,28.82965,28.82965,0.0,1,0,,,,
+Germany,Chris Führich,21.919533333333337,21.919533333333337,0.0,1,0,,,,
+Germany,Benjamin Henrichs,15.803650000000001,15.803650000000001,0.0,1,0,,,,
+Germany,Deniz Undav,9.99988333333334,9.99988333333334,0.0,1,0,,,,
+Hungary,András Schäfer,297.5092333333333,297.5092333333333,0.0,3,3,Left Defensive Midfield,,midfielder,1.0
+Hungary,Dominik Szoboszlai,297.5092333333333,297.5092333333333,0.0,3,3,Right Attacking Midfield,,attacking_mid_wide,0.9410961699003852
+Hungary,Péter Gulácsi,297.5092333333333,297.5092333333333,0.0,3,3,Goalkeeper,,goalkeeper,1.0
+Hungary,Willi Orban,297.5092333333333,297.5092333333333,0.0,3,3,Center Back,,centre_back,1.0
+Hungary,Roland Sallai,289.91645,289.91645,0.0,3,3,Left Attacking Midfield,,attacking_mid_wide,0.7820120819866091
+Hungary,Barnabás Varga,263.01515,263.01515,0.0,3,3,Center Forward,,striker,0.8699618000458655
+Hungary,Milos Kerkez,244.531,244.531,0.0,3,3,Left Wing Back,,full_back,1.0
+Hungary,Bendegúz Bolla,216.21703333333335,216.21703333333335,0.0,3,2,Right Wing Back,,full_back,1.0
+Hungary,Attila Fiola,194.93253333333334,194.93253333333334,0.0,2,2,Right Center Back,Right Center Back / Right Wing Back,centre_back,0.7588033877020015
+Hungary,Márton Dárdai,188.83803333333333,188.83803333333333,0.0,3,2,Left Center Back,,centre_back,1.0
+Hungary,Ádám Nagy,175.56838333333332,175.56838333333332,0.0,3,2,Right Defensive Midfield,,midfielder,1.0
+Hungary,Attila Szalai,108.6712,108.6712,0.0,2,1,Left Center Back,,centre_back,1.0
+Hungary,Endre Botka,102.5767,102.5767,0.0,1,1,Right Center Back,,centre_back,1.0
+Hungary,Martin Ádám,64.40041666666667,64.40041666666667,0.0,3,0,,,,
+Hungary,Callum Styles,61.57236666666667,61.57236666666667,0.0,1,1,Left Defensive Midfield,,midfielder,1.0
+Hungary,László Kleinheisler,60.36848333333334,60.36848333333334,0.0,2,0,,,,
+Hungary,Ádám Lang,47.017066666666665,47.017066666666665,0.0,1,1,Right Center Back,,centre_back,1.0
+Hungary,Zsolt Nagy,34.23391666666667,34.23391666666667,0.0,2,0,,,,
+Hungary,Kevin Csoboth,22.244266666666665,22.244266666666665,0.0,2,0,,,,
+Hungary,Dániel Gazdag,6.733416666666669,6.733416666666669,0.0,1,0,,,,
+Italy,Gianluigi Donnarumma,391.81126666666665,391.81126666666665,0.0,4,4,Goalkeeper,,goalkeeper,1.0
+Italy,Giovanni Di Lorenzo,391.3845166666667,391.3845166666667,0.0,4,4,Right Back,,full_back,0.891884966834193
+Italy,Alessandro Bastoni,391.3730166666667,391.3730166666667,0.0,4,4,Right Center Back,,centre_back,1.0
+Italy,Nicolò Barella,358.9312,358.9312,0.0,4,4,Left Center Midfield,,midfielder,0.9079035666631005
+Italy,Riccardo Calafiori,296.74626666666666,296.74626666666666,0.0,3,3,Left Center Back,,centre_back,1.0
+Italy,Federico Chiesa,281.69525,281.69525,0.0,4,3,Right Wing,,attacking_mid_wide,0.849691407055438
+Italy,Gianluca Scamacca,270.12491666666665,270.12491666666665,0.0,4,3,Center Forward,,striker,1.0
+Italy,Federico Dimarco,241.13903333333334,241.13903333333334,0.0,3,3,Left Back,,full_back,1.0
+Italy,Jorge Luiz Frello Filho,227.35431666666668,227.35431666666668,0.0,3,3,Center Defensive Midfield,,midfielder,1.0
+Italy,Lorenzo Pellegrini,226.45698333333334,226.45698333333334,0.0,4,3,Left Wing,,attacking_mid_wide,0.558814444450414
+Italy,Davide Frattesi,205.7232,205.7232,0.0,4,2,Right Center Midfield,,midfielder,1.0
+Italy,Mateo Retegui,174.97934999999998,174.97934999999998,0.0,4,1,Left Center Forward,,striker,0.999242577290787
+Italy,Matteo Darmian,172.24866666666668,172.24866666666668,0.0,3,2,Left Back,Left Back / Right Center Back,full_back,0.6652276940702009
+Italy,Bryan Cristante,147.21345,147.21345,0.0,3,1,Right Center Midfield,,midfielder,0.9980965280912399
+Italy,Nicolò Fagioli,107.03913333333333,107.03913333333333,0.0,2,1,Center Defensive Midfield,,midfielder,1.0
+Italy,Mattia Zaccagni,98.37311666666666,98.37311666666666,0.0,3,0,,,,
+Italy,Gianluca Mancini,95.065,95.065,0.0,1,1,Right Center Back,,centre_back,1.0
+Italy,Giacomo Raspadori,90.4811,90.4811,0.0,2,1,Right Center Forward,,striker,0.8321445031061736
+Italy,Andrea Cambiaso,88.12355000000001,88.12355000000001,0.0,3,0,,,,
+Italy,Stephan El Shaarawy,48.027,48.027,0.0,1,1,Left Wing,,attacking_mid_wide,1.0
+Italy,Michael Ijemuan Folorunsho,3.9036666666666635,3.9036666666666635,0.0,1,0,,,,
+Netherlands,Bart Verbruggen,586.4383833333334,586.4383833333334,0.0,6,6,Goalkeeper,,goalkeeper,1.0
+Netherlands,Stefan de Vrij,586.4383833333334,586.4383833333334,0.0,6,6,Right Center Back,,centre_back,1.0
+Netherlands,Virgil van Dijk,586.4383833333334,586.4383833333334,0.0,6,6,Left Center Back,,centre_back,1.0
+Netherlands,Cody Mathès Gakpo,560.6365000000001,560.6365000000001,0.0,6,6,Left Wing,,attacking_mid_wide,1.0
+Netherlands,Jerdy Schouten,537.1939666666667,537.1939666666667,0.0,6,6,Right Defensive Midfield,,midfielder,1.0
+Netherlands,Tijjani Reijnders,530.66035,530.66035,0.0,6,6,Left Defensive Midfield,,midfielder,0.8810495263118867
+Netherlands,Nathan Aké,496.56466666666665,496.56466666666665,0.0,6,6,Left Back,,full_back,1.0
+Netherlands,Denzel Dumfries,484.6311166666667,484.6311166666667,0.0,5,5,Right Back,,full_back,0.9531257571265457
+Netherlands,Xavi Simons,483.76015,483.76015,0.0,6,5,Center Attacking Midfield,,attacking_mid_wide,0.9955318766955071
+Netherlands,Memphis Depay,478.05396666666667,478.05396666666667,0.0,6,6,Center Forward,,striker,0.8446561368001758
+Netherlands,Joey Veerman,233.40005,233.40005,0.0,6,2,Left Defensive Midfield,Left Center Midfield / Left Defensive Midfield,midfielder,0.7245557573788008
+Netherlands,Donyell Malen,203.56071666666668,203.56071666666668,0.0,4,2,Right Wing,,attacking_mid_wide,0.9331458271704848
+Netherlands,Wout Weghorst,169.88928333333334,169.88928333333334,0.0,6,0,,,,
+Netherlands,Lutsharel Geertruida,122.24133333333333,122.24133333333333,0.0,2,1,Right Back,,full_back,0.9973181466170744
+Netherlands,Jeremie Frimpong,97.72753333333334,97.72753333333334,0.0,3,1,Right Wing,,attacking_mid_wide,1.0
+Netherlands,Steven Bergwijn,95.7944,95.7944,0.0,2,2,Right Wing,,attacking_mid_wide,1.0
+Netherlands,Micky van de Ven,89.87371666666668,89.87371666666668,0.0,4,0,,,,
+Netherlands,Georginio Wijnaldum,88.92845,88.92845,0.0,3,0,,,,
+Netherlands,Joshua Zirkzee,11.791900000000002,11.791900000000002,0.0,2,0,,,,
+Netherlands,Daley Blind,3.3408666666666704,3.3408666666666704,0.0,1,0,,,,
+Netherlands,Brian Brobbey,2.4951666666666674,2.4951666666666674,0.0,1,0,,,,
+Poland,Jakub Piotr Kiwior,289.2947833333333,289.2947833333333,0.0,3,3,Left Center Back,,centre_back,0.9341906557019953
+Poland,Jan Bednarek,289.2947833333333,289.2947833333333,0.0,3,3,Right Center Back,,centre_back,1.0
+Poland,Przemysław Frankowski,289.2947833333333,289.2947833333333,0.0,3,3,Right Wing Back,,full_back,1.0
+Poland,Piotr Zieliński,263.61378333333334,263.61378333333334,0.0,3,3,Left Center Midfield,,midfielder,1.0
+Poland,Nicola Zalewski,260.9930333333333,260.9930333333333,0.0,3,3,Left Wing Back,,full_back,0.9270543747591732
+Poland,Jakub Moder,196.88951666666668,196.88951666666668,0.0,3,1,Center Defensive Midfield,,midfielder,1.0
+Poland,Paweł Dawidowicz,193.10673333333332,193.10673333333332,0.0,2,2,Center Back,,centre_back,1.0
+Poland,Wojciech Szczęsny,191.45388333333332,191.45388333333332,0.0,2,2,Goalkeeper,,goalkeeper,1.0
+Poland,Kacper Urbanski,160.71065,160.71065,0.0,3,2,Right Center Forward,Left Center Forward / Right Center Forward,striker,0.7805327981271517
+Poland,Adam Buksa,156.7411,156.7411,0.0,2,2,Left Center Forward,Left Center Forward / Right Center Forward,striker,1.0
+Poland,Robert Lewandowski,132.55368333333334,132.55368333333334,0.0,2,1,Left Center Forward,,striker,1.0
+Poland,Bartosz Slisz,116.63211666666666,116.63211666666666,0.0,2,1,Center Defensive Midfield,,midfielder,1.0
+Poland,Sebastian Szymański,115.69335,115.69335,0.0,2,2,Right Center Midfield,,midfielder,1.0
+Poland,Karol Świderski,104.08931666666666,104.08931666666666,0.0,3,0,,,,
+Poland,Łukasz Skorupski,97.8409,97.8409,0.0,1,1,Goalkeeper,,goalkeeper,1.0
+Poland,Bartosz Salamon,86.76745,86.76745,0.0,1,1,Center Back,,centre_back,1.0
+Poland,Jakub Piotrowski,64.09786666666666,64.09786666666666,0.0,2,1,Left Center Midfield,,midfielder,1.0
+Poland,Krzysztof Piątek,60.282399999999996,60.282399999999996,0.0,1,1,Right Center Forward,,striker,1.0
+Poland,Taras Wiktorowicz Romanczuk,55.77095,55.77095,0.0,1,1,Center Defensive Midfield,,midfielder,1.0
+Poland,Michał Skóraś,28.301750000000002,28.301750000000002,0.0,1,0,,,,
+Poland,Kamil Grosicki,19.050816666666666,19.050816666666666,0.0,1,0,,,,
+Poland,Bartosz Bereszyński,9.267650000000003,9.267650000000003,0.0,1,0,,,,
+Portugal,Diogo Meireles Costa,540.4136666666667,478.30435,62.109316666666665,5,5,Goalkeeper,,goalkeeper,1.0
+Portugal,Cristiano Ronaldo dos Santos Aveiro,511.23113333333333,449.1218166666667,62.109316666666665,5,5,Center Forward,,striker,1.0
+Portugal,Bernardo Mota Veiga de Carvalho e Silva,444.07138333333336,381.96206666666666,62.10931666666667,4,4,Right Wing,,attacking_mid_wide,0.9855386163128591
+Portugal,Rúben Santos Gato Alves Dias,444.07138333333336,381.96206666666666,62.10931666666667,4,4,Right Center Back,,centre_back,1.0
+Portugal,Nuno Mendes,438.38555,376.2762333333333,62.109316666666665,4,4,Left Back,,full_back,0.8301645767865399
+Portugal,Kléper Laveran Lima Ferreira,426.88255,368.99348333333336,57.889066666666665,4,4,Left Center Back,,centre_back,1.0
+Portugal,Bruno Miguel Borges Fernandes,394.2251,362.50218333333333,31.722916666666666,4,4,Center Attacking Midfield,,attacking_mid_wide,0.652737999601014
+Portugal,Vitor Machado Ferreira,367.54095,339.49635,28.0446,4,4,Right Defensive Midfield,,midfielder,1.0
+Portugal,João Pedro Cavaco Cancelo,357.63543333333337,330.0069833333333,27.62845,4,4,Right Back,,full_back,1.0
+Portugal,João Maria Lobo Alves Palhinha Gonçalves,312.72206666666665,280.99915,31.722916666666666,4,4,Left Defensive Midfield,,midfielder,1.0
+Portugal,Rafael Alexandre Conceição Leão,295.92383333333333,280.8534666666667,15.070366666666667,4,4,Left Wing,,attacking_mid_wide,0.7724636714471745
+Portugal,Francisco Fernandes Conceição,202.27224999999999,140.16293333333334,62.109316666666665,4,1,Right Attacking Midfield,,attacking_mid_wide,0.861103315950389
+Portugal,José Diogo Dalot Teixeira,160.24531666666667,160.24531666666667,0.0,2,2,Right Wing Back,,full_back,0.8182225606385376
+Portugal,Rúben Diogo Da Silva Neves,135.81926666666666,101.21261666666668,34.60665,4,0,,,,
+Portugal,Pedro Lomba Neto,131.9631,131.9631,0.0,3,1,Left Wing Back,,full_back,0.6204596840581444
+Portugal,Gonçalo Bernardo Inácio,128.53183333333334,128.53183333333334,0.0,2,1,Left Center Back,,centre_back,0.9999844396524337
+Portugal,Nélson Cabral Semedo,115.60368333333332,81.12281666666667,34.480866666666664,5,0,,,,
+Portugal,Diogo José Teixeira da Silva,113.69265,81.96973333333334,31.722916666666666,3,0,,,,
+Portugal,João Félix Sequeira,111.65831666666666,96.34228333333333,15.316033333333333,2,1,Left Attacking Midfield,,attacking_mid_wide,1.0
+Portugal,Danilo Luís Hélio Pereira,96.34228333333333,96.34228333333333,0.0,1,1,Center Back,,centre_back,1.0
+Portugal,João Neves,84.00415,84.00415,0.0,2,1,Right Defensive Midfield,,midfielder,1.0
+Portugal,António João Pereira Albuquerque Tavares Silva,80.14313333333334,80.14313333333334,0.0,2,1,Right Center Back,,centre_back,1.0
+Portugal,Gonçalo Matias Ramos,29.182533333333332,29.182533333333332,0.0,1,0,,,,
+Portugal,Matheus Luiz Nunes,21.827966666666665,19.486166666666666,2.3418000000000005,2,0,,,,
+Romania,Andrei Burcă Andonie,386.77410000000003,386.77410000000003,0.0,4,4,Left Center Back,,centre_back,0.8444197788838497
+Romania,Florin Constantin Niţă,386.7741,386.7741,0.0,4,4,Goalkeeper,,goalkeeper,1.0
+Romania,Radu Drăgușin,386.7741,386.7741,0.0,4,4,Right Center Back,,centre_back,1.0
+Romania,Andrei Florin Ratiu,381.5345,381.5345,0.0,4,4,Right Back,,full_back,1.0
+Romania,Răzvan Gabriel Marin,377.97965,377.97965,0.0,4,4,Right Center Midfield,,midfielder,1.0
+Romania,Nicolae Claudiu Stanciu,372.2501,372.2501,0.0,4,4,Left Center Midfield,,midfielder,0.8677840964090182
+Romania,Marius Mihai Marin,317.24398333333335,317.24398333333335,0.0,4,4,Center Defensive Midfield,,midfielder,1.0
+Romania,Denis Mihai Drăguş,302.51713333333333,302.51713333333333,0.0,4,4,Center Forward,,striker,1.0
+Romania,Nicușor Silviu Bancu,288.7155333333333,288.7155333333333,0.0,3,3,Left Back,,full_back,1.0
+Romania,Dennis Man,285.02925,285.02925,0.0,4,3,Right Midfield,,attacking_mid_wide,1.0
+Romania,Ianis Hagi,201.80310000000003,201.80310000000003,0.0,4,2,Left Midfield,Left Midfield / Right Midfield,attacking_mid_wide,1.0
+Romania,Florinel Teodor Coman,124.9925,124.9925,0.0,2,2,Left Midfield,,attacking_mid_wide,1.0
+Romania,Valentin Mihai Mihăilă,122.345,122.345,0.0,3,1,Left Midfield,,attacking_mid_wide,0.993279932431512
+Romania,Bogdan Racovițan,68.06511666666667,68.06511666666667,0.0,2,0,,,,
+Romania,George Alexandru Puşcaş,47.22363333333334,47.22363333333334,0.0,2,0,,,,
+Romania,Deian Cristian Sorescu,41.60175,41.60175,0.0,2,0,,,,
+Romania,Denis Alibec,37.21848333333333,37.21848333333333,0.0,2,0,,,,
+Romania,Darius Dumitru Olaru,33.842999999999996,33.842999999999996,0.0,2,0,,,,
+Romania,Vasile Mogoș,33.48486666666666,33.48486666666666,0.0,1,1,Left Back,,full_back,1.0
+Romania,Adrián Rus,27.924183333333335,27.924183333333335,0.0,2,0,,,,
+Romania,Alexandru Cicâldău,23.123750000000005,23.123750000000005,0.0,1,0,,,,
+Scotland,Angus Gunn,296.96496666666667,296.96496666666667,0.0,3,3,Goalkeeper,,goalkeeper,1.0
+Scotland,Jack Hendry,296.96496666666667,296.96496666666667,0.0,3,3,Right Center Back,,centre_back,1.0
+Scotland,Scott McTominay,296.96496666666667,296.96496666666667,0.0,3,3,Center Attacking Midfield,Center Attacking Midfield / Left Attacking Midfield / Right Defensive Midfield,attacking_mid_wide,0.6279405685227292
+Scotland,Andrew Robertson,283.6256833333333,283.6256833333333,0.0,3,3,Left Wing Back,,full_back,1.0
+Scotland,Anthony Ralston,277.68805,277.68805,0.0,3,3,Right Wing Back,,full_back,1.0
+Scotland,Callum McGregor,269.09818333333334,269.09818333333334,0.0,3,3,Left Defensive Midfield,,midfielder,1.0
+Scotland,Grant Campbell Hanley,248.01408333333333,248.01408333333333,0.0,3,2,Center Back,,centre_back,1.0
+Scotland,John McGinn,239.68303333333333,239.68303333333333,0.0,3,3,Left Center Forward,Left Center Forward / Right Attacking Midfield / Right Wing,striker,0.38662172026917213
+Scotland,Che Adams,218.29954999999998,218.29954999999998,0.0,3,3,Center Forward,,striker,1.0
+Scotland,Billy Gilmour,192.75251666666668,192.75251666666668,0.0,3,2,Right Defensive Midfield,,midfielder,1.0
+Scotland,Scott McKenna,153.11905000000002,153.11905000000002,0.0,3,1,Left Center Back,,centre_back,1.0
+Scotland,Kieran Tierney,143.84591666666665,143.84591666666665,0.0,2,2,Left Center Back,,centre_back,1.0
+Scotland,Ryan Christie,107.78871666666667,107.78871666666667,0.0,3,1,Left Wing,,attacking_mid_wide,0.28477640594106707
+Scotland,Kenneth McLean,61.02173333333334,61.02173333333334,0.0,3,0,,,,
+Scotland,Lawrence Shankland,42.75551666666667,42.75551666666667,0.0,3,0,,,,
+Scotland,Ryan Porteous,41.1221,41.1221,0.0,1,1,Right Center Back,,centre_back,1.0
+Scotland,Stuart Armstrong,25.759116666666667,25.759116666666667,0.0,1,0,,,,
+Scotland,Lewis Morgan,13.339283333333332,13.339283333333332,0.0,1,0,,,,
+Serbia,Milos Veljkovic,289.8523166666667,289.8523166666667,0.0,3,3,Right Center Back,,centre_back,1.0
+Serbia,Nikola Milenković,289.8523166666667,289.8523166666667,0.0,3,3,Center Back,,centre_back,1.0
+Serbia,Predrag Rajković,289.8523166666667,289.8523166666667,0.0,3,3,Goalkeeper,,goalkeeper,1.0
+Serbia,Strahinja Pavlović,289.8523166666667,289.8523166666667,0.0,3,3,Left Center Back,,centre_back,1.0
+Serbia,Aleksandar Mitrović,255.24981666666665,255.24981666666665,0.0,3,3,Center Forward,,striker,1.0
+Serbia,Andrija Živković,254.07516666666666,254.07516666666666,0.0,3,3,Right Wing Back,,full_back,1.0
+Serbia,Saša Lukić,215.2688,215.2688,0.0,3,3,Left Defensive Midfield,Left Defensive Midfield / Left Wing / Right Defensive Midfield,midfielder,0.7864154799333051
+Serbia,Ivan Ilić,214.49143333333333,214.49143333333333,0.0,3,2,Right Defensive Midfield,,midfielder,1.0
+Serbia,Dušan Vlahović,188.59518333333332,188.59518333333332,0.0,3,2,Left Attacking Midfield,Left Attacking Midfield / Right Attacking Midfield,attacking_mid_wide,0.5067130116702344
+Serbia,Dušan Tadić,166.3662833333333,166.3662833333333,0.0,3,1,Right Attacking Midfield,,attacking_mid_wide,0.7578367491730346
+Serbia,Sergej Milinković-Savić,137.39175,137.39175,0.0,3,1,Left Attacking Midfield,,attacking_mid_wide,0.22838841002704555
+Serbia,Filip Mladenović,121.42043333333334,121.42043333333334,0.0,3,1,Left Wing Back,,full_back,1.0
+Serbia,Luka Jović,116.88105,116.88105,0.0,3,0,,,,
+Serbia,Nemanja Gudelj,93.26336666666667,93.26336666666667,0.0,2,2,Left Defensive Midfield,,midfielder,1.0
+Serbia,Srđan Mijailović,73.98525,73.98525,0.0,1,1,Right Wing Back,,full_back,1.0
+Serbia,Lazar Samardžić,61.1529,61.1529,0.0,2,1,Right Wing,,attacking_mid_wide,0.9810068969201242
+Serbia,Mijat Gaćinović,51.44166666666666,51.44166666666666,0.0,1,0,,,,
+Serbia,Filip Kostić,41.81486666666667,41.81486666666667,0.0,1,1,Left Wing Back,,full_back,1.0
+Serbia,Veljko Birmančević,35.77714999999999,35.77714999999999,0.0,2,0,,,,
+Slovakia,Martin Dúbravka,427.96745,395.54766666666666,32.419783333333335,4,4,Goalkeeper,,goalkeeper,1.0
+Slovakia,Milan Škriniar,427.96745,395.54766666666666,32.419783333333335,4,4,Left Center Back,,centre_back,1.0
+Slovakia,Stanislav Lobotka,427.96745,395.54766666666666,32.419783333333335,4,4,Center Defensive Midfield,,midfielder,1.0
+Slovakia,Denis Vavro,427.42553333333336,395.00575000000003,32.419783333333335,4,4,Right Center Back,,centre_back,1.0
+Slovakia,Peter Pekarík,411.6906666666667,392.0971666666667,19.5935,4,4,Right Back,,full_back,1.0
+Slovakia,Dávid Hancko,396.41245,363.99266666666665,32.419783333333335,4,4,Left Back,,full_back,1.0
+Slovakia,Juraj Kucka,379.46543333333335,379.46543333333335,0.0,4,4,Right Center Midfield,,midfielder,1.0
+Slovakia,Ivan Schranz,346.03931666666665,346.03931666666665,0.0,4,4,Right Wing,,attacking_mid_wide,1.0
+Slovakia,Ondrej Duda,336.641,336.641,0.0,4,4,Left Center Midfield,,midfielder,1.0
+Slovakia,Lukáš Haraslín,277.03805,277.03805,0.0,4,4,Left Wing,,attacking_mid_wide,1.0
+Slovakia,Róbert Boženík,225.79033333333334,193.37055,32.419783333333335,4,2,Center Forward,,striker,1.0
+Slovakia,David Strelec,202.17711666666668,202.17711666666668,0.0,4,2,Center Forward,,striker,1.0
+Slovakia,Tomáš Suslov,150.40115,117.98136666666666,32.419783333333335,4,0,,,,
+Slovakia,László Bénes,84.31798333333333,51.8982,32.419783333333335,2,0,,,,
+Slovakia,Matúš Bero,51.285349999999994,18.865566666666663,32.419783333333335,2,0,,,,
+Slovakia,Norbert Gyömbér,40.12493333333333,7.705149999999996,32.419783333333335,2,0,,,,
+Slovakia,Dávid Ďuriš,35.158183333333334,35.158183333333334,0.0,2,0,,,,
+Slovakia,Adam Obert,32.83698333333333,32.83698333333333,0.0,2,0,,,,
+Slovakia,Ľubomír Tupta,12.826283333333333,0.0,12.826283333333333,1,0,,,,
+Slovakia,Leo Sauer,9.610149999999997,9.610149999999997,0.0,1,0,,,,
+Slovenia,Adam Gnezda Čerin,415.42538333333334,383.7024666666667,31.722916666666666,4,4,Right Defensive Midfield,,midfielder,0.9662148814263551
+Slovenia,Jaka Bijol,415.42538333333334,383.7024666666667,31.722916666666666,4,4,Left Center Back,,centre_back,1.0
+Slovenia,Jan Oblak,415.42538333333334,383.7024666666667,31.722916666666666,4,4,Goalkeeper,,goalkeeper,1.0
+Slovenia,Vanja Drkušić,415.42538333333334,383.7024666666667,31.722916666666666,4,4,Right Center Back,,centre_back,1.0
+Slovenia,Žan Karničnik,415.42538333333334,383.7024666666667,31.722916666666666,4,4,Right Back,,full_back,1.0
+Slovenia,Benjamin Šeško,374.8016666666667,343.07875,31.722916666666666,4,4,Left Center Forward,,striker,1.0
+Slovenia,Timi Elšnik,374.18580000000003,358.44795,15.73785,4,4,Left Defensive Midfield,,midfielder,0.902095827302123
+Slovenia,Andraž Šporar,353.76713333333333,353.76713333333333,0.0,4,4,Right Center Forward,,striker,1.0
+Slovenia,Petar Stojanović,326.70238333333333,326.70238333333333,0.0,4,4,Right Midfield,,attacking_mid_wide,0.9605856359684756
+Slovenia,Jan Mlakar,300.0546166666667,300.0546166666667,0.0,4,4,Left Midfield,,attacking_mid_wide,1.0
+Slovenia,Erik Janža,282.2889833333333,282.2889833333333,0.0,3,3,Left Back,,full_back,1.0
+Slovenia,Jure Balkovec,132.44736666666665,100.72444999999999,31.722916666666666,2,1,Left Back,,full_back,1.0
+Slovenia,Jon Gorenc Stankovič,115.02231666666667,83.29939999999999,31.722916666666666,4,0,,,,
+Slovenia,Benjamin Verbič,88.723,57.00008333333333,31.722916666666666,3,0,,,,
+Slovenia,Žan Celar,80.14626666666666,48.42335,31.722916666666666,3,0,,,,
+Slovenia,Josip Iličić,35.14843333333333,19.163366666666665,15.985066666666667,2,0,,,,
+Slovenia,Žan Vipotnik,20.903133333333336,20.903133333333336,0.0,1,0,,,,
+Slovenia,David Brekalo,6.6121999999999925,6.6121999999999925,0.0,2,0,,,,
+Slovenia,Jasmin Kurtič,0.5572166666666666,0.5572166666666666,0.0,1,0,,,,
+Spain,Unai Simón Mendibil,619.47655,582.3182166666667,37.15833333333333,6,6,Goalkeeper,,goalkeeper,1.0
+Spain,Marc Cucurella Saseta,592.1685666666667,555.0102333333333,37.15833333333333,6,6,Left Back,,full_back,1.0
+Spain,Fabián Ruiz Peña,579.2927333333333,567.4999,11.792833333333334,6,6,Left Defensive Midfield,,midfielder,1.0
+Spain,Aymeric Laporte,567.1195,529.9611666666666,37.15833333333333,6,6,Left Center Back,,centre_back,1.0
+Spain,Rodrigo Hernández Cascante,560.4211666666666,523.2628333333333,37.15833333333333,6,6,Right Defensive Midfield,,midfielder,1.0
+Spain,Lamine Yamal Nasraoui Ebana,530.9740333333333,530.9740333333333,0.0,7,6,Right Wing,,attacking_mid_wide,1.0
+Spain,Nicholas Williams Arthuer,517.3084833333334,517.3084833333334,0.0,6,6,Left Wing,,attacking_mid_wide,1.0
+Spain,Daniel Carvajal Ramos,507.61375,471.6354,35.978350000000006,5,5,Right Back,,full_back,1.0
+Spain,Robin Aime Robert Le Normand,473.43378333333334,473.43378333333334,0.0,6,5,Right Center Back,,centre_back,1.0
+Spain,Álvaro Borja Morata Martín,470.3466833333333,470.3466833333333,0.0,7,6,Center Forward,,striker,1.0
+Spain,Daniel Olmo Carvajal,461.6718,424.51346666666666,37.15833333333333,6,3,Center Attacking Midfield,,attacking_mid_wide,0.7684318455857388
+Spain,José Ignacio Fernández Iglesias,293.78161666666665,256.62328333333335,37.15833333333333,4,2,Right Center Back,Left Center Back / Right Center Back,centre_back,0.8504781684852316
+Spain,Mikel Oyarzabal Ugarte,235.1666,198.00826666666666,37.15833333333333,7,1,Left Wing,,attacking_mid_wide,0.3142305674779908
+Spain,Mikel Merino Zazón,216.28701666666666,179.12868333333333,37.15833333333333,7,1,Left Defensive Midfield,,midfielder,0.6965959574127389
+Spain,Pedro González López,196.25231666666667,196.25231666666667,0.0,4,4,Center Attacking Midfield,Center Attacking Midfield / Right Center Midfield,attacking_mid_wide,0.6848401534792923
+Spain,Ferrán Torres García,178.76975,141.61141666666666,37.15833333333333,5,1,Right Wing,,attacking_mid_wide,1.0
+Spain,Jesús Navas González,167.64088333333333,167.64088333333333,0.0,3,2,Right Back,,full_back,1.0
+Spain,Martín Zubimendi Ibáñez,157.37175,157.37175,0.0,4,1,Right Defensive Midfield,,midfielder,0.998031624693335
+Spain,Daniel Vivian Moreno,134.27613333333332,134.27613333333332,0.0,2,1,Right Center Back,,centre_back,0.9978533042853981
+Spain,Alejandro Grimaldo García,122.92508333333333,122.92508333333333,0.0,2,1,Left Back,,full_back,1.0
+Spain,José Luis Sanmartín Mato,97.16611666666667,71.80061666666666,25.3655,2,1,Center Forward,,striker,1.0
+Spain,David Raya Martin,95.6171,95.6171,0.0,1,1,Goalkeeper,,goalkeeper,1.0
+Spain,Alejandro Baena Rodríguez,36.383449999999996,36.383449999999996,0.0,2,0,,,,
+Spain,Fermin Lopez Marin,33.39685,33.39685,0.0,1,0,,,,
+Spain,Ayoze Pérez Gutiérrez,19.11476666666666,19.11476666666666,0.0,1,0,,,,
+Switzerland,Granit Xhaka,511.5145166666667,480.37443333333334,31.140083333333337,5,5,Left Defensive Midfield,,midfielder,1.0
+Switzerland,Manuel Obafemi Akanji,511.5145166666667,480.37443333333334,31.140083333333337,5,5,Center Back,,centre_back,1.0
+Switzerland,Ricardo Iván Rodríguez Araya,511.5145166666667,480.37443333333334,31.140083333333337,5,5,Left Center Back,,centre_back,1.0
+Switzerland,Yann Sommer,511.5145166666667,480.37443333333334,31.140083333333337,5,5,Goalkeeper,,goalkeeper,1.0
+Switzerland,Fabian Lukas Schär,510.25988333333333,479.1198,31.140083333333337,5,5,Right Center Back,,centre_back,1.0
+Switzerland,Michel Aebischer,507.2176666666667,479.6823166666667,27.53535,5,5,Left Wing Back,,full_back,1.0
+Switzerland,Remo Freuler,475.94661666666667,448.24638333333337,27.700233333333333,5,5,Right Defensive Midfield,,midfielder,1.0
+Switzerland,Dan Ndoye,422.62791666666664,414.94626666666665,7.68165,5,5,Right Wing Back,,full_back,0.33218517931799685
+Switzerland,Ruben Vargas,318.6693,318.6693,0.0,5,4,Left Attacking Midfield,,attacking_mid_wide,0.7994108626089805
+Switzerland,Breel-Donald Embolo,317.9874666666667,299.4231166666667,18.564349999999997,5,3,Center Forward,,striker,0.9919229683167972
+Switzerland,Silvan Widmer,315.4774,284.33731666666665,31.140083333333337,4,3,Right Wing Back,,full_back,0.9978272871792712
+Switzerland,Fabian Rieder,235.36926666666668,235.36926666666668,0.0,5,3,Right Attacking Midfield,,attacking_mid_wide,1.0
+Switzerland,Kwadwo Duah,113.59883333333333,113.59883333333333,0.0,3,1,Center Forward,,striker,1.0
+Switzerland,Steven Zuber,82.29293333333334,51.15285,31.140083333333333,2,0,,,,
+Switzerland,Xherdan Shaqiri,74.32088333333334,61.74515,12.575733333333336,2,1,Center Attacking Midfield,,attacking_mid_wide,1.0
+Switzerland,Mohamed Zeki Amdouni,71.20665,67.60191666666667,3.604733333333333,4,0,,,,
+Switzerland,Leonidas Stergiou,59.05966666666667,59.05966666666667,0.0,3,0,,,,
+Switzerland,Vincent Sierro,51.16195000000001,47.72210000000001,3.4398499999999994,4,0,,,,
+Switzerland,Denis Lemi Zakaria Lako Lado,23.458433333333335,0.0,23.458433333333335,1,0,,,,
+Switzerland,Renato Steffen,0.6921166666666674,0.6921166666666674,0.0,1,0,,,,
+Turkey,Barış Alper Yılmaz,490.2225833333333,490.2225833333333,0.0,5,5,Center Forward,,striker,0.44236269544905704
+Turkey,Ferdi Erenay Kadıoğlu,490.2225833333333,490.2225833333333,0.0,5,5,Left Back,,full_back,1.0
+Turkey,Fehmi Mert Günok,394.17448333333334,394.17448333333334,0.0,4,4,Goalkeeper,,goalkeeper,1.0
+Turkey,Abdülkerim Bardakcı,389.3998,389.3998,0.0,4,4,Left Center Back,,centre_back,1.0
+Turkey,Kaan Ayhan,378.0065333333333,378.0065333333333,0.0,5,4,Right Center Back,Left Defensive Midfield / Right Center Back,centre_back,0.4940467078346794
+Turkey,Hakan Çalhanoğlu,375.89228333333335,375.89228333333335,0.0,4,4,Right Defensive Midfield,,midfielder,0.7606795333255267
+Turkey,Mert Müldür,366.08105,366.08105,0.0,4,4,Right Wing Back,Right Back / Right Wing Back,full_back,1.0
+Turkey,Arda Güler,360.83583333333337,360.83583333333337,0.0,5,4,Center Forward,Center Forward / Right Wing,striker,0.5275715872638296
+Turkey,Kenan Yildiz,359.5605166666667,359.5605166666667,0.0,5,4,Left Wing,,attacking_mid_wide,1.0
+Turkey,Samet Akaydin,358.19241666666665,358.19241666666665,0.0,4,4,Right Center Back,,centre_back,1.0
+Turkey,Orkun Kökçü,239.234,239.234,0.0,4,3,Center Attacking Midfield,,attacking_mid_wide,0.5259468414467285
+Turkey,Merih Demiral,236.42783333333333,236.42783333333333,0.0,4,2,Center Back,Center Back / Left Center Back,centre_back,0.9995334023701384
+Turkey,Salih Özcan,171.79928333333334,171.79928333333334,0.0,4,2,Right Defensive Midfield,,midfielder,1.0
+Turkey,İsmail Yüksek,161.58798333333334,161.58798333333334,0.0,3,2,Right Defensive Midfield,Left Defensive Midfield / Right Defensive Midfield,midfielder,1.0
+Turkey,Muhammed Kerem Aktürkoğlu,130.66206666666665,130.66206666666665,0.0,5,1,Left Wing,,attacking_mid_wide,0.870554371556958
+Turkey,Mehmet Zeki Çelik,123.4118,123.4118,0.0,3,1,Right Back,,full_back,1.0
+Turkey,Altay Bayındır,96.0481,96.0481,0.0,1,1,Goalkeeper,,goalkeeper,1.0
+Turkey,Okay Yokuşlu,71.92736666666667,71.92736666666667,0.0,3,0,,,,
+Turkey,Yunus Akgün,69.94895,69.94895,0.0,1,1,Right Wing,,attacking_mid_wide,1.0
+Turkey,Yusuf Yazıcı,69.61636666666666,69.61636666666666,0.0,2,0,,,,
+Turkey,Cenk Tosun,37.02246666666667,37.02246666666667,0.0,2,0,,,,
+Turkey,İrfan Can Kahveci,12.692249999999998,12.692249999999998,0.0,1,0,,,,
+Turkey,Semih Kılıçsoy,7.7464833333333365,7.7464833333333365,0.0,1,0,,,,
+Ukraine,Illia Zabarnyi,288.6492666666667,288.6492666666667,0.0,3,3,Right Center Back,,centre_back,1.0
+Ukraine,Mykola Matvienko,288.6492666666667,288.6492666666667,0.0,3,3,Left Center Back,,centre_back,1.0
+Ukraine,Georgiy Sudakov,276.9034,276.9034,0.0,3,3,Center Attacking Midfield,,attacking_mid_wide,0.6314589010704336
+Ukraine,Artem Dovbyk,259.49448333333333,259.49448333333333,0.0,3,3,Center Forward,,striker,1.0
+Ukraine,Oleksandr Zinchenko,228.66668333333334,228.66668333333334,0.0,3,2,Left Back,,full_back,1.0
+Ukraine,Mykola Shaparenko,228.38746666666668,228.38746666666668,0.0,3,3,Right Defensive Midfield,,midfielder,1.0
+Ukraine,Oleksandr Tymchyk,215.01745,215.01745,0.0,3,2,Right Back,Right Back / Right Wing Back,full_back,1.0
+Ukraine,Anatolii Trubin,192.53674999999998,192.53674999999998,0.0,2,2,Goalkeeper,,goalkeeper,1.0
+Ukraine,Volodymyr Brazhko,189.64183333333335,189.64183333333335,0.0,3,2,Left Defensive Midfield,Center Defensive Midfield / Left Defensive Midfield,midfielder,1.0
+Ukraine,Mykhailo Mudryk,181.28018333333335,181.28018333333335,0.0,2,2,Left Midfield,Left Midfield / Left Wing,attacking_mid_wide,1.0
+Ukraine,Roman Yaremchuk,132.54843333333332,132.54843333333332,0.0,3,1,Left Center Forward,,striker,0.999961900719058
+Ukraine,Andriy Yarmolenko,112.8872,112.8872,0.0,3,1,Right Midfield,,attacking_mid_wide,0.9994298143043084
+Ukraine,Andriy Lunin,96.11251666666666,96.11251666666666,0.0,1,1,Goalkeeper,,goalkeeper,1.0
+Ukraine,Taras Stepanenko,88.4014,88.4014,0.0,2,1,Left Defensive Midfield,,midfielder,1.0
+Ukraine,Oleksandr Svatok,82.19275,82.19275,0.0,1,1,Center Back,,centre_back,1.0
+Ukraine,Yukhym Konoplya,73.29294999999999,73.29294999999999,0.0,1,1,Right Back,,full_back,1.0
+Ukraine,Viktor Tsygankov,64.56786666666667,64.56786666666667,0.0,1,1,Right Wing,,attacking_mid_wide,1.0
+Ukraine,Vitalii Mykolenko,58.21525,58.21525,0.0,1,1,Left Wing Back,,full_back,1.0
+Ukraine,Ruslan Malinovskiy,47.0003,47.0003,0.0,3,0,,,,
+Ukraine,Oleksandr Zubkov,29.00145,29.00145,0.0,1,0,,,,
+Ukraine,Vladyslav Vanat,24.491,24.491,0.0,1,0,,,,
+Ukraine,Serhii Sydorchuk,10.606033333333334,10.606033333333334,0.0,1,0,,,,
+Ukraine,Maksym Talovierov,4.226716666666667,4.226716666666667,0.0,1,0,,,,

@@ -1,0 +1,183 @@
+metric,group,team,player,minutes_regular,numerator,denominator,value
+passes_long,striker,Albania,Rey Manaj,164.79416666666665,1,24,0.041666666666666664
+passes_long,striker,Austria,Marko Arnautović,297.95546666666667,2,53,0.03773584905660377
+passes_long,striker,Belgium,Romelu Lukaku Menama,381.5110833333333,3,55,0.05454545454545454
+passes_long,striker,Denmark,Rasmus Winther Højlund,229.06118333333333,1,35,0.02857142857142857
+passes_long,striker,France,Kylian Mbappé Lottin,472.8616,11,172,0.06395348837209303
+passes_long,striker,France,Marcus Thuram,246.23298333333332,0,44,0.0
+passes_long,striker,France,Randal Kolo Muani,220.68376666666666,2,39,0.05128205128205128
+passes_long,striker,Georgia,Georges Mikautadze,369.09796666666665,10,64,0.15625
+passes_long,striker,Georgia,Khvicha Kvaratskhelia,361.97086666666667,3,71,0.04225352112676056
+passes_long,striker,Germany,Kai Havertz,419.80038333333334,1,107,0.009345794392523364
+passes_long,striker,Germany,Niclas Füllkrug,154.96385,1,31,0.03225806451612903
+passes_long,striker,Hungary,Barnabás Varga,263.01515,3,50,0.06
+passes_long,striker,Italy,Gianluca Scamacca,270.12491666666665,2,47,0.0425531914893617
+passes_long,striker,Italy,Mateo Retegui,174.97934999999998,0,16,0.0
+passes_long,striker,Netherlands,Memphis Depay,443.6392333333333,3,119,0.025210084033613446
+passes_long,striker,Poland,Adam Buksa,156.7411,1,11,0.09090909090909091
+passes_long,striker,Poland,Kacper Urbanski,160.71065,1,49,0.02040816326530612
+passes_long,striker,Portugal,Cristiano Ronaldo dos Santos Aveiro,449.1218166666667,3,80,0.0375
+passes_long,striker,Romania,Denis Mihai Drăguş,302.51713333333333,0,53,0.0
+passes_long,striker,Scotland,Che Adams,218.29954999999998,4,29,0.13793103448275862
+passes_long,striker,Serbia,Aleksandar Mitrović,192.9166833333333,2,29,0.06896551724137931
+passes_long,striker,Slovakia,Róbert Boženík,156.94468333333333,1,21,0.047619047619047616
+passes_long,striker,Slovenia,Andraž Šporar,268.58273333333335,2,47,0.0425531914893617
+passes_long,striker,Slovenia,Benjamin Šeško,268.15755,1,52,0.019230769230769232
+passes_long,striker,Spain,Mikel Oyarzabal Ugarte,171.29976666666667,2,48,0.041666666666666664
+passes_long,striker,Spain,Álvaro Borja Morata Martín,400.98196666666666,4,84,0.047619047619047616
+passes_long,striker,Switzerland,Breel-Donald Embolo,206.36628333333334,1,32,0.03125
+passes_long,striker,Turkey,Arda Güler,360.83583333333337,13,169,0.07692307692307693
+passes_long,striker,Ukraine,Artem Dovbyk,259.49448333333333,0,30,0.0
+passes_long,striker,England,Harry Kane,599.9492166666666,19,96,0.19791666666666666
+receipts_centre_full_back,full_back,Albania,Elseid Hysaj,198.23591666666667,1,35,0.02857142857142857
+receipts_centre_full_back,full_back,Albania,Mario Mitaj,293.8530166666667,1,95,0.010526315789473684
+receipts_centre_full_back,full_back,Austria,Alexander Prass,192.33615,6,60,0.1
+receipts_centre_full_back,full_back,Austria,Philipp Mwene,198.65858333333333,7,78,0.08974358974358974
+receipts_centre_full_back,full_back,Austria,Stefan Posch,390.99473333333333,10,155,0.06451612903225806
+receipts_centre_full_back,full_back,Belgium,Arthur Theate,267.45626666666664,6,140,0.04285714285714286
+receipts_centre_full_back,full_back,Belgium,Timothy Castagne,380.62783333333334,5,150,0.03333333333333333
+receipts_centre_full_back,full_back,Croatia,Ivan Perišić,154.24351666666666,1,41,0.024390243902439025
+receipts_centre_full_back,full_back,Croatia,Josip Stanišić,198.09188333333333,0,109,0.0
+receipts_centre_full_back,full_back,Croatia,Joško Gvardiol,297.8274833333333,9,73,0.1232876712328767
+receipts_centre_full_back,full_back,Czech Republic,David Jurásek,169.66308333333333,1,52,0.019230769230769232
+receipts_centre_full_back,full_back,Czech Republic,Vladimír Coufal,297.2866,2,85,0.023529411764705882
+receipts_centre_full_back,full_back,Denmark,Alexander Hartmann Bah,259.4871,5,107,0.04672897196261682
+receipts_centre_full_back,full_back,Denmark,Joakim Mæhle,215.38546666666667,0,76,0.0
+receipts_centre_full_back,full_back,France,Jules Koundé,579.9892166666666,7,263,0.026615969581749048
+receipts_centre_full_back,full_back,France,Theo Bernard François Hernández,579.9892166666666,16,312,0.05128205128205128
+receipts_centre_full_back,full_back,Georgia,Heorhii Tsitaishvili,203.11495,1,59,0.01694915254237288
+receipts_centre_full_back,full_back,Georgia,Luka Lochoshvili,188.3053,1,31,0.03225806451612903
+receipts_centre_full_back,full_back,Georgia,Otar Kakabadze,391.30063333333334,3,99,0.030303030303030304
+receipts_centre_full_back,full_back,Germany,David Raum,177.82056666666665,1,63,0.015873015873015872
+receipts_centre_full_back,full_back,Germany,Joshua Kimmich,487.34111666666666,25,320,0.078125
+receipts_centre_full_back,full_back,Germany,Maximilian Mittelstädt,293.7169,5,158,0.03164556962025317
+receipts_centre_full_back,full_back,Hungary,Bendegúz Bolla,216.21703333333335,1,48,0.020833333333333332
+receipts_centre_full_back,full_back,Hungary,Milos Kerkez,244.531,2,59,0.03389830508474576
+receipts_centre_full_back,full_back,Italy,Federico Dimarco,241.13903333333334,4,97,0.041237113402061855
+receipts_centre_full_back,full_back,Italy,Giovanni Di Lorenzo,391.3845166666667,20,220,0.09090909090909091
+receipts_centre_full_back,full_back,Italy,Matteo Darmian,172.24866666666668,10,54,0.18518518518518517
+receipts_centre_full_back,full_back,Netherlands,Denzel Dumfries,388.7443166666667,10,170,0.058823529411764705
+receipts_centre_full_back,full_back,Netherlands,Nathan Aké,398.2286833333333,19,167,0.11377245508982035
+receipts_centre_full_back,full_back,Poland,Nicola Zalewski,260.9930333333333,4,76,0.05263157894736842
+receipts_centre_full_back,full_back,Poland,Przemysław Frankowski,289.2947833333333,3,96,0.03125
+receipts_centre_full_back,full_back,Portugal,José Diogo Dalot Teixeira,160.24531666666667,4,51,0.0784313725490196
+receipts_centre_full_back,full_back,Portugal,João Pedro Cavaco Cancelo,330.0069833333333,17,192,0.08854166666666667
+receipts_centre_full_back,full_back,Portugal,Nuno Mendes,376.2762333333333,8,208,0.038461538461538464
+receipts_centre_full_back,full_back,Romania,Andrei Florin Ratiu,381.5345,10,66,0.15151515151515152
+receipts_centre_full_back,full_back,Romania,Nicușor Silviu Bancu,288.7155333333333,3,72,0.041666666666666664
+receipts_centre_full_back,full_back,Scotland,Andrew Robertson,283.6256833333333,3,75,0.04
+receipts_centre_full_back,full_back,Scotland,Anthony Ralston,277.68805,1,70,0.014285714285714285
+receipts_centre_full_back,full_back,Serbia,Andrija Živković,178.17851666666667,2,73,0.0273972602739726
+receipts_centre_full_back,full_back,Slovakia,Dávid Hancko,262.99963333333335,2,96,0.020833333333333332
+receipts_centre_full_back,full_back,Slovakia,Peter Pekarík,291.1041333333333,1,62,0.016129032258064516
+receipts_centre_full_back,full_back,Slovenia,Erik Janža,192.27351666666667,5,55,0.09090909090909091
+receipts_centre_full_back,full_back,Slovenia,Žan Karničnik,289.6179,6,94,0.06382978723404255
+receipts_centre_full_back,full_back,Spain,Daniel Carvajal Ramos,375.56218333333334,13,186,0.06989247311827956
+receipts_centre_full_back,full_back,Spain,Jesús Navas González,167.64088333333333,5,59,0.0847457627118644
+receipts_centre_full_back,full_back,Spain,Marc Cucurella Saseta,458.93701666666664,11,226,0.048672566371681415
+receipts_centre_full_back,full_back,Switzerland,Michel Aebischer,386.62548333333336,24,153,0.1568627450980392
+receipts_centre_full_back,full_back,Switzerland,Silvan Widmer,254.40101666666666,2,58,0.034482758620689655
+receipts_centre_full_back,full_back,Turkey,Ferdi Erenay Kadıoğlu,490.2225833333333,12,215,0.05581395348837209
+receipts_centre_full_back,full_back,Turkey,Mert Müldür,366.08105,7,124,0.056451612903225805
+receipts_centre_full_back,full_back,Ukraine,Oleksandr Tymchyk,215.01745,0,41,0.0
+receipts_centre_full_back,full_back,Ukraine,Oleksandr Zinchenko,228.66668333333334,9,115,0.0782608695652174
+receipts_centre_full_back,full_back,England,Kyle Walker,672.5350333333333,38,299,0.12709030100334448
+passes_progressive,wide,Albania,Jasir Asani,217.44251666666668,4,39,0.10256410256410256
+passes_progressive,wide,Albania,Nedim Bajrami,259.68065,1,75,0.013333333333333334
+passes_progressive,wide,Austria,Marcel Sabitzer,390.99473333333333,6,149,0.040268456375838924
+passes_progressive,wide,Austria,Patrick Wimmer,153.39956666666666,5,42,0.11904761904761904
+passes_progressive,wide,Austria,Romano Schmid,162.00581666666665,4,66,0.06060606060606061
+passes_progressive,wide,Belgium,Jeremy Doku,331.46458333333334,8,112,0.07142857142857142
+passes_progressive,wide,Belgium,Leandro Trossard,178.75303333333335,5,70,0.07142857142857142
+passes_progressive,wide,Belgium,Yannick Ferreira Carrasco,229.49823333333333,8,91,0.08791208791208792
+passes_progressive,wide,Croatia,Andrej Kramarić,249.82080000000002,4,85,0.047058823529411764
+passes_progressive,wide,Croatia,Lovro Majer,163.73025,5,97,0.05154639175257732
+passes_progressive,wide,Croatia,Luka Sučić,153.84506666666667,8,80,0.1
+passes_progressive,wide,Denmark,Christian Dannemann Eriksen,285.6684666666667,8,150,0.05333333333333334
+passes_progressive,wide,France,Ousmane Dembélé,341.12565,14,148,0.0945945945945946
+passes_progressive,wide,Germany,Florian Wirtz,267.94895,12,163,0.0736196319018405
+passes_progressive,wide,Germany,Jamal Musiala,410.47223333333335,8,159,0.050314465408805034
+passes_progressive,wide,Germany,Leroy Sané,226.3760166666667,1,67,0.014925373134328358
+passes_progressive,wide,Hungary,Dominik Szoboszlai,297.5092333333333,7,115,0.06086956521739131
+passes_progressive,wide,Hungary,Roland Sallai,289.91645,9,76,0.11842105263157894
+passes_progressive,wide,Italy,Federico Chiesa,281.69525,8,103,0.07766990291262135
+passes_progressive,wide,Italy,Lorenzo Pellegrini,226.45698333333334,3,101,0.0297029702970297
+passes_progressive,wide,Netherlands,Cody Mathès Gakpo,462.3005166666667,9,117,0.07692307692307693
+passes_progressive,wide,Netherlands,Donyell Malen,155.39043333333333,5,49,0.10204081632653061
+passes_progressive,wide,Portugal,Bernardo Mota Veiga de Carvalho e Silva,381.96206666666666,13,206,0.06310679611650485
+passes_progressive,wide,Portugal,Rafael Alexandre Conceição Leão,280.8534666666667,15,108,0.1388888888888889
+passes_progressive,wide,Romania,Dennis Man,285.02925,9,73,0.1232876712328767
+passes_progressive,wide,Romania,Ianis Hagi,201.80310000000003,3,59,0.05084745762711865
+passes_progressive,wide,Scotland,John McGinn,239.68303333333333,2,43,0.046511627906976744
+passes_progressive,wide,Slovakia,Ivan Schranz,249.7863,8,71,0.11267605633802817
+passes_progressive,wide,Slovakia,Lukáš Haraslín,212.58438333333334,5,48,0.10416666666666667
+passes_progressive,wide,Slovenia,Jan Mlakar,215.17376666666667,1,49,0.02040816326530612
+passes_progressive,wide,Slovenia,Petar Stojanović,232.61781666666667,4,80,0.05
+passes_progressive,wide,Spain,Lamine Yamal Nasraoui Ebana,440.2506833333333,13,156,0.08333333333333333
+passes_progressive,wide,Spain,Nicholas Williams Arthuer,421.2352666666667,16,150,0.10666666666666667
+passes_progressive,wide,Switzerland,Dan Ndoye,321.88943333333333,2,82,0.024390243902439025
+passes_progressive,wide,Switzerland,Fabian Rieder,172.36096666666668,6,50,0.12
+passes_progressive,wide,Switzerland,Ruben Vargas,255.54876666666667,8,88,0.09090909090909091
+passes_progressive,wide,Turkey,Barış Alper Yılmaz,490.2225833333333,9,95,0.09473684210526316
+passes_progressive,wide,Turkey,Kenan Yildiz,359.5605166666667,5,110,0.045454545454545456
+passes_progressive,wide,Ukraine,Mykhailo Mudryk,181.28018333333335,7,46,0.15217391304347827
+passes_progressive,wide,England,Phil Foden,619.5154833333333,5,339,0.014749262536873156
+passes_forward,centre_back,Albania,Arlind Afrim Ajeti,293.8530166666667,32,99,0.32323232323232326
+passes_forward,centre_back,Albania,Berat Djimsiti,293.8530166666667,48,138,0.34782608695652173
+passes_forward,centre_back,Austria,Kevin Danso,232.16694999999999,50,161,0.3105590062111801
+passes_forward,centre_back,Austria,Maximilian Wöber,189.98151666666666,42,119,0.35294117647058826
+passes_forward,centre_back,Austria,Philipp Lienhart,224.04113333333333,33,119,0.2773109243697479
+passes_forward,centre_back,Belgium,Jan Vertonghen,285.57031666666666,49,205,0.23902439024390243
+passes_forward,centre_back,Belgium,Wout Faes,386.25775,91,275,0.33090909090909093
+passes_forward,centre_back,Croatia,Josip Šutalo,297.39593333333335,55,194,0.28350515463917525
+passes_forward,centre_back,Croatia,Marin Pongracic,198.09188333333333,36,116,0.3103448275862069
+passes_forward,centre_back,Czech Republic,Ladislav Krejčí,297.65543333333335,47,126,0.373015873015873
+passes_forward,centre_back,Czech Republic,Robin Hranáč,297.65543333333335,28,86,0.32558139534883723
+passes_forward,centre_back,Czech Republic,Tomáš Holeš,295.33888333333334,48,110,0.43636363636363634
+passes_forward,centre_back,Denmark,Andreas Christensen,278.11086666666665,65,184,0.3532608695652174
+passes_forward,centre_back,Denmark,Jannik Vestergaard,293.4506,74,184,0.40217391304347827
+passes_forward,centre_back,Denmark,Joachim Andersen,293.4506,74,208,0.3557692307692308
+passes_forward,centre_back,France,Dayotchanculle Upamecano,579.9892166666666,97,333,0.2912912912912913
+passes_forward,centre_back,France,William Saliba,579.9892166666666,96,330,0.2909090909090909
+passes_forward,centre_back,Georgia,Giorgi Gvelesiani,173.34715,18,40,0.45
+passes_forward,centre_back,Georgia,Guram Kashia,391.57285,46,114,0.40350877192982454
+passes_forward,centre_back,Georgia,Lasha Dvali,391.57285,58,137,0.4233576642335766
+passes_forward,centre_back,Georgia,Solomon Kverkvelia,190.73028333333335,18,58,0.3103448275862069
+passes_forward,centre_back,Germany,Antonio Rüdiger,486.8894666666667,127,395,0.32151898734177214
+passes_forward,centre_back,Germany,Jonathan Tah,337.57235000000003,71,272,0.2610294117647059
+passes_forward,centre_back,Hungary,Attila Fiola,194.93253333333334,28,65,0.4307692307692308
+passes_forward,centre_back,Hungary,Márton Dárdai,188.83803333333333,39,81,0.48148148148148145
+passes_forward,centre_back,Hungary,Willi Orban,297.5092333333333,38,127,0.2992125984251969
+passes_forward,centre_back,Italy,Alessandro Bastoni,391.3730166666667,99,316,0.31329113924050633
+passes_forward,centre_back,Italy,Riccardo Calafiori,296.74626666666666,65,235,0.2765957446808511
+passes_forward,centre_back,Netherlands,Stefan de Vrij,488.1024,129,350,0.36857142857142855
+passes_forward,centre_back,Netherlands,Virgil van Dijk,488.1024,110,298,0.3691275167785235
+passes_forward,centre_back,Poland,Jakub Piotr Kiwior,289.2947833333333,55,122,0.45081967213114754
+passes_forward,centre_back,Poland,Jan Bednarek,289.2947833333333,34,87,0.39080459770114945
+passes_forward,centre_back,Poland,Paweł Dawidowicz,193.10673333333332,24,70,0.34285714285714286
+passes_forward,centre_back,Portugal,Kléper Laveran Lima Ferreira,368.99348333333336,87,331,0.2628398791540785
+passes_forward,centre_back,Portugal,Rúben Santos Gato Alves Dias,381.96206666666666,110,343,0.3206997084548105
+passes_forward,centre_back,Romania,Andrei Burcă Andonie,386.77410000000003,59,140,0.42142857142857143
+passes_forward,centre_back,Romania,Radu Drăgușin,386.7741,35,101,0.3465346534653465
+passes_forward,centre_back,Scotland,Grant Campbell Hanley,248.01408333333333,51,136,0.375
+passes_forward,centre_back,Scotland,Jack Hendry,296.96496666666667,38,113,0.336283185840708
+passes_forward,centre_back,Scotland,Scott McKenna,153.11905000000002,27,81,0.3333333333333333
+passes_forward,centre_back,Serbia,Milos Veljkovic,193.51768333333334,60,159,0.37735849056603776
+passes_forward,centre_back,Serbia,Nikola Milenković,193.51768333333334,40,147,0.272108843537415
+passes_forward,centre_back,Serbia,Strahinja Pavlović,193.51768333333334,50,126,0.3968253968253968
+passes_forward,centre_back,Slovakia,Denis Vavro,294.55463333333336,73,200,0.365
+passes_forward,centre_back,Slovakia,Milan Škriniar,294.55463333333336,85,209,0.40669856459330145
+passes_forward,centre_back,Slovenia,Jaka Bijol,289.6179,34,93,0.3655913978494624
+passes_forward,centre_back,Slovenia,Vanja Drkušić,289.6179,28,76,0.3684210526315789
+passes_forward,centre_back,Spain,Aymeric Laporte,433.88795,136,366,0.37158469945355194
+passes_forward,centre_back,Spain,José Ignacio Fernández Iglesias,245.23001666666667,43,104,0.41346153846153844
+passes_forward,centre_back,Spain,Robin Aime Robert Le Normand,388.7538333333333,74,266,0.2781954887218045
+passes_forward,centre_back,Switzerland,Fabian Lukas Schär,386.0629666666667,77,171,0.4502923976608187
+passes_forward,centre_back,Switzerland,Manuel Obafemi Akanji,387.3176,62,199,0.31155778894472363
+passes_forward,centre_back,Switzerland,Ricardo Iván Rodríguez Araya,387.3176,57,172,0.3313953488372093
+passes_forward,centre_back,Turkey,Abdülkerim Bardakcı,389.3998,85,205,0.4146341463414634
+passes_forward,centre_back,Turkey,Merih Demiral,236.42783333333333,25,91,0.27472527472527475
+passes_forward,centre_back,Turkey,Samet Akaydin,358.19241666666665,79,199,0.3969849246231156
+passes_forward,centre_back,Ukraine,Illia Zabarnyi,288.6492666666667,66,194,0.3402061855670103
+passes_forward,centre_back,Ukraine,Mykola Matvienko,288.6492666666667,76,219,0.3470319634703196
+passes_forward,centre_back,England,John Stones,673.2919166666667,109,512,0.212890625

@@ -1,0 +1,2 @@
+metric,total,rank,teams,label,label_without_ceiling,value,judged_value,q1,median,q3,leave_one_out_low,leave_one_out_high,n,n_min,matches_same_side,matches_with_cases,gate_1_different,gate_2_any_match_removed,gate_3_enough_cases
+between_lines_receipt_share,438,20,24,LEAD,LEAD,0.22233502538071065,0.22233502538071065,0.23294224421234455,0.27313167259786475,0.3251375886247013,0.210431654676259,0.2386634844868735,1970.0,606.08573238086,5,7,True,False,True

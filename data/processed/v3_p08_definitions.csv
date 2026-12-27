@@ -1,0 +1,11 @@
+item,definition
+scope,"Euro 2024, periods 1 and 2 (normal time). Reference: the other 23 teams, without their matches against England."
+pressure,"StatsBomb Pressure event while the opponent has possession. Opponent corners and free kicks left out. 617 England cases, the same rule as pressure_share_* in src/defensive_pressing.py."
+third,"Thirds of the pitch from the defending team's view: own (x < 40), middle (40 <= x < 80), high (x >= 80)."
+value (thirds),Pressures in that third divided by all pressures of the team.
+noise,"For each zoning: England's share per zone minus the mean of the other 23 teams, in two groups of matches (all 35 splits of 3 and 4 matches). median_correlation is the median Pearson correlation between the two groups; near 1 the map repeats, near 0 it is noise."
+defending_height_m,"Mean distance in metres from the team's own goal line of its pressures, interceptions, tackles and non-offensive fouls. Opponent corners and free kicks left out. It is not the height of the back line."
+"short_build_ups_challenged, tackles_v_dribbled_past",Same cases as the metrics of that name in report_labels.csv.
+players,"value: the player's pressures divided by England's pressures while the player is on the pitch (pressure_share in players_defending_evaluated.csv; corners, free kicks and drop balls of both teams left out, pressures with England in possession kept). median: players of the other 23 teams with the same position group and 180 or more normal-time minutes. Their match against England is left out of their values, minutes, starts and position group. own, middle, high: the player's pressures by third."
+rule_result,Result of the rule in src/labels.py for metrics that are not in report_labels.csv. For information: it is not printed on the page.
+"median, rank",Median of the other 23 teams. Rank 1 is the highest value of the 24 teams.

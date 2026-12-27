@@ -1,0 +1,16 @@
+metric,base,main,england_count,england_n,england,other_23_mean,same_opponents_elsewhere,elsewhere_n,matches_higher,matches_lower,matches,p_chance,direction
+beaten,pressed,True,57.0,113,0.5044,0.5348,0.5316,474,3,4,7,0.601,none
+final_third,pressed,True,24.0,113,0.2124,0.2433,0.2468,474,4,3,7,0.9971,none
+shot,pressed,True,7.0,113,0.0619,0.0832,0.0759,474,4,3,7,0.8899,none
+np_xg,pressed,True,0.2539,113,0.0022,0.0086,0.0067,474,2,5,7,0.1057,none
+halfway,pressed,False,44.0,113,0.3894,0.3668,0.3565,474,4,3,7,0.4983,none
+box,pressed,False,10.0,113,0.0885,0.1004,0.0865,474,3,4,7,0.9492,none
+opponent_shot_next,pressed,False,9.0,113,0.0796,0.0952,0.1139,474,4,3,7,0.982,none
+opponent_np_xg_next,pressed,False,0.7218,113,0.0064,0.0092,0.0094,474,2,5,7,0.6197,none
+final_third,beaten,False,24.0,57,0.4211,0.45,0.4643,252,3,4,7,0.9984,none
+shot,beaten,False,7.0,57,0.1228,0.1536,0.1429,252,4,3,7,0.826,none
+np_xg,beaten,False,0.2539,57,0.0045,0.0154,0.0126,252,3,4,7,0.1413,none
+halfway,beaten,False,44.0,57,0.7719,0.6849,0.6706,252,5,2,7,0.2115,none
+box,beaten,False,10.0,57,0.1754,0.1853,0.1627,252,3,4,7,0.9055,none
+opponent_shot_next,beaten,False,4.0,57,0.0702,0.0914,0.0833,252,3,4,7,0.483,none
+opponent_np_xg_next,beaten,False,0.5405,57,0.0095,0.0099,0.0089,252,3,4,7,0.4553,none

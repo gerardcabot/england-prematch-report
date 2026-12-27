@@ -1,0 +1,8 @@
+match_id,match_date,opponent,stage,formation,goals_for,goals_against,xg_for,xg_against,extra_time,shootout_for,shootout_against
+3930163,2024-06-16,Serbia,Group Stage,4-2-3-1,1,0,0.558814127,0.249405245,False,,
+3930171,2024-06-20,Denmark,Group Stage,4-2-3-1,1,1,1.172705295,0.7333294029999999,False,,
+3930181,2024-06-25,Slovenia,Group Stage,4-2-3-1,0,0,0.7562220009999999,0.164917273,False,,
+3941017,2024-06-30,Slovakia,Round of 16,4-2-3-1,2,1,1.586740501,1.547847124,True,,
+3942227,2024-07-06,Switzerland,Quarter-finals,3-4-2-1,1,1,0.537041235,1.201406499,True,5,3
+3942819,2024-07-10,Netherlands,Semi-finals,3-4-2-1,2,1,1.236570741,0.412172209,False,,
+3943043,2024-07-14,Spain,Final,4-2-3-1,1,2,0.726377697,1.791713124,False,,

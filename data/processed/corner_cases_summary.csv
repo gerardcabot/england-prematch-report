@@ -1,0 +1,112 @@
+key,count,out_of,matches,matches_with_count,nature,description
+for_corners,24,24,6,6,case,England corners
+for_with_shot_phase,7,24,6,4,case,England corners: shot inside the set-piece phase (rule of the note)
+for_with_shot_same_possession,8,24,6,4,case,England corners: any later shot in the same StatsBomb possession
+for_goals,0,24,6,0,case,England corners: goal inside the phase
+for_short,3,24,6,3,case,England corners: taken short
+for_attack_foul,6,24,6,2,case,England corners: foul by the attacking team in the phase
+for_swing_outswinging,10,24,6,5,case,England corners: swing outswinging
+for_swing_inswinging,10,24,6,4,case,England corners: swing inswinging
+for_swing_other,4,24,6,3,case,England corners: swing other
+for_first_contact_attack,6,18,6,4,case,"England corners: attacking team touches first, of those touched"
+for_opponent_Serbia,1,24,6,1,case,England corners: match v Serbia
+for_opponent_Denmark,2,24,6,1,case,England corners: match v Denmark
+for_opponent_Slovenia,6,24,6,1,case,England corners: match v Slovenia
+for_opponent_Slovakia,9,24,6,1,case,England corners: match v Slovakia
+for_opponent_Switzerland,4,24,6,1,case,England corners: match v Switzerland
+for_opponent_Spain,2,24,6,1,case,England corners: match v Spain
+for_depth_beyond_with_shot,6,13,5,4,case,England corners landing in 'beyond': shot in the phase
+for_depth_beyond_first_contact,5,10,5,3,case,"England corners landing in 'beyond': attacking team touches first, of those touched"
+for_depth_six_yard_with_shot,0,8,3,0,case,England corners landing in 'six_yard': shot in the phase
+for_depth_six_yard_first_contact,0,7,3,0,case,"England corners landing in 'six_yard': attacking team touches first, of those touched"
+for_depth_outside_box_with_shot,1,1,1,1,case,England corners landing in 'outside box': shot in the phase
+for_depth_outside_box_first_contact,1,1,1,1,case,"England corners landing in 'outside box': attacking team touches first, of those touched"
+for_depth_short_no_cross_with_shot,0,2,2,0,case,"England corners landing in 'short, no cross': shot in the phase"
+for_depth_short_no_cross_first_contact,0,0,0,0,case,"England corners landing in 'short, no cross': attacking team touches first, of those touched"
+for_post_near_with_shot,0,5,3,0,case,England corners to the near post zone: shot in the phase
+for_post_central_with_shot,2,10,4,2,case,England corners to the central post zone: shot in the phase
+for_post_far_with_shot,4,6,3,3,case,England corners to the far post zone: shot in the phase
+against_corners,22,22,6,6,case,Corners against England
+against_with_shot_phase,9,22,6,4,case,Corners against England: shot inside the set-piece phase (rule of the note)
+against_with_shot_same_possession,10,22,6,4,case,Corners against England: any later shot in the same StatsBomb possession
+against_goals,0,22,6,0,case,Corners against England: goal inside the phase
+against_short,3,22,6,2,case,Corners against England: taken short
+against_attack_foul,4,22,6,4,case,Corners against England: foul by the attacking team in the phase
+against_swing_outswinging,7,22,6,3,case,Corners against England: swing outswinging
+against_swing_inswinging,10,22,6,3,case,Corners against England: swing inswinging
+against_swing_other,5,22,6,3,case,Corners against England: swing other
+against_first_contact_attack,7,18,6,3,case,"Corners against England: attacking team touches first, of those touched"
+against_opponent_Serbia,2,22,6,1,case,Corners against England: match v Serbia
+against_opponent_Denmark,4,22,6,1,case,Corners against England: match v Denmark
+against_opponent_Slovakia,1,22,6,1,case,Corners against England: match v Slovakia
+against_opponent_Switzerland,2,22,6,1,case,Corners against England: match v Switzerland
+against_opponent_Netherlands,3,22,6,1,case,Corners against England: match v Netherlands
+against_opponent_Spain,10,22,6,1,case,Corners against England: match v Spain
+against_depth_beyond_with_shot,7,14,6,4,case,Corners against England landing in 'beyond': shot in the phase
+against_depth_beyond_first_contact,6,12,6,3,case,"Corners against England landing in 'beyond': attacking team touches first, of those touched"
+against_depth_six_yard_with_shot,1,6,2,1,case,Corners against England landing in 'six_yard': shot in the phase
+against_depth_six_yard_first_contact,1,6,2,1,case,"Corners against England landing in 'six_yard': attacking team touches first, of those touched"
+against_depth_outside_box_with_shot,0,0,0,0,case,Corners against England landing in 'outside box': shot in the phase
+against_depth_outside_box_first_contact,0,0,0,0,case,"Corners against England landing in 'outside box': attacking team touches first, of those touched"
+against_depth_short_no_cross_with_shot,1,2,2,1,case,"Corners against England landing in 'short, no cross': shot in the phase"
+against_depth_short_no_cross_first_contact,0,0,0,0,case,"Corners against England landing in 'short, no cross': attacking team touches first, of those touched"
+against_post_near_with_shot,1,5,4,1,case,Corners against England to the near post zone: shot in the phase
+against_post_central_with_shot,4,11,5,4,case,Corners against England to the central post zone: shot in the phase
+against_post_far_with_shot,3,4,2,2,case,Corners against England to the far post zone: shot in the phase
+for_outswinging_first_contact,6,8,5,4,clue found by looking at the data,"England corners, outswinging: attacking team touches first, of those touched"
+for_outswinging_with_shot_phase,6,10,5,4,clue found by looking at the data,"England corners, outswinging: shot inside the set-piece phase (rule of the note)"
+for_outswinging_with_shot_same_possession,6,10,5,4,clue found by looking at the data,"England corners, outswinging: any later shot in the same StatsBomb possession"
+for_inswinging_first_contact,0,9,4,0,clue found by looking at the data,"England corners, inswinging: attacking team touches first, of those touched"
+for_inswinging_with_shot_phase,0,10,4,0,clue found by looking at the data,"England corners, inswinging: shot inside the set-piece phase (rule of the note)"
+for_inswinging_with_shot_same_possession,1,10,4,1,clue found by looking at the data,"England corners, inswinging: any later shot in the same StatsBomb possession"
+for_early_outswinging_first_contact,3,4,2,1,clue found by looking at the data,"England corners, first 12, outswinging: attacking team touches first, of those touched"
+for_early_outswinging_with_shot_phase,3,5,2,1,clue found by looking at the data,"England corners, first 12, outswinging: shot inside the set-piece phase (rule of the note)"
+for_early_outswinging_with_shot_same_possession,3,5,2,1,clue found by looking at the data,"England corners, first 12, outswinging: any later shot in the same StatsBomb possession"
+for_early_inswinging_first_contact,0,3,2,0,clue found by looking at the data,"England corners, first 12, inswinging: attacking team touches first, of those touched"
+for_early_inswinging_with_shot_phase,0,4,2,0,clue found by looking at the data,"England corners, first 12, inswinging: shot inside the set-piece phase (rule of the note)"
+for_early_inswinging_with_shot_same_possession,0,4,2,0,clue found by looking at the data,"England corners, first 12, inswinging: any later shot in the same StatsBomb possession"
+for_late_outswinging_first_contact,3,4,3,3,clue found by looking at the data,"England corners, last 12, outswinging: attacking team touches first, of those touched"
+for_late_outswinging_with_shot_phase,3,5,3,3,clue found by looking at the data,"England corners, last 12, outswinging: shot inside the set-piece phase (rule of the note)"
+for_late_outswinging_with_shot_same_possession,3,5,3,3,clue found by looking at the data,"England corners, last 12, outswinging: any later shot in the same StatsBomb possession"
+for_late_inswinging_first_contact,0,6,3,0,clue found by looking at the data,"England corners, last 12, inswinging: attacking team touches first, of those touched"
+for_late_inswinging_with_shot_phase,0,6,3,0,clue found by looking at the data,"England corners, last 12, inswinging: shot inside the set-piece phase (rule of the note)"
+for_late_inswinging_with_shot_same_possession,1,6,3,1,clue found by looking at the data,"England corners, last 12, inswinging: any later shot in the same StatsBomb possession"
+for_odd_outswinging_first_contact,3,4,4,3,clue found by looking at the data,"England corners, odd-numbered, outswinging: attacking team touches first, of those touched"
+for_odd_outswinging_with_shot_phase,3,5,4,3,clue found by looking at the data,"England corners, odd-numbered, outswinging: shot inside the set-piece phase (rule of the note)"
+for_odd_outswinging_with_shot_same_possession,3,5,4,3,clue found by looking at the data,"England corners, odd-numbered, outswinging: any later shot in the same StatsBomb possession"
+for_odd_inswinging_first_contact,0,6,4,0,clue found by looking at the data,"England corners, odd-numbered, inswinging: attacking team touches first, of those touched"
+for_odd_inswinging_with_shot_phase,0,6,4,0,clue found by looking at the data,"England corners, odd-numbered, inswinging: shot inside the set-piece phase (rule of the note)"
+for_odd_inswinging_with_shot_same_possession,1,6,4,1,clue found by looking at the data,"England corners, odd-numbered, inswinging: any later shot in the same StatsBomb possession"
+for_even_outswinging_first_contact,3,4,3,2,clue found by looking at the data,"England corners, even-numbered, outswinging: attacking team touches first, of those touched"
+for_even_outswinging_with_shot_phase,3,5,4,2,clue found by looking at the data,"England corners, even-numbered, outswinging: shot inside the set-piece phase (rule of the note)"
+for_even_outswinging_with_shot_same_possession,3,5,4,2,clue found by looking at the data,"England corners, even-numbered, outswinging: any later shot in the same StatsBomb possession"
+for_even_inswinging_first_contact,0,3,2,0,clue found by looking at the data,"England corners, even-numbered, inswinging: attacking team touches first, of those touched"
+for_even_inswinging_with_shot_phase,0,4,2,0,clue found by looking at the data,"England corners, even-numbered, inswinging: shot inside the set-piece phase (rule of the note)"
+for_even_inswinging_with_shot_same_possession,0,4,2,0,clue found by looking at the data,"England corners, even-numbered, inswinging: any later shot in the same StatsBomb possession"
+for_without_slovakia_outswinging_first_contact,5,7,4,3,clue found by looking at the data,"England corners, without Slovakia, outswinging: attacking team touches first, of those touched"
+for_without_slovakia_outswinging_with_shot_phase,5,8,4,3,clue found by looking at the data,"England corners, without Slovakia, outswinging: shot inside the set-piece phase (rule of the note)"
+for_without_slovakia_outswinging_with_shot_same_possession,5,8,4,3,clue found by looking at the data,"England corners, without Slovakia, outswinging: any later shot in the same StatsBomb possession"
+for_without_slovakia_inswinging_first_contact,0,4,3,0,clue found by looking at the data,"England corners, without Slovakia, inswinging: attacking team touches first, of those touched"
+for_without_slovakia_inswinging_with_shot_phase,0,4,3,0,clue found by looking at the data,"England corners, without Slovakia, inswinging: shot inside the set-piece phase (rule of the note)"
+for_without_slovakia_inswinging_with_shot_same_possession,1,4,3,1,clue found by looking at the data,"England corners, without Slovakia, inswinging: any later shot in the same StatsBomb possession"
+against_outswinging_first_contact,3,5,3,2,clue found by looking at the data,"Corners against England, outswinging: attacking team touches first, of those touched"
+against_outswinging_with_shot_phase,4,7,3,3,clue found by looking at the data,"Corners against England, outswinging: shot inside the set-piece phase (rule of the note)"
+against_outswinging_with_shot_same_possession,4,7,3,3,clue found by looking at the data,"Corners against England, outswinging: any later shot in the same StatsBomb possession"
+against_inswinging_first_contact,3,10,3,2,clue found by looking at the data,"Corners against England, inswinging: attacking team touches first, of those touched"
+against_inswinging_with_shot_phase,3,10,3,2,clue found by looking at the data,"Corners against England, inswinging: shot inside the set-piece phase (rule of the note)"
+against_inswinging_with_shot_same_possession,4,10,3,2,clue found by looking at the data,"Corners against England, inswinging: any later shot in the same StatsBomb possession"
+other_matches_outswinging_first_contact,58,135,39,30,clue found by looking at the data,"Matches without England, outswinging: attacking team touches first, of those touched"
+other_matches_outswinging_with_shot_phase,63,144,39,30,clue found by looking at the data,"Matches without England, outswinging: shot inside the set-piece phase (rule of the note)"
+other_matches_outswinging_with_shot_same_possession,67,144,39,31,clue found by looking at the data,"Matches without England, outswinging: any later shot in the same StatsBomb possession"
+other_matches_inswinging_first_contact,44,185,43,33,clue found by looking at the data,"Matches without England, inswinging: attacking team touches first, of those touched"
+other_matches_inswinging_with_shot_phase,57,201,44,33,clue found by looking at the data,"Matches without England, inswinging: shot inside the set-piece phase (rule of the note)"
+other_matches_inswinging_with_shot_same_possession,63,201,44,34,clue found by looking at the data,"Matches without England, inswinging: any later shot in the same StatsBomb possession"
+for_Foden_left_outswinging,4,4,2,2,clue found by looking at the data,Foden (left foot) from the left: outswinging
+for_Foden_left_inswinging,0,4,2,0,clue found by looking at the data,Foden (left foot) from the left: inswinging
+for_Foden_right_outswinging,0,4,3,0,clue found by looking at the data,Foden (left foot) from the right: outswinging
+for_Foden_right_inswinging,4,4,3,3,clue found by looking at the data,Foden (left foot) from the right: inswinging
+for_Trippier_left_outswinging,0,3,1,0,clue found by looking at the data,Trippier (right foot) from the left: outswinging
+for_Trippier_left_inswinging,3,3,1,1,clue found by looking at the data,Trippier (right foot) from the left: inswinging
+for_Trippier_right_outswinging,3,7,3,2,clue found by looking at the data,Trippier (right foot) from the right: outswinging
+for_Trippier_right_inswinging,0,7,3,0,clue found by looking at the data,Trippier (right foot) from the right: inswinging
+against_near_post_first_contact_Bellingham,4,5,4,3,clue found by looking at the data,Corners against England to the near post zone: Bellingham touches first

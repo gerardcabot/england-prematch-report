@@ -1,0 +1,16 @@
+name,definition,source
+feet_in_play,"Goalkeeper pass that is not a goal kick, a free kick, from the hands (Keeper Arm, Drop Kick) or the pass back from the team's own kick-off. Regular time only","own, from StatsBomb fields"
+pressed,StatsBomb under_pressure flag on the pass,StatsBomb
+long,"High Pass over 25 m, or Ground/Low Pass over 45 m",Wyscout
+complete,Pass without a pass outcome,StatsBomb
+what_next,complete; retained: incomplete but the team has it again in the same possession; restart_team: the team has the next possession; lost: the opponent has the next possession,"own, src/build_up.py"
+rival_xg_after_loss,Opponent shots and xG in the possession right after a lost pass,"own, StatsBomb xG"
+lane_definition,"thirds_of_width: equal thirds of the pitch width, cuts at y = 26.7 and 53.3. Not the 18/30/50/62 lanes nor the 30/50 split of other pages","own, src/build_up.py"
+our_view,England's right is our left. Coordinates keep England's attacking direction,own
+peers,"Goalkeepers of the other teams, without their match against England, with 180+ regular minutes in the rest; a percentage needs 15+ attempts in the rest. England is left out of mean and median. The second_ball rows compare teams and keep every match","own, src/players_common.py"
+long_pass_from_the_back,"Long pass from the own half by a goalkeeper, centre back, full back or wing back. No throw-ins, no balls kicked out for an injury. Goal kicks and free kicks count",own
+second_ball,"First controlled action by either team after a loose first contact (header, clearance, block, miscontrol), before any stoppage",own
+won_by_first_control,Team of that first controlled action,own
+won_by_statsbomb_possession,Team that controls the ball while StatsBomb gives it the possession; unresolved if play stops first,"own, StatsBomb possession"
+side_taker_view,"Thirds of the goal width, seen by the taker. The side the goalkeeper dives to is not in the data","own, src/set_piece_penalties.py"
+claim_type,"description: a count of what happened; case: too few to be a rate, list them; later_lead: cut found after seeing the data, check on video",own

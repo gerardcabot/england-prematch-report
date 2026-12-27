@@ -1,0 +1,13 @@
+term,definition,source
+possession pressed high,"Possession with an opponent pressure within 40 m of the goal of the team on the ball, before the ball has been in the final third. Regular time; possessions from corners and free kicks left out.",zone: Opta high turnover; rule ours (src/rivals_pressing.py)
+beaten,"After the first high pressure and in the same possession, a controlled ball (completed pass, carry, receipt, dribble or shot) beyond that zone (x > 43.74 yards).",ours; no provider defines it
+halfway,The same with x >= 60.,ours
+final_third,The same with x >= 80.,ours
+box,The same inside the opponent's box.,ours
+"shot, np_xg, goal","Shots without penalties in the rest of the same possession, their StatsBomb xG and goals.",StatsBomb
+opponent_*_next,"The same for the pressing team in the next possession, if it is theirs and in the same half.",ours
+other teams,"Mean of the 23 other teams, from matches without England.",ours (src/rivals_common.py)
+same opponents elsewhere,England's seven opponents when they press other teams.,ours
+direction,higher or lower only if at least 6 of the 7 match differences with the same opponents elsewhere agree and it survives leaving out any one match. Otherwise none.,"ours (src/rivals_common.py, judge_side)"
+p_chance,Share of all relabellings of which match of each opponent was the England one with a mean difference at least as large.,ours (src/rivals_common.py)
+10_opponents_visible,"The ten outfield players of the pressing team are in the 360 frame. With fewer, the last man may be out of shot and the space behind cannot be read.",ours

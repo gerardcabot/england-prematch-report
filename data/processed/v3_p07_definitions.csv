@@ -1,0 +1,15 @@
+item,definition
+scope,"Euro 2024, 51 matches, periods 1 and 2 (normal time). England: 7 matches. Rival and score not controlled."
+eleven,The 11 England players with most minutes in normal time.
+"receipts, mean_x, mean_y","Completed ball receipts, without the ones that follow a restart pass, and their mean location."
+pairs,"Completed passes from one player to another, without restart passes. Counts, not adjusted for the minutes played together."
+foot,Foot used in most of the open-play passes played with a foot.
+between_lines,Receipt with 50 <= x < 102 whose 360 frame shows 2 or more opponents ahead and 2 or more behind within 20 yards. frames: receipts of that zone with a usable frame. Rule of central_circulation_360.
+passes_long,"Open-play passes of 32 metres or more, completed or not, out of all his open-play passes."
+receipts_centre_full_back,"Only receipts made while playing at full-back or wing-back, either side, for him and for his peers. Receipts in the central third of the pitch width (26.7 <= y <= 53.3). It is narrower than the centre lane of page 5. Out of all receipts at full-back."
+passes_progressive,Completed progressive passes (Wyscout distances) out of all his open-play passes.
+passes_forward,"Open-play passes within 45 degrees of straight ahead, out of all his open-play passes."
+peers,"Players of the other 23 teams whose position group with most minutes is the same, with the minimum minutes. Their match against England is left out of their values, minutes, starts and position group."
+min_minutes,"First quartile of the normal-time minutes of the players of the other 23 teams with at least one start, without their match against England."
+rank,1 is the highest value of the peers and the England player.
+same_side,Matches in which the player is on the same side of the peer median as in all his matches together.

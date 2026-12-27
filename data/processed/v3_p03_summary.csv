@@ -1,0 +1,13 @@
+metric,side,question,label,total,n,value,median,rank,teams
+forward_passes,with_ball,Do they play forward?,SOLID,1042.0,4257.0,0.2447733145407564,0.30407801418439717,23,24
+possessions_10_plus_passes,with_ball,How long do they keep the ball?,SOLID,154.0,510.0,0.30196078431372547,0.19473684210526315,3,24
+ball_wins_reach_final_third,with_ball,Do they attack fast after winning it?,SOLID,37.0,199.0,0.18592964824120603,0.2558139534883721,20,24
+entries_end_wide_right,with_ball,Which side do they arrive on?,LEAD,131.0,341.0,0.3841642228739003,0.3089887640449438,2,24
+crosses_share,with_ball,Do they cross?,SOLID,70.0,905.0,0.07734806629834254,0.10894941634241245,21,24
+xg_for_open_play,with_ball,How much do they create in open play?,LEAD,276.45278724,673.2919166666667,0.41059870228156364,0.6043173095205785,20,24
+short_build_ups_challenged,without_ball,Do they contest the rival build-up?,LEAD,114.0,151.0,0.7549668874172185,0.8235294117647058,20,24
+tackles_v_dribbled_past,without_ball,Can rivals dribble past them?,SOLID,72.0,91.0,0.7912087912087912,0.7011494252873564,3,24
+rivals_reach_final_third,without_ball,Do rivals arrive near their goal?,LEAD,143.0,351.0,0.4074074074074074,0.45849802371541504,19,24
+losses_rival_reaches_final_third,without_ball,Do rivals attack fast after winning it?,LEAD,35.0,173.0,0.2023121387283237,0.2641509433962264,23,24
+shots_against_clear,without_ball,Do rivals shoot with a clear sight of goal?,none,27.0,63.0,0.42857142857142855,0.425531914893617,12,24
+xg_against_open_play,without_ball,How much do rivals create in open play?,LEAD,326.74861539000005,673.2919166666667,0.48530007163559447,0.656036045127897,19,24

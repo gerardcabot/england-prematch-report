@@ -1,0 +1,21 @@
+name,definition
+scope,"Euro 2024, periods 1 and 2 (normal time, stoppage time included), no penalties. The other 23 teams are counted without their matches against England."
+source,"Every shot has one source: the first of the four rules below that applies, in this order. The four counts add up to all the shots."
+shots_after_10_passes,1. The shooting team attempted 10 or more passes in the possession before the shot. Same count as in report_labels.csv.
+shots_after_set_piece,"2. Shot in the phase of a corner, free kick or throw-in, at most 14 s after it. Direct free kicks included."
+shots_quick_attack,"3. Shot at most 15 s after the start of the possession, wherever it starts."
+shots_other_moves,4. The rest: fewer than 10 passes and more than 15 s of possession.
+shots_outside_box,"Shots taken outside the penalty area, out of all shots."
+shots_central_zone,"Shots taken in the central zone, out of all shots. The width of the six-yard box (y from 30 to 50), from the goal line to the edge of the penalty area (x >= 102), in the view of the team that shoots. Edges included. Fixed before counting; same zone on pages 6 and 9."
+players.shots,"Shots of the player, same shots as the map."
+players.created,"Key passes: the last pass before a shot of a teammate, linked by StatsBomb with shot.key_pass_id. Same shots as the map. Corners and free kicks included. Shots without a key pass have no creator."
+players.total,shots + created: the order of the list.
+xg_per_shot,Sum of StatsBomb xG divided by shots: the average chance of scoring of one shot.
+shots_per_match,Shots divided by matches played.
+top_shooter_share,"Shots of the player with most shots in the team, out of all the shots of the team."
+value,"Total divided by n, over all the matches of the team."
+median,"Median of the other 23 teams, printed as median on the page."
+rank,1 is the highest value of the 24 teams. Highest does not mean best.
+matches_same_side,England matches whose own value falls on the same side of the median as the value of the 7 matches together.
+gates,Same three checks as report_labels.csv: outside the middle half of the other teams; still outside after removing any one match; enough cases for the spread between teams.
+less_certain,True unless the measure has the label SOLID in report_labels.csv. Measures that are not in that catalogue are always True.

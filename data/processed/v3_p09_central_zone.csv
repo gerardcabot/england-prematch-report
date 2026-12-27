@@ -1,0 +1,2 @@
+metric,total,n,value,median,lowest,highest,rank,teams,catalogue_label,less_certain,q1,q3,matches_same_side,matches_with_cases,leave_one_out_low,leave_one_out_high,gate_1_different,gate_2_any_match_removed,gate_3_enough_cases
+shots_against_central_zone,25.0,63.0,0.3968253968253968,0.39285714285714285,0.21428571428571427,0.5714285714285714,11,24,,True,0.32982261640798227,0.4811320754716981,3,7,0.3392857142857143,0.46808510638297873,False,False,True

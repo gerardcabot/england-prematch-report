@@ -1,0 +1,12 @@
+item,definition
+scope,"Euro 2024, normal time (periods 1 and 2)."
+v3_p09_lanes,"England's seven opponents: completed passes and carries from the middle third (40 <= x < 80) to x >= 80 in the attacking team's view, by the lane where the entry ends. Restarts taken in the middle third count. Same table as final_third_entries of page 5 (lanes_profile)."
+v3_p09_lanes.lane,"Lane of page 5, edges at y = 18 and 62, named from England's view: left is the side England defend on their left."
+v3_p09_lanes.sample,"vs_england: the match against England. other: the other matches of the same seven opponents, pooled."
+v3_p09_lanes.value,Entries of the lane divided by all the entries of the sample (n).
+v3_p09_lanes_by_opponent,"The same, for each opponent."
+v3_p09_shots,"Every shot against England in periods 1 and 2, no penalties. Same rows as goals_shots.csv, in the attacking team's view."
+v3_p09_shot_counts,"Shots and goals of v3_p09_shots, in all and by penalty area. all_goals: goals conceded in the tournament, shoot-outs not counted. penalty_goals and extra_time_goals: goals conceded that are not in v3_p09_shots."
+central_zone,"The width of the six-yard box (y from 30 to 50), from the goal line to the edge of the penalty area (x >= 102), in the view of the team that shoots. Edges included. Fixed before counting; same zone on pages 6 and 9. Shots and goals of the zone are in v3_p09_shot_counts."
+v3_p09_central_zone,"Shots against taken in the central zone, out of all the shots against, for the team that defends. Normal time, no penalties. median, q1 and q3: the other 23 teams, without the shots England took against them. The gates are the three checks of report_labels.csv."
+v3_p09_teams,"One value per team, by the team that defends, from the same rows as report_labels.csv. The other 23 teams are taken without their match against England. rivals_reach_final_third leaves out rival possessions from corners, free kicks and StatsBomb play pattern Other (drop balls and penalties)."

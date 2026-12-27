@@ -1,0 +1,20 @@
+term,definition,source
+scope,"All corners in England's 7 matches, periods 1 to 4 (extra time included, shoot-out has no corners). Cases, not rates: no SOLID or LEAD label.",Our own choice of sample; src/corner_delivery.py england_cases
+side,for: England take the corner. against: the opponent take it.,src/corner_delivery.py
+corner_side,Side of the pitch as seen by the attacking team.,src/set_piece_corners.py corner_row
+foot,Body part StatsBomb gives for the corner pass.,StatsBomb pass.body_part
+swing,"StatsBomb pass.technique of the corner: Outswinging or Inswinging. other: Straight, or a short corner. Not derived from foot and side.",StatsBomb pass.technique
+delivery,short: ground pass or shorter than 15 yards. direct: the rest.,src/set_piece_common.py is_short_corner
+crossed_after_short,"A pass marked as cross by the same team, in the same possession, within 8 s of a short corner. Zone, plot point and first contact then refer to that cross.",src/set_piece_common.py delivery_position
+zone_post,"near, central or far, cut at the goalposts (y 36 and 44), relative to the corner side. Empty if outside the box or short with no cross.",src/set_piece_common.py delivery_zone
+zone_depth,"six_yard: ends inside the six-yard box. beyond: rest of the penalty box. outside box, or short, no cross.",src/set_piece_common.py delivery_zone
+first_contact,"First touch after the delivery by either team, before play stops. Empty: nobody touched it, or a short corner with no cross.",src/set_piece_common.py first_contact
+with_shot,"Main rule. Non-penalty shot by the attacking team before the phase ends and within 14 s of the corner. The phase ends when the opponent control the ball, play stops, the ball goes back to the attackers' own half, or a goal.",src/set_pieces.py phase_of; src/set_piece_common.py capped_phase
+with_shot_same_possession,"Wider variant. Any later shot by the attacking team with the same StatsBomb possession number and period, with no time limit and even if the opponent touched or controlled the ball in between.",src/corner_delivery.py possession_shots
+"xg, shots, goals",Only shots counted by with_shot. Goals include own goals in the phase.,src/set_piece_corners.py corner_row
+outcome,"goal or shot if there is one in the phase. retained: the opponent do not control it before the cap, it goes back to the attackers' own half, or the next restart is theirs. lost: opponent control or opponent restart.",src/corner_delivery.py outcome_of
+"plot_x, plot_y","End point of the delivery (the cross, if crossed_after_short) in StatsBomb coordinates, attacking team towards x = 120. plot_y_from_left is mirrored so every corner comes from the left.",src/corner_delivery.py case_row
+"first_contact_x, first_contact_y","Place of the first contact in the attacking team's coordinates, not mirrored.",src/set_piece_common.py attack_frame
+nature: case,A plain count of cases.,Our own label; src/corner_delivery.py count_row
+nature: clue found by looking at the data,"The comparison was chosen after looking at the data, not a prior hypothesis. To be said wherever it is shown.",Our own label; src/corner_delivery.py count_row
+"matches, matches_with_count","Matches with at least one corner in out_of, and in count.",src/corner_delivery.py count_row

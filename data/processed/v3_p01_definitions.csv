@@ -1,0 +1,7 @@
+item,definition
+scope,England's 7 matches at Euro 2024. Goals include extra time and leave out shoot-out kicks.
+"goals_for, goals_against",Rows of goals_list.csv for each match and side.
+extra_time,The match has a period 3 in timeline_periods.csv.
+"shootout_for, shootout_against","Shoot-out kicks scored, from goalkeeper_penalties.csv. Empty without a shoot-out."
+"xg_for, xg_against","Sum of StatsBomb xG of every shot by England and by the rival, periods 1 to 4: extra time and penalties in play included, shoot-out kicks left out."
+"stage, formation","From lineup_starting_xi.csv. Formation: the one England start with, as coded by StatsBomb."

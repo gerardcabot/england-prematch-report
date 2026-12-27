@@ -1,0 +1,12 @@
+item,definition
+scope,"Euro 2024, 51 matches, periods 1 and 2 (normal time). Reference: the other 23 teams, without their matches against England."
+side,"Lanes of the labelled metrics. left: y < 18; right: y >= 62; centre: the three inside lanes together, between the box lines. The centre is 44 yards wide and each wing 18, so a lane is compared with the same lane of other teams."
+touches,"Start lane of each touch: completed pass, clean receipt, completed dribble, won tackle, interception, clearance, block, goalkeeper action or non-penalty shot. Restart passes and their receipts are left out."
+final_third_entries,End lane of each completed pass or carry from the middle third (40 <= x < 80) to x >= 80. Restarts taken in the middle third count. Same cases as the label entries_end_wide_right.
+box_entries,"Start lane of each completed pass, carry or dribble from outside to inside the box, in own possession, without restarts. Same cases as the label box_entries_wide_right."
+shots_after_entry,"Non-penalty shots, each given to the lane of the last final-third entry before it in the same possession. Shots without such an entry are left out of the shares."
+entries_ending_in_shot,shots_after_entry divided by final_third_entries of the same lane.
+xt_added,"Start lane of each completed pass or carry, without restarts. Sum of xT at the end minus xT at the start (open_xt_12x8_v1 grid)."
+players,"England, right lane only. made: who passes, carries or dribbles, out of all entries. received: who gets the pass, out of the entries by pass."
+"median, q1, q3",Quartiles of the team values of the other 23 teams.
+rank,1 is the highest value of the 24 teams.

@@ -1,0 +1,18 @@
+item,definition
+scope,"Euro 2024, 51 matches, periods 1 and 2 (normal time). The other 23 teams are counted without their matches against England."
+selection,"Start from the team measures in report_labels.csv. Keep one measure per open-play style question. When two measures answer the same question, normally keep the one with more cases; the reason for each measure left out is in v3_p03_selection.csv. The questions were written knowing the labels, so this is a readable summary, not a blind sample."
+value,"Sum of cases that meet the condition divided by all cases, over all the matches of the team. xG rows are per 90 minutes."
+median,"Median of the other 23 teams, printed as median on the page."
+rank,1 is the highest value of the 24 teams. Highest does not mean best.
+forward_passes,"Passes whose angle is within 45 degrees of straight ahead, out of all passes."
+possessions_10_plus_passes,"Possessions with 10 or more passes, completed or not, out of all possessions."
+ball_wins_reach_final_third,"Ball wins in play, starting before the final third, after which a completed pass or a carry that starts within 15 seconds of live play ends in the final third (the ball can arrive after the 15 seconds), or a receipt, a shot or a completed dribble happens there within that time."
+entries_end_wide_right,"Completed passes and carries from the middle third to the final third that end in the right wing lane (18 yards wide), out of all."
+crosses_share,Crosses out of all open-play passes that start in the final third.
+xg_for_open_play,"Expected goals per 90 minutes from open play. Left out: penalties, shots in counter-attacks (StatsBomb play pattern From Counter) and shots in a set-piece phase. A set-piece phase starts with a corner, a free kick or a throw-in of the same team and lasts at most 14 seconds; it ends earlier at the next restart or stoppage, when the opponent controls the ball, or when the team plays the ball in its own half after crossing the halfway line."
+short_build_ups_challenged,"Rival possessions that start in the rival's own third with a short first pass (Wyscout length rule) and in which the team makes a pressure, tackle, interception or foul anywhere on the pitch and at any point of the possession (or wins the ball from it with a tackle or an interception). Possessions from corners, free kicks and StatsBomb play pattern Other (drop balls and penalties) are left out."
+tackles_v_dribbled_past,"Tackles attempted divided by tackles attempted plus times dribbled past. Tackles won and lost both count. Left out: those in rival possessions from corners, free kicks and StatsBomb play pattern Other (drop balls and penalties). Throw-ins stay."
+rivals_reach_final_third,"Rival possessions in which the rival controls the ball in the final third. Possessions from corners, free kicks and StatsBomb play pattern Other (drop balls and penalties) are left out."
+losses_rival_reaches_final_third,Balls lost in play after which the rival controls the ball in the final third within 15 seconds. Rival wins already in that third are left out.
+shots_against_clear,Non-penalty shots faced with no outfield defender inside the triangle between the ball and the posts.
+xg_against_open_play,"The same count as xg_for_open_play, for the shots faced."

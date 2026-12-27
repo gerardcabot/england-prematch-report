@@ -1,0 +1,6 @@
+item,definition
+scope,"England shots of v3_p06_shots.csv: Euro 2024, periods 1 and 2, no penalties. One row per shot with a key pass."
+creator,"Player of the key pass: the last pass before the shot, linked by StatsBomb with shot.key_pass_id."
+delivery,"pass.type of the key pass itself: corner, free_kick or throw_in when the pass is the restart; open_play for any other pass."
+source,Source of the shot in v3_p06_shots.csv. A shot can be in the phase of a set piece although its key pass is an open-play pass.
+"corner, free_kick, throw_in, open_play","Shots created by the player, by delivery. They add up to created."

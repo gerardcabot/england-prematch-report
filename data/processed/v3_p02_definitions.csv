@@ -1,0 +1,7 @@
+item,definition
+scope,"England's 7 matches, extra time included, penalty shoot-out left out. Shape: the formation StatsBomb gives at each moment."
+pass_pairs,"Completed open-play passes between two positions, both directions added. Position, not player: whoever played there. The receiver's position is the one of the Ball Receipt event linked to the pass."
+average_pair,Mean number of passes over the 55 pairs of positions of the shape. A pair is drawn when it is above it. Own rule.
+without_receiver_position,"Completed passes with no linked receipt: counted in completed_passes, in no pair."
+starters,"One row per match and player, for every player who started at least one match. started: in the Starting XI. share: minutes played / minutes of the match, taken from Pickford, who played them all."
+probable,"The eleven of the final, and Trippier as the alternative to Shaw. Rule in src/lineup.py."

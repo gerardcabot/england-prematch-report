@@ -1,0 +1,19 @@
+check,value
+shots_per_team_match_raw_periods_1_4,True
+shots_total_raw_periods_1_4,1316
+shots_total_table_periods_1_4,1316
+england_shots_raw_periods_1_4,76
+england_shots_raw_incl_shootout,81
+england_np_xg_raw_periods_1_4,5.790971596999999
+england_np_xg_table_periods_1_4,5.790971596999999
+np_xg_match,True
+possessions_equal_possession_style_all_teams,True
+key_passes_by_flag_all_teams,983
+key_passes_by_shot_link_all_teams,983
+through_ball_technique_count_all_passes,173
+through_ball_flag_count_all_passes,173
+shots_by_non_owner_team_possession,24
+xgchain_independent_Declan Rice,2.9360388539999995
+xgchain_table_Declan Rice,2.936038854
+xgbuildup_independent_Declan Rice,2.8953483139999996
+xgbuildup_table_Declan Rice,2.895348314

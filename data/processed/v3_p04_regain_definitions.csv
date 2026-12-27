@@ -1,0 +1,13 @@
+item,definition
+scope,"Euro 2024, periods 1 and 2 (normal time). Source: attacking_transition_recoveries.csv, the table behind ball_wins_reach_final_third on page 3."
+ball win,"Start of a possession when the previous possession in the match belonged to the opponent and the ball is in play: no corner, free kick, throw-in, goal kick, kick-off or drop ball. A goalkeeper who collects the ball in play counts (play pattern From Keeper). As on page 3, one England case in the middle third (Serbia) follows a drop ball; without it: 28 of 78."
+third,"Where the first located on-ball event of the new possession happens: own x < 40, middle x < 80, final x >= 80 (pitch of 120)."
+own_and_middle,Own and middle together: the same measure as page 3 (ball_wins_reach_final_third in report_labels.csv). The script stops if they differ.
+reach_final_third_15s,"Ball wins after which, in the same possession, a completed pass or a carry that starts within 15 seconds of live play ends at x >= 80 (the ball can arrive after the 15 seconds), or a receipt, a shot or a completed dribble happens there within that time. In the final third it is nearly always true by definition, so the page does not print it."
+shot_possession,Ball wins with a non-penalty shot later in the same possession.
+first_pass_forward,"First passes within 45 degrees of straight ahead, over ball wins with a pass within 5 seconds."
+possessions_45_plus_seconds,"Possessions with 45 or more seconds of live play, over all possessions."
+"median, q1, q3","Quartiles of the other teams, without their matches against England. Teams without cases are left out."
+rank,1 is the highest value.
+rule_result,Result of the three filters in src/labels.py. Not in report_labels.csv. The split by third was chosen after seeing the data.
+matches_same_side,England matches on the same side of the median as the England total.

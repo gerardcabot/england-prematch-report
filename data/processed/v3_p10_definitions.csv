@@ -1,0 +1,12 @@
+item,definition
+corner scope,"Every corner in England's 7 matches, extra time included. Copied from corner_cases_england.csv."
+corner paths,"Straight lines in StatsBomb coordinates, attacking team towards x = 120, from the start to the end of the pass. A short corner followed by a cross within 8 s has two lines: the short pass and the cross. The real flight of the ball is curved."
+first touch,"england, rival: who touches the ball first after the delivery. nobody: play stops before a touch. short_no_cross: short corner without a cross within 8 s, so there is no delivery to contest."
+corner players,"England players only, extra time included. role taker: who takes England's corners, by corner_side and foot. role first_touch: who touches first in the corners where England touch first (corner_side both), in England's corners (side for) and corners against (side against). n: corners taken by England, or corners where England touch first."
+with_shot,"Non-penalty shot by the attacking team within 14 s of the corner, before the phase ends (corner_cases_definitions.csv)."
+attacking free kick,"Free kick taken outside the own third, not quick, with the ball in the opponent half within 5 s (is_attacking_free_kick in set_piece_starts.csv). A Pressure event does not count as the ball: it gives the place of the player who presses."
+free kick scope,Periods 1 and 2 (normal time). The other 23 teams without their match against England.
+per_100,"Attacking free kicks divided by the team's own possessions, times 100. A possession with only administrative events, such as Starting XI and Half Start, is not counted. Same rule as the label attacking_free_kicks_per_100. By third: same divisor, only the free kicks taken in that third."
+"median, q1, q3",Quartiles of the values of the other 23 teams.
+rank,1 is the highest value of the 24 teams.
+free kick map,"Place where the free kick is taken (x, y), England towards x = 120. fouled: England player who was fouled."

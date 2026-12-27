@@ -1,0 +1,9 @@
+item,definition
+scope,"Euro 2024, periods 1 and 2. Opponent open-play passes in their own possession that start in the middle third; restarts and possessions from corners and free kicks left out. Reference: the other 23 teams, without their matches against England."
+complete,Frame of the pass showing exactly 10 outfield players of the defending team. Teams with ten men can never be complete.
+"x, y","England's view, yards on the 120 x 80 StatsBomb pitch: own goal at x = 0, England's left at y = 0. Other teams are turned the same way."
+roles,"Ten mean positions. In each frame every player goes to one position (least total squared distance after centring the team); means are refitted until stable. They are calculated roles, not players."
+back,"First digit of the formation coded by StatsBomb at that moment: 3 is back three, anything else is back four."
+odd_v_even_possessions_gap_m,"Mean distance between the ten positions of the two halves of the frames, both centred."
+"lines_of_the_mean_positions, lines_in_n_of_frames","Players per line, from the back: split of the ten depths in three lines with the smallest squared distances. Own rule. The first is applied to the ten mean positions, the second to every frame (three most common)."
+mean_depth_*,"Mean x in yards of the ten positions, ordered from the back."

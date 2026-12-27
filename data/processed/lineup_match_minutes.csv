@@ -1,0 +1,153 @@
+match_date,opponent,stage,player,slot,minutes,minutes_regular,minutes_extra_time
+2024-06-16,Serbia,Group Stage,Alexander-Arnold,RDM,70.627,70.627,0.0
+2024-06-16,Serbia,Group Stage,Bellingham,CAM,87.611,87.611,0.0
+2024-06-16,Serbia,Group Stage,Bowen,RM,8.487,8.487,0.0
+2024-06-16,Serbia,Group Stage,Bowen,RW,10.447,10.447,0.0
+2024-06-16,Serbia,Group Stage,Foden,LM,8.487,8.487,0.0
+2024-06-16,Serbia,Group Stage,Foden,LW,87.847,87.847,0.0
+2024-06-16,Serbia,Group Stage,Gallagher,RCM,8.487,8.487,0.0
+2024-06-16,Serbia,Group Stage,Gallagher,RDM,17.221,17.221,0.0
+2024-06-16,Serbia,Group Stage,Guehi,LCB,96.335,96.335,0.0
+2024-06-16,Serbia,Group Stage,Kane,CF,96.335,96.335,0.0
+2024-06-16,Serbia,Group Stage,Mainoo,CAM,0.236,0.236,0.0
+2024-06-16,Serbia,Group Stage,Mainoo,LCM,8.487,8.487,0.0
+2024-06-16,Serbia,Group Stage,Pickford,GK,96.335,96.335,0.0
+2024-06-16,Serbia,Group Stage,Rice,CDM,8.487,8.487,0.0
+2024-06-16,Serbia,Group Stage,Rice,LDM,87.847,87.847,0.0
+2024-06-16,Serbia,Group Stage,Saka,RW,77.4,77.4,0.0
+2024-06-16,Serbia,Group Stage,Stones,RCB,96.335,96.335,0.0
+2024-06-16,Serbia,Group Stage,Trippier,LB,95.457,95.457,0.0
+2024-06-16,Serbia,Group Stage,Walker,RB,96.335,96.335,0.0
+2024-06-20,Denmark,Group Stage,Alexander-Arnold,RDM,54.768,54.768,0.0
+2024-06-20,Denmark,Group Stage,Bellingham,CAM,94.414,94.414,0.0
+2024-06-20,Denmark,Group Stage,Bowen,LW,1.145,1.145,0.0
+2024-06-20,Denmark,Group Stage,Bowen,RW,23.804,23.804,0.0
+2024-06-20,Denmark,Group Stage,Eze,LW,23.804,23.804,0.0
+2024-06-20,Denmark,Group Stage,Eze,RW,0.37,0.37,0.0
+2024-06-20,Denmark,Group Stage,Foden,LW,69.465,69.465,0.0
+2024-06-20,Denmark,Group Stage,Gallagher,RDM,39.645,39.645,0.0
+2024-06-20,Denmark,Group Stage,Guehi,LCB,94.414,94.414,0.0
+2024-06-20,Denmark,Group Stage,Kane,CF,69.882,69.882,0.0
+2024-06-20,Denmark,Group Stage,Pickford,GK,94.414,94.414,0.0
+2024-06-20,Denmark,Group Stage,Rice,LDM,94.414,94.414,0.0
+2024-06-20,Denmark,Group Stage,Saka,RW,70.24,70.24,0.0
+2024-06-20,Denmark,Group Stage,Stones,RCB,94.414,94.414,0.0
+2024-06-20,Denmark,Group Stage,Trippier,LB,94.414,94.414,0.0
+2024-06-20,Denmark,Group Stage,Walker,RB,93.657,93.657,0.0
+2024-06-20,Denmark,Group Stage,Watkins,CF,24.532,24.532,0.0
+2024-06-25,Slovenia,Group Stage,Alexander-Arnold,LB,0.061,0.061,0.0
+2024-06-25,Slovenia,Group Stage,Alexander-Arnold,RB,10.166,10.166,0.0
+2024-06-25,Slovenia,Group Stage,Bellingham,CAM,94.085,94.085,0.0
+2024-06-25,Slovenia,Group Stage,Foden,LW,88.931,88.931,0.0
+2024-06-25,Slovenia,Group Stage,Gallagher,RDM,45.039,45.039,0.0
+2024-06-25,Slovenia,Group Stage,Gordon,LW,5.154,5.154,0.0
+2024-06-25,Slovenia,Group Stage,Guehi,LCB,94.085,94.085,0.0
+2024-06-25,Slovenia,Group Stage,Kane,CF,94.085,94.085,0.0
+2024-06-25,Slovenia,Group Stage,Mainoo,RDM,49.045,49.045,0.0
+2024-06-25,Slovenia,Group Stage,Palmer,RW,23.952,23.952,0.0
+2024-06-25,Slovenia,Group Stage,Pickford,GK,94.085,94.085,0.0
+2024-06-25,Slovenia,Group Stage,Rice,LDM,94.085,94.085,0.0
+2024-06-25,Slovenia,Group Stage,Saka,RW,70.132,70.132,0.0
+2024-06-25,Slovenia,Group Stage,Stones,RCB,94.085,94.085,0.0
+2024-06-25,Slovenia,Group Stage,Trippier,LB,83.857,83.857,0.0
+2024-06-25,Slovenia,Group Stage,Walker,LB,10.166,10.166,0.0
+2024-06-25,Slovenia,Group Stage,Walker,RB,83.919,83.919,0.0
+2024-06-30,Slovakia,Round of 16,Bellingham,CAM,97.872,97.872,0.0
+2024-06-30,Slovakia,Round of 16,Bellingham,LCM,16.182,0.0,16.182
+2024-06-30,Slovakia,Round of 16,Bellingham,RDM,3.121,3.121,0.0
+2024-06-30,Slovakia,Round of 16,Eze,LM,3.121,3.121,0.0
+2024-06-30,Slovakia,Round of 16,Eze,LW,26.959,10.721,16.238
+2024-06-30,Slovakia,Round of 16,Eze,LWB,16.182,0.0,16.182
+2024-06-30,Slovakia,Round of 16,Eze,RDM,0.022,0.022,0.0
+2024-06-30,Slovakia,Round of 16,Foden,LW,87.151,87.151,0.0
+2024-06-30,Slovakia,Round of 16,Foden,RDM,10.672,10.672,0.0
+2024-06-30,Slovakia,Round of 16,Gallagher,RDM,16.238,0.0,16.238
+2024-06-30,Slovakia,Round of 16,Guehi,LCB,133.043,100.623,32.42
+2024-06-30,Slovakia,Round of 16,Kane,CF,97.872,97.872,0.0
+2024-06-30,Slovakia,Round of 16,Kane,RCF,19.303,3.121,16.182
+2024-06-30,Slovakia,Round of 16,Konsa,LWB,16.238,0.0,16.238
+2024-06-30,Slovakia,Round of 16,Mainoo,RDM,87.129,87.129,0.0
+2024-06-30,Slovakia,Round of 16,Palmer,LB,0.031,0.031,0.0
+2024-06-30,Slovakia,Round of 16,Palmer,RCM,16.182,0.0,16.182
+2024-06-30,Slovakia,Round of 16,Palmer,RM,3.121,3.121,0.0
+2024-06-30,Slovakia,Round of 16,Palmer,RW,44.998,28.76,16.238
+2024-06-30,Slovakia,Round of 16,Pickford,GK,133.413,100.993,32.42
+2024-06-30,Slovakia,Round of 16,Rice,CDM,16.182,0.0,16.182
+2024-06-30,Slovakia,Round of 16,Rice,LDM,117.231,100.993,16.238
+2024-06-30,Slovakia,Round of 16,Saka,LB,31.88,31.88,0.0
+2024-06-30,Slovakia,Round of 16,Saka,RW,69.113,69.113,0.0
+2024-06-30,Slovakia,Round of 16,Saka,RWB,32.42,0.0,32.42
+2024-06-30,Slovakia,Round of 16,Stones,CB,32.42,0.0,32.42
+2024-06-30,Slovakia,Round of 16,Stones,RCB,100.993,100.993,0.0
+2024-06-30,Slovakia,Round of 16,Toney,CF,16.238,0.0,16.238
+2024-06-30,Slovakia,Round of 16,Toney,LCF,19.303,3.121,16.182
+2024-06-30,Slovakia,Round of 16,Toney,RDM,0.05,0.05,0.0
+2024-06-30,Slovakia,Round of 16,Trippier,LB,68.614,68.614,0.0
+2024-06-30,Slovakia,Round of 16,Walker,RB,100.993,100.993,0.0
+2024-06-30,Slovakia,Round of 16,Walker,RCB,32.42,0.0,32.42
+2024-07-06,Switzerland,Quarter-finals,Alexander-Arnold,LAM,0.545,0.0,0.545
+2024-07-06,Switzerland,Quarter-finals,Alexander-Arnold,RWB,6.576,0.0,6.576
+2024-07-06,Switzerland,Quarter-finals,Bellingham,LAM,78.559,78.559,0.0
+2024-07-06,Switzerland,Quarter-finals,Bellingham,LDM,8.079,8.079,0.0
+2024-07-06,Switzerland,Quarter-finals,Bellingham,RDM,37.558,6.418,31.14
+2024-07-06,Switzerland,Quarter-finals,Eze,LAM,6.576,0.0,6.576
+2024-07-06,Switzerland,Quarter-finals,Eze,LWB,40.125,15.562,24.564
+2024-07-06,Switzerland,Quarter-finals,Foden,LAM,9.005,0.0,9.005
+2024-07-06,Switzerland,Quarter-finals,Foden,RAM,108.07,93.057,15.013
+2024-07-06,Switzerland,Quarter-finals,Kane,CF,112.086,93.057,19.029
+2024-07-06,Switzerland,Quarter-finals,Konsa,LCB,78.546,78.546,0.0
+2024-07-06,Switzerland,Quarter-finals,Mainoo,RDM,77.419,77.419,0.0
+2024-07-06,Switzerland,Quarter-finals,Palmer,LAM,29.511,14.497,15.013
+2024-07-06,Switzerland,Quarter-finals,Palmer,LCB,0.014,0.014,0.0
+2024-07-06,Switzerland,Quarter-finals,Palmer,RAM,16.127,0.0,16.127
+2024-07-06,Switzerland,Quarter-finals,Pickford,GK,124.197,93.057,31.14
+2024-07-06,Switzerland,Quarter-finals,Rice,LDM,116.118,84.978,31.14
+2024-07-06,Switzerland,Quarter-finals,Rice,RDM,8.079,8.079,0.0
+2024-07-06,Switzerland,Quarter-finals,Saka,LWB,6.576,0.0,6.576
+2024-07-06,Switzerland,Quarter-finals,Saka,RWB,117.621,93.057,24.564
+2024-07-06,Switzerland,Quarter-finals,Shaw,LCB,45.638,14.497,31.14
+2024-07-06,Switzerland,Quarter-finals,Shaw,RDM,1.141,1.141,0.0
+2024-07-06,Switzerland,Quarter-finals,Stones,CB,124.197,93.057,31.14
+2024-07-06,Switzerland,Quarter-finals,Toney,CF,12.111,0.0,12.111
+2024-07-06,Switzerland,Quarter-finals,Trippier,LWB,77.495,77.495,0.0
+2024-07-06,Switzerland,Quarter-finals,Walker,RCB,124.197,93.057,31.14
+2024-07-10,Netherlands,Semi-finals,Bellingham,LAM,97.224,97.224,0.0
+2024-07-10,Netherlands,Semi-finals,Foden,RAM,82.652,82.652,0.0
+2024-07-10,Netherlands,Semi-finals,Gallagher,LDM,2.12,2.12,0.0
+2024-07-10,Netherlands,Semi-finals,Gallagher,RDM,0.813,0.813,0.0
+2024-07-10,Netherlands,Semi-finals,Guehi,LCB,98.336,98.336,0.0
+2024-07-10,Netherlands,Semi-finals,Kane,CF,82.856,82.856,0.0
+2024-07-10,Netherlands,Semi-finals,Konsa,RWB,2.871,2.871,0.0
+2024-07-10,Netherlands,Semi-finals,Mainoo,RDM,95.404,95.404,0.0
+2024-07-10,Netherlands,Semi-finals,Palmer,RAM,15.684,15.684,0.0
+2024-07-10,Netherlands,Semi-finals,Pickford,GK,98.336,98.336,0.0
+2024-07-10,Netherlands,Semi-finals,Rice,LDM,96.216,96.216,0.0
+2024-07-10,Netherlands,Semi-finals,Rice,RDM,2.12,2.12,0.0
+2024-07-10,Netherlands,Semi-finals,Saka,RWB,95.465,95.465,0.0
+2024-07-10,Netherlands,Semi-finals,Shaw,LWB,50.166,50.166,0.0
+2024-07-10,Netherlands,Semi-finals,Stones,CB,98.336,98.336,0.0
+2024-07-10,Netherlands,Semi-finals,Trippier,LWB,48.17,48.17,0.0
+2024-07-10,Netherlands,Semi-finals,Walker,RCB,98.336,98.336,0.0
+2024-07-10,Netherlands,Semi-finals,Watkins,CF,15.48,15.48,0.0
+2024-07-14,Spain,Final,Bellingham,LCM,4.694,4.694,0.0
+2024-07-14,Spain,Final,Bellingham,LW,72.026,72.026,0.0
+2024-07-14,Spain,Final,Bellingham,RDM,19.353,19.353,0.0
+2024-07-14,Spain,Final,Foden,CAM,72.026,72.026,0.0
+2024-07-14,Spain,Final,Foden,LW,19.228,19.228,0.0
+2024-07-14,Spain,Final,Guehi,LCB,96.073,96.073,0.0
+2024-07-14,Spain,Final,Kane,CF,62.742,62.742,0.0
+2024-07-14,Spain,Final,Mainoo,RDM,71.935,71.935,0.0
+2024-07-14,Spain,Final,Palmer,CAM,24.047,24.047,0.0
+2024-07-14,Spain,Final,Palmer,RDM,0.091,0.091,0.0
+2024-07-14,Spain,Final,Pickford,GK,96.073,96.073,0.0
+2024-07-14,Spain,Final,Rice,CDM,4.694,4.694,0.0
+2024-07-14,Spain,Final,Rice,LDM,91.379,91.379,0.0
+2024-07-14,Spain,Final,Saka,RCM,4.694,4.694,0.0
+2024-07-14,Spain,Final,Saka,RW,91.379,91.379,0.0
+2024-07-14,Spain,Final,Shaw,LB,96.073,96.073,0.0
+2024-07-14,Spain,Final,Stones,RCB,96.073,96.073,0.0
+2024-07-14,Spain,Final,Toney,LCF,4.694,4.694,0.0
+2024-07-14,Spain,Final,Toney,LW,0.125,0.125,0.0
+2024-07-14,Spain,Final,Walker,RB,96.073,96.073,0.0
+2024-07-14,Spain,Final,Watkins,CF,28.637,28.637,0.0
+2024-07-14,Spain,Final,Watkins,RCF,4.694,4.694,0.0

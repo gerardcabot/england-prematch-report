@@ -1,0 +1,44 @@
+metric,finding,label,n,chosen,reason
+entries_end_wide_right,Entries ending wide right,LEAD,341.0,True,Which side do they arrive on?
+changes_before_half_time,Changes before half-time per match,none,7.0,False,"Substitutions, not style"
+forward_passes,Forward passes,SOLID,4257.0,True,Do they play forward?
+possessions_10_plus_passes,Possessions of 10+ passes,SOLID,510.0,True,How long do they keep the ball?
+goal_kicks_long,Goal kicks long,LEAD,43.0,False,Goalkeeper distribution: page 4
+long_first_passes_right,Long first passes to the right,LEAD,45.0,False,Goalkeeper and first pass detail: page 4
+box_entries_wide_left,Box entries starting wide left,LEAD,87.0,False,"Same question as entries_end_wide_right, which has more cases"
+np_xg_per_box_possession,np xG per possession in the box,LEAD,81.0,False,Same question as xg_for_open_play
+crosses_share,Crosses over final-third passes,SOLID,905.0,True,Do they cross?
+build_ups_challenged,Rival build-ups challenged,LEAD,192.0,False,"Same question as short_build_ups_challenged, which leaves out build-ups that go long"
+rivals_reach_final_third,Rival possessions reaching final third,LEAD,351.0,True,Do rivals arrive near their goal?
+tackles_v_dribbled_past,Tackles over tackles plus dribbled past,SOLID,91.0,True,Can rivals dribble past them?
+ball_wins_reach_final_third,Ball wins reaching final third in 15 s,SOLID,199.0,True,Do they attack fast after winning it?
+losses_rival_reaches_final_third,Losses: rival reaches final third in 15 s,LEAD,173.0,True,Do rivals attack fast after winning it?
+fast_attacks_right,Fast attacks entering on the right,LEAD,35.0,False,"Same question as entries_end_wide_right, which has more cases"
+attacking_free_kicks_per_100,Attacking free kicks won per 100,LEAD,510.0,False,"Dead ball or restart: page 10, not open-play style"
+attacking_free_kicks_with_shot,Attacking free kicks with shot,none,47.0,False,"Dead ball or restart: page 10, not open-play style"
+corners_against_with_shot,Corners against with shot,LEAD,21.0,False,"Dead ball or restart: page 10, not open-play style"
+box_entries_inside_left,Box entries starting inside left,LEAD,87.0,False,"Same question as entries_end_wide_right, which has more cases"
+box_entries_wide_right,Box entries starting wide right,LEAD,87.0,False,"Same question as entries_end_wide_right, which has more cases"
+short_build_ups_challenged,Short rival build-ups challenged,LEAD,151.0,True,Do they contest the rival build-up?
+short_build_ups_reach_final_third,Short rival build-ups reaching final third,LEAD,151.0,False,"Same question as rivals_reach_final_third, which has more cases"
+reach_final_third_pressed,Reach final third when pressed high,none,113.0,False,Depends on the rival's press: page 4
+reach_final_third_not_pressed,Reach final third when not pressed,none,159.0,False,Depends on the rival's press: page 4
+middle_losses_with_rival_shot,Middle-third losses with rival shot in 20 s,none,67.0,False,"Same question as losses_rival_reaches_final_third, which has more cases"
+shots_box_ball_wide_right,Shots: last ball into the box from wide right,none,68.0,False,"Same question as entries_end_wide_right, which has more cases"
+shots_last_wide_right,Shots: last wide action on the right,LEAD,68.0,False,"Same question as entries_end_wide_right, which has more cases"
+shots_after_loose_ball,Shots after a loose ball,none,68.0,False,How shots start: page 6
+shots_after_10_passes,Shots after 10+ passes,LEAD,68.0,False,"Same question as possessions_10_plus_passes, which has more cases; shown on page 6"
+shots_assisted_by_cross,Shots assisted by a cross,LEAD,68.0,False,"Same question as crosses_share, which has more cases"
+shots_against_clear,Shots against with no defender in the way,none,63.0,True,Do rivals shoot with a clear sight of goal?
+shots_against_after_10_passes,Shots against after 10+ passes,LEAD,63.0,False,How shots against start: page 9
+xg_for_open_play,xG per 90 for: open play,LEAD,673.2919166666667,True,How much do they create in open play?
+xg_for_counter,xG per 90 for: counter,none,673.2919166666667,False,Counter-attack shots are too few per team; speed is already covered
+xg_for_corner,"xG per 90 for: corner, 14 s",LEAD,673.2919166666667,False,"Dead ball or restart: page 10, not open-play style"
+xg_for_free_kick,"xG per 90 for: free kick, 14 s",none,673.2919166666667,False,"Dead ball or restart: page 10, not open-play style"
+xg_against_open_play,xG per 90 against: open play,LEAD,673.2919166666667,True,How much do rivals create in open play?
+xg_against_counter,xG per 90 against: counter,none,673.2919166666667,False,Counter-attack shots are too few per team; speed is already covered
+xg_against_corner,"xG per 90 against: corner, 14 s",none,673.2919166666667,False,"Dead ball or restart: page 10, not open-play style"
+xg_against_free_kick,"xG per 90 against: free kick, 14 s",LEAD,673.2919166666667,False,"Dead ball or restart: page 10, not open-play style"
+throw_ins_kept,Throw-ins kept 10 s,SOLID,111.0,False,"Dead ball or restart: page 10, not open-play style"
+throw_ins_final_third_kept,Throw-ins in final third kept 10 s,LEAD,43.0,False,"Dead ball or restart: page 10, not open-play style"
+kick_offs_second_pass_long,Kick-off: second pass long,LEAD,13.0,False,"Dead ball or restart: page 10, not open-play style"

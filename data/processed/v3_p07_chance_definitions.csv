@@ -1,0 +1,7 @@
+item,definition
+measures,All the measures looked at for each player: 42 from an earlier list and 47 new ones. Many overlap.
+score,"Distance to the peer median, in widths of the middle half of the peers, after removing the match that helps the player most."
+p_any,"Chance that an invented player has any measure as extreme as this one. 1,000,000 invented players per England player: matches drawn from players of the other 23 teams in the same position group, with the same number of starts and substitute appearances. Matches against England are left out."
+"draws, seed","1,000,000 invented players for each of the 11 England players, from one random generator with the fixed seed 2024."
+passes,p_any < 0.05.
+correction,p_any corrects for looking at all 89 measures within one player. It does not correct for looking at 11 players.

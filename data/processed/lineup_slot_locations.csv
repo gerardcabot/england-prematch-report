@@ -1,0 +1,45 @@
+formation,phase,content,slot,x,y,n_actions,n_matches,main_player,main_player_actions,players
+3-4-2-1,in,open-play passes and completed receipts,CB,47.965,47.094,296,2,Stones,296,Stones 296
+3-4-2-1,in,open-play passes and completed receipts,CF,81.186,37.667,69,2,Kane,61,Kane 61; Watkins 6; Toney 2
+3-4-2-1,in,open-play passes and completed receipts,GK,13.848,36.384,103,2,Pickford,103,Pickford 103
+3-4-2-1,in,open-play passes and completed receipts,LAM,73.877,20.14,231,2,Bellingham,189,Bellingham 189; Palmer 29; Eze 9; Foden 4
+3-4-2-1,in,open-play passes and completed receipts,LCB,51.326,16.509,306,2,Guehi,162,Guehi 162; Konsa 91; Shaw 53
+3-4-2-1,in,open-play passes and completed receipts,LDM,64.475,26.078,355,2,Rice,336,Rice 336; Bellingham 19
+3-4-2-1,in,open-play passes and completed receipts,LWB,76.282,9.595,204,2,Trippier,116,Trippier 116; Shaw 51; Eze 29; Saka 8
+3-4-2-1,in,open-play passes and completed receipts,RAM,75.659,41.055,249,2,Foden,230,Foden 230; Palmer 19
+3-4-2-1,in,open-play passes and completed receipts,RCB,62.346,62.168,259,2,Walker,259,Walker 259
+3-4-2-1,in,open-play passes and completed receipts,RDM,69.852,44.194,213,2,Mainoo,150,Mainoo 150; Bellingham 41; Rice 22
+3-4-2-1,in,open-play passes and completed receipts,RWB,88.079,68.619,151,2,Saka,143,Saka 143; Alexander-Arnold 8
+3-4-2-1,out,defensive actions,CB,38.826,40.511,19,2,Stones,19,Stones 19
+3-4-2-1,out,defensive actions,CF,65.949,40.133,43,2,Kane,37,Kane 37; Watkins 4; Toney 2
+3-4-2-1,out,defensive actions,GK,2.745,40.959,22,2,Pickford,22,Pickford 22
+3-4-2-1,out,defensive actions,LAM,64.337,20.082,38,2,Bellingham,37,Bellingham 37; Foden 1
+3-4-2-1,out,defensive actions,LCB,29.254,27.493,46,2,Konsa,26,Konsa 26; Guehi 14; Shaw 6
+3-4-2-1,out,defensive actions,LDM,49.279,35.05,38,2,Rice,36,Rice 36; Gallagher 2
+3-4-2-1,out,defensive actions,LWB,41.337,11.253,43,2,Trippier,26,Trippier 26; Eze 8; Shaw 6; Saka 3
+3-4-2-1,out,defensive actions,RAM,68.954,51.396,54,2,Foden,46,Foden 46; Palmer 8
+3-4-2-1,out,defensive actions,RCB,41.863,58.75,38,2,Walker,38,Walker 38
+3-4-2-1,out,defensive actions,RDM,52.383,37.554,24,2,Mainoo,17,Mainoo 17; Rice 4; Bellingham 3
+3-4-2-1,out,defensive actions,RWB,37.668,62.791,22,2,Saka,21,Saka 21; Alexander-Arnold 1
+4-2-3-1,in,open-play passes and completed receipts,CAM,69.979,34.405,458,5,Bellingham,411,Bellingham 411; Foden 35; Palmer 12
+4-2-3-1,in,open-play passes and completed receipts,CF,78.987,38.735,157,5,Kane,149,Kane 149; Watkins 8
+4-2-3-1,in,open-play passes and completed receipts,GK,16.105,37.812,300,5,Pickford,300,Pickford 300
+4-2-3-1,in,open-play passes and completed receipts,LB,65.791,10.059,513,5,Trippier,437,Trippier 437; Saka 35; Shaw 31; Walker 10
+4-2-3-1,in,open-play passes and completed receipts,LCB,46.117,25.517,602,5,Guehi,602,Guehi 602
+4-2-3-1,in,open-play passes and completed receipts,LDM,59.367,33.78,577,5,Rice,577,Rice 577
+4-2-3-1,in,open-play passes and completed receipts,LW,73.194,22.758,473,5,Foden,399,Foden 399; Bellingham 47; Eze 20; Gordon 5; Bowen 2
+4-2-3-1,in,open-play passes and completed receipts,RB,59.076,66.339,647,5,Walker,629,Walker 629; Alexander-Arnold 18
+4-2-3-1,in,open-play passes and completed receipts,RCB,44.625,52.241,699,5,Stones,699,Stones 699
+4-2-3-1,in,open-play passes and completed receipts,RDM,65.983,51.896,497,5,Mainoo,227,Mainoo 227; Alexander-Arnold 162; Gallagher 80; Foden 14; Bellingham 14
+4-2-3-1,in,open-play passes and completed receipts,RW,79.074,66.947,392,5,Saka,299,Saka 299; Palmer 71; Bowen 22
+4-2-3-1,out,defensive actions,CAM,58.186,35.492,134,5,Bellingham,105,Bellingham 105; Foden 22; Palmer 7
+4-2-3-1,out,defensive actions,CF,82.971,34.885,62,5,Kane,56,Kane 56; Watkins 6
+4-2-3-1,out,defensive actions,GK,3.181,40.577,43,5,Pickford,43,Pickford 43
+4-2-3-1,out,defensive actions,LB,35.579,15.316,61,5,Trippier,41,Trippier 41; Shaw 18; Saka 2
+4-2-3-1,out,defensive actions,LCB,27.663,30.771,73,5,Guehi,73,Guehi 73
+4-2-3-1,out,defensive actions,LDM,44.851,34.67,80,5,Rice,80,Rice 80
+4-2-3-1,out,defensive actions,LW,55.676,16.835,94,5,Foden,50,Foden 50; Bellingham 38; Eze 6
+4-2-3-1,out,defensive actions,RB,44.658,63.905,55,5,Walker,55,Walker 55
+4-2-3-1,out,defensive actions,RCB,28.829,45.238,42,5,Stones,42,Stones 42
+4-2-3-1,out,defensive actions,RDM,49.171,47.944,97,5,Mainoo,37,Mainoo 37; Gallagher 32; Alexander-Arnold 22; Bellingham 5; Foden 1
+4-2-3-1,out,defensive actions,RW,45.894,63.705,66,5,Saka,56,Saka 56; Bowen 8; Palmer 2

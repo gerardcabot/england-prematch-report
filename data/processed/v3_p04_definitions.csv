@@ -1,0 +1,17 @@
+item,definition
+scope,"Euro 2024, periods 1 and 2 (normal time). Reference: the other 23 teams, without their matches against England. Same source tables as report_labels.csv."
+forward_passes,"Passes within 45 degrees of straight ahead, over all passes."
+possessions_10_plus_passes,"Possessions with 10 or more passes, over all possessions."
+possessions_45_plus_seconds,"Possessions with 45 or more seconds of live play, over all possessions. Not in the label catalogue."
+ball_wins_reach_final_third,"Ball wins in open play, outside the final third, after which a completed pass or a carry that starts within 15 seconds of live play ends in the final third, or a receipt, a shot or a completed dribble happens there within that time."
+reach_final_third_pressed,"Possessions with an opponent pressure within 40 m of the own goal, before the final third, that later reach the final third. No corners or free kicks."
+reach_final_third_not_pressed,The same for possessions from the same zone without such a pressure.
+pickford_groups,"Pickford's passes with his feet in open play, in fixed groups: long or short (Wyscout) by lane where the pass ends. No clustering and no seed. Lanes: equal thirds of the width, cuts at y = 26.7 and 53.3. Not the 18-yard wings of page 5."
+mean start and end,Mean coordinates of the passes of the group: the thick arrow.
+top_targets,"Player with most passes of the group aimed at them, completed or not. All of them, in alphabetical order, if tied. top_target_passes: passes to each."
+pickford_rule,"Result of the rule in src/labels.py for the share of long passes, by pressure. Reference: the regular goalkeepers of the other 23 teams, without their matches against England, as in goalkeeper_summary.csv but without its minimum of 15 passes. Not in report_labels.csv ; the page prints the less certain note unless the result is SOLID."
+england_shot,High-pressed England possessions with a non-penalty shot after the first high pressure.
+rival_shot_next,"High-pressed England possessions after which the opponent has the next possession, in the same half, and takes a non-penalty shot."
+rival_goal_next,The same with a goal.
+"median, q1, q3",Quartiles of the team values of the other 23 teams.
+rank,1 is the highest value of the 24 teams.
